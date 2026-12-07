@@ -49,7 +49,7 @@
       'p1.date': 'Jun 2026 – Present',
       'p1.title': 'Bentho — RAG, Agents & Adaptive Interfaces',
       'p1.desc':
-        'Co-founded and shipped production AI products: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), on-prem GPU inference, and public social/web data pipelines feeding <strong>agentic analysis</strong> and <strong>self-configurable (RSI) interactive UIs</strong> — giving non-technical teams actionable clarity instead of raw Excel dumps.',
+        'Co-founded and shipped production AI products: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), an autonomous <strong>RAG-to-Video agentic pipeline</strong> (image, video &amp; voice synthesis) on self-hosted GPUs, custom <strong>prompt-cache &amp; agent-loop cost optimization</strong> (local-GPU vs. frontier-API routing), and self-configurable (RSI) interactive UIs.',
       'p1.clientsLabel': 'Deployed:',
       'p1.cta': 'Scope a 5-day build →',
 
@@ -116,10 +116,10 @@
 
       'face.blue.title': 'AI Agents, RAG & Verification',
       'face.blue.desc':
-        'Multi-tenant retrieval, evidence-grounded claim verification, literal quote alignment, MCP tool servers, and deterministic pytest evals.',
+        'Multi-tenant retrieval, context &amp; prompt engineering, custom cache-hit layers, agent loop optimization, evidence-grounded verification, MCP servers, and pytest evals.',
       'face.red.title': 'GPU Orchestration & Local LLMs',
       'face.red.desc':
-        'Synchronizing on-prem GPUs for private LLM inference, model quantization (GGUF/FP16/int8), fine-tuning workloads, and offline Gemma 4 apps.',
+        'Synchronizing self-hosted GPUs for local LLM inference, autonomous RAG-to-Video synthesis (image/video/voice), quantization (GGUF/FP16/int8), fine-tuning, and hybrid local-vs-API routing.',
       'face.green.title': 'Data Engineering & Tabular ML',
       'face.green.desc':
         'Multi-platform extraction pipelines (TikTok/Instagram/Facebook), leading 16-developer data cleaning, LightGBM sales optimization, SQL, and Power BI.',
@@ -142,9 +142,9 @@
       'resume.expTitle': 'Experience & Research',
       'resume.exp1Role': 'Co-founder & Forward Deployed AI Engineer',
       'resume.exp1b1':
-        'Built and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM & Tienda Nube integrations, eval suites, MCP servers, and on-prem GPU inference infrastructure across Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital, and Núcleo Educación.',
+        'Built and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM &amp; Tienda Nube integrations, eval suites, MCP servers, and an autonomous <strong>RAG-to-Video agentic pipeline</strong> (image, video &amp; voice synthesis) running on self-hosted GPUs via local model quantization.',
       'resume.exp1b2':
-        'Combine public social/web data extraction &amp; centralization (synthesizing techniques from <strong>MindTrack</strong> and <strong>factcheck-lens</strong>) with agentic analysis and self-configurable (RSI) interactive UIs so non-technical operators get immediate, actionable clarity instead of raw spreadsheets or Excel dumps.',
+        'Engineered custom <strong>cache-hit optimization</strong> layers, prompt/context engineering, agent loop optimization, and hybrid local-GPU vs. frontier-API routing to cut token spend, paired with public social/web extraction and self-configurable (RSI) UIs delivering actionable clarity instead of raw Excel dumps.',
       'resume.expDelfinRole': '31st Research Summer Fellow',
       'resume.expDelfinb1':
         'Worked in a 6-person international research team (Tec de Monterrey, U. de Colima, USTA, and a China-based Data Science PhD candidate) on hospital-authorized, patient-consented mental-health pattern detection; co-engineered large-scale <strong>TikTok, Instagram, and Facebook</strong> extraction pipelines for the <strong>MindTrack Data Pipeline</strong>.',
@@ -257,7 +257,7 @@
       'p1.date': 'Jun 2026 – Actualidad',
       'p1.title': 'Bentho — RAG, Agentes e Interfaces Adaptativas',
       'p1.desc':
-        'Co-fundé y desplegué productos IA en producción: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), inferencia GPU local y pipelines de datos públicos/web conectados a <strong>análisis agéntico</strong> e <strong>interfaces auto-configurables (RSI)</strong> para entregar claridad accionable sin Excels crudos.',
+        'Co-fundé y desplegué productos IA en producción: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), pipeline agéntico autónomo <strong>RAG-to-Video</strong> (síntesis de imagen, video y voz) sobre GPUs propios, capas de <strong>optimización de caché y ciclos de agentes</strong> (ruteo GPU local vs. API) e interfaces auto-configurables (RSI).',
       'p1.clientsLabel': 'Clientes:',
       'p1.cta': 'Cotizar sprint de 5 días →',
 
@@ -324,10 +324,10 @@
 
       'face.blue.title': 'Agentes IA, RAG y Verificación',
       'face.blue.desc':
-        'Recuperación multi-tenant, verificación de afirmaciones con evidencia, alineación literal de citas, servidores MCP y evaluaciones deterministas en pytest.',
+        'Recuperación multi-tenant, ingeniería de contexto y prompts, capas de prompt caching, optimización de ciclos de agentes, verificación con evidencia, MCP y evals en pytest.',
       'face.red.title': 'Orquestación GPU y LLMs Locales',
       'face.red.desc':
-        'Sincronización de GPUs on-prem para inferencia privada de LLMs, cuantización de modelos (GGUF/FP16/int8), cargas de fine-tuning y apps offline con Gemma 4.',
+        'Sincronización de GPUs propios para inferencia local, síntesis autónoma RAG-to-Video (imagen/video/voz), cuantización (GGUF/FP16/int8), fine-tuning y ruteo híbrido local vs. API.',
       'face.green.title': 'Ingeniería de Datos y ML Tabular',
       'face.green.desc':
         'Pipelines multiplataforma (TikTok/Instagram/Facebook), liderazgo de limpieza de datos con 16 desarrolladores, LightGBM en ventas, SQL y Power BI.',
@@ -350,9 +350,9 @@
       'resume.expTitle': 'Experiencia e Investigación',
       'resume.exp1Role': 'Co-fundador e Ingeniero de IA Forward Deployed',
       'resume.exp1b1':
-        'Arquitectura y despliegue de RAG multi-tenant (Claris), Salesbots de WhatsApp, integraciones con Kommo CRM y Tienda Nube, evals, servidores MCP e infraestructura GPU local con Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital y Núcleo Educación.',
+        'Arquitectura y despliegue de RAG multi-tenant (Claris), Salesbots en WhatsApp, integraciones con Kommo CRM y Tienda Nube, evals, servidores MCP y un pipeline agéntico autónomo <strong>RAG-to-Video</strong> (síntesis de imagen, video y voz) sobre GPUs propios con modelos cuantizados.',
       'resume.exp1b2':
-        'Combinación de extracción y centralización de datos públicos de redes y web (sintetizando técnicas de <strong>MindTrack</strong> y <strong>factcheck-lens</strong>) con análisis agéntico e interfaces interactivas auto-configurables (RSI) para que usuarios no técnicos actúen de inmediato en lugar de recibir hojas de cálculo o Excels crudos.',
+        'Diseño de capas propias de <strong>optimización de caché (cache-hit)</strong>, ingeniería de contexto/prompts, optimización de ciclos de agentes y ruteo híbrido GPU local vs. API para reducir consumo de tokens, junto con extracción web/social e interfaces RSI que entregan claridad accionable sin Excels crudos.',
       'resume.expDelfinRole': 'Investigador XXXI Verano Científico',
       'resume.expDelfinb1':
         'Equipo internacional de 6 investigadores (Tec de Monterrey, U. de Colima, USTA y doctorando en Ciencia de Datos de China) en detección de patrones de salud mental autorizada por hospital y pacientes; co-diseñé pipelines a gran escala en <strong>TikTok, Instagram y Facebook</strong> para <strong>MindTrack Data Pipeline</strong>.',
