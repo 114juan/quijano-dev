@@ -2,396 +2,411 @@
 
 (function () {
   // =========================================================================
-  // 1. Complete EN / ES Localization Dictionary
+  // 1. Complete EN / ES Localization Dictionary (Human Engineer Prose)
   // =========================================================================
   const TRANSLATIONS = {
     en: {
       pageTitle: 'Juan David Quijano Bustos — Forward Deployed AI Engineer | quijano.dev',
       skip: 'Skip to main content',
-      'nav.systems': 'Systems',
-      'nav.architecture': 'Architecture',
-      'nav.resume': 'Resume',
-      'nav.sprint': '5-Day Sprint',
-      'nav.contact': 'Contact',
+      'nav.systems': '01 / Systems',
+      'nav.architecture': '02 / Architecture',
+      'nav.resume': '03 / Resume',
+      'nav.sprint': '04 / Sprint',
+      'nav.contact': '05 / Contact',
 
-      'hero.badge': 'Open to Remote FDE / Applied AI Roles & Dec Automation Sprints · EST',
-      'hero.headline': 'Forward Deployed AI Engineer turning ambiguous problems into production systems.',
+      'hero.badge': 'AVAILABLE · REMOTE FDE / APPLIED AI ROLES & DEC AUTOMATION SPRINTS (EST)',
+      'hero.role': 'Forward Deployed AI Engineer & Co-founder at Bentho.',
       'hero.lead':
-        'Co-founder at <strong>Bentho</strong> and final-semester Data &amp; AI Engineering student (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I ship multi-tenant RAG, WhatsApp &amp; CRM AI agents, eval pipelines, 3D Wi-Fi CSI edge sensing, and offline rural education LLMs — approaching every messy system like a 3×3 Rubik\'s Cube: <em>inspect, recognize patterns, execute cleanly</em>.',
-      'hero.ctaHiring': 'For Hiring Managers',
-      'hero.ctaClient': '5-Day AI Automation Sprint',
+        'Final-semester Data &amp; AI Engineering student in Tunja, Colombia (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I build multi-tenant RAG systems, WhatsApp and CRM agents, claim-verification and eval tooling, 3D Wi-Fi CSI sensing pipelines, and Windows/edge developer utilities. Like solving a 3×3 state space, my work is about disciplined inspection, pattern recognition, and clean execution.',
+      'hero.ctaHiring': 'Resume & Hiring Info',
+      'hero.ctaClient': '5-Day Automation Sprint',
 
       'metrics.gpa': 'GPA · 100% Scholarship',
       'metrics.clients': 'Production AI Deployments',
       'metrics.award': 'Excelencia Tomasina',
-      'metrics.tz': 'Colombia · Remote Ready',
+      'metrics.tz': 'Tunja, CO · Remote Ready',
 
-      'cube.label': '3×3 ENGINEERING FACE',
-      'cube.scramble': 'Scramble',
-      'cube.solve': 'Solve',
-      'cube.stateSolved': 'State: Solved · Click any tile to jump',
-      'cube.stateScrambled': 'State: Scrambled · Hit Solve to align',
-      'cube.stateSolving': 'Solving: Inspect → Pattern → Execute',
+      'cube.label': 'STATE MATRIX // 3×3 INDEX',
+      'cube.scramble': 'Permute',
+      'cube.solve': 'Canonical',
+      'cube.stateSolved': 'State: Canonical · Select cell to jump',
+      'cube.stateScrambled': 'State: Permuted · Restore Canonical',
+      'cube.stateSolving': 'Restoring identity permutation I...',
 
-      'tile.rag': 'Bentho',
-      'tile.fde': 'Health AI',
-      'tile.csi': '3D Sensing',
-      'tile.ml': 'Everwood',
-      'tile.all': 'All Work',
-      'tile.llm': 'SEEDIA',
+      'tile.ver': 'Factcheck',
+      'tile.csi': 'Proyecto Tri',
+      'tile.all': 'Index (11)',
 
-      'systems.eyebrow': '01 · 3×3 MODULAR BENTO GRID',
-      'systems.title': 'Production Systems, Research & Open-Source Tooling',
+      'systems.eyebrow': '01 / PRODUCTION, RESEARCH & OPEN SOURCE',
+      'systems.title': 'Selected Systems & Repositories',
       'systems.subtitle':
-        'Nine verifiable builds spanning Forward Deployed AI, edge signal processing, gradient boosting, healthcare innovation, and open-source Python microservices.',
+        'Eleven builds across Forward Deployed AI, wireless sensing research, tabular ML, healthcare collaboration, and standalone open-source repositories.',
 
-      'filter.all': 'All (9)',
+      'filter.all': 'All (11)',
       'filter.rag': 'AI & RAG',
-      'filter.edge': 'Edge & Local AI',
+      'filter.edge': 'Edge & Local',
       'filter.ml': 'ML & Data',
       'filter.oss': 'Open Source',
+
+      'group.prod': 'Production Deployments & Research Labs',
+      'group.oss': 'Open-Source Repositories & Developer Tools',
 
       'p1.tag': 'Production · Co-founder & FDE',
       'p1.title': 'Bentho — Multi-Tenant RAG & WhatsApp Salesbots',
       'p1.desc':
-        'Co-founded and deployed end-to-end AI systems for real Colombian organizations: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots integrated with <strong>Kommo CRM</strong> and <strong>Tienda Nube</strong>, automated eval harnesses, MCP servers, and containerized microservices.',
+        'Co-founded and shipped production AI systems for Colombian organizations: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots wired into <strong>Kommo CRM</strong> and <strong>Tienda Nube</strong>, automated eval harnesses, MCP tool servers, and containerized Python microservices.',
       'p1.clientsLabel': 'Deployed with:',
-      'p1.cta': 'Request a similar build →',
+      'p1.cta': 'Scope a 5-day build →',
 
       'p2.tag': 'Research Leader · SYNTHESIS',
-      'p2.title': 'Proyecto Tri — 3D Wi-Fi CSI Volumetric Sensing',
+      'p2.title': 'Proyecto Tri — 3D Wi-Fi CSI Sensing',
       'p2.desc':
-        'Leading wireless sensing research inside a Faraday cavity using <strong>4× ESP32-S3</strong> nodes, a <strong>Raspberry Pi</strong> edge orchestrator, and <strong>3D Voxel Cross-Attention</strong> models to localize passive objects from Wi-Fi Channel State Information (CSI) without cameras.',
+        'Leading wireless volumetric sensing research inside a Faraday cavity with <strong>4× ESP32-S3</strong> nodes, a <strong>Raspberry Pi</strong> edge hub, and <strong>3D Voxel Cross-Attention</strong> models to localize passive objects from Wi-Fi CSI without cameras.',
 
       'p3.tag': 'Applied ML · Gradient Boosting',
-      'p3.title': 'Proyecto Everwood — Optimal Messaging Windows',
+      'p3.title': 'Proyecto Everwood — Messaging Windows',
       'p3.desc':
-        'Built a temporal data-cleaning and <strong>LightGBM (Microsoft)</strong> gradient boosting pipeline to predict optimal customer messaging windows from historical interaction logs, balancing contact fatigue and conversion probability under research confidentiality.',
-      'p3.note': 'Private research · Architecture available in interview',
+        'Built a temporal data-cleaning and <strong>LightGBM (Microsoft)</strong> pipeline predicting optimal customer messaging windows from historical interaction logs, balancing contact fatigue and response probability under research NDA.',
+      'p3.note': 'Private research · Architecture walkthrough in interview',
 
       'p4.tag': 'Healthcare · Living Labs',
       'p4.title': 'Hospital San Rafael × Living Labs',
       'p4.desc':
-        'Applied AI and digital transformation collaboration bridging clinical stakeholders and engineering execution. Translating high-friction operational bottlenecks into grounded, reliable software workflows for regional healthcare teams.',
+        'Applied AI and digital transformation collaboration bridging clinical teams and engineering execution — scoping real operational bottlenecks into reliable software workflows for regional healthcare staff.',
       'p4.note': 'Institutional collaboration · Boyacá, Colombia',
 
       'p5.tag': 'Researcher · SEEDIA',
-      'p5.title': 'SEEDIA — Offline Socratic AI Tutor (Gemma 4)',
+      'p5.title': 'SEEDIA — Offline Socratic Tutor (Gemma 4)',
       'p5.desc':
-        'Designing an on-device, quantized <strong>Gemma 4</strong> Socratic tutoring mobile application built specifically for rural high schools with unstable or zero internet access — guiding students step-by-step instead of handing out raw answers.',
-      'p5.note': 'Active university research · Rural STEM impact',
+        'On-device quantized <strong>Gemma 4</strong> Socratic tutoring mobile application built for rural schools without stable internet — guiding students step by step instead of returning raw answers.',
+      'p5.note': 'University research · Rural STEM access',
 
-      'p6.tag': 'Open Source · RAG & Evals',
+      'p10.tag': 'Open Source · Windows Port & CLI',
+      'p10.desc':
+        'Ported the Unix/macOS-only <code>headroom</code> AI CLI capacity tracker &amp; rotator to native Windows (<code>fcntl_compat.py</code> via <code>msvcrt.locking</code>, Windows Keyring, PowerShell installer) and added <strong>Grok (SuperGrok)</strong> &amp; <strong>Google Antigravity</strong> tracking, conversation-preserving <code>share-history</code> rotation, multi-seat org fingerprinting, and a live spend-velocity dashboard.',
+
+      'p11.tag': 'Open Source · News Verification',
+      'p11.desc':
+        'Evidence-grounded news and claim verification engine (Python + FastAPI) with entity-conflict deduplication, zero-LLM query expansion, live URL redirect validation, two-stage geographic + LLM stance verification, bilingual (EN/ES) verdict aggregation, and index-cited logical fallacy analysis.',
+
+      'p6.tag': 'Open Source · Citation Evals',
       'p6.desc':
-        'Standalone Python toolkit for deterministic citation verification, quote-to-source alignment across accents and punctuation, and exact <code>[start–end s]</code> transcript timestamp mapping for zero-hallucination LLM extraction pipelines.',
+        'Zero-dependency Python library for deterministic quote verification across accents and punctuation, multi-tier Whisper/Parakeet <code>[start–end s]</code> transcript timestamp alignment, strict closed JSON-schema extraction, and cooldown-aware fallback chains.',
 
       'p7.tag': 'Open Source · Audio Microservice',
       'p7.desc':
-        'PyTorch-free, Dockerized FastAPI Speech-to-Text microservice combining <strong>ONNX Parakeet</strong> with <strong>Silero VAD</strong> anti-hallucination gating, in-memory ffmpeg normalization (16kHz mono PCM), and async concurrency control.',
+        'PyTorch-free FastAPI + Docker Speech-to-Text microservice combining <strong>ONNX Parakeet</strong> with <strong>Silero VAD</strong> anti-hallucination gating, in-memory ffmpeg 16kHz PCM normalization, async backpressure control, and Prometheus <code>/metrics</code>.',
 
       'p8.tag': 'Open Source · Edge-Cloud Vision',
       'p8.desc':
-        'Hybrid edge-cloud facial recognition and real-time tracking platform built on <strong>YOLOv8 / DeepFace</strong> with elastic <strong>Docker</strong> microservices, <strong>Redis</strong> state persistence, and low-latency <strong>MQTT</strong> event dispatch to physical actuators.',
+        'Hybrid edge-cloud facial recognition and real-time tracking system combining <strong>YOLOv8 / DeepFace</strong> with containerized <strong>Docker</strong> workers, <strong>Redis</strong> state persistence, and low-latency <strong>MQTT</strong> dispatch to physical actuators.',
 
       'p9.tag': 'Open Source · Document OCR',
       'p9.desc':
-        'Automated invoice extraction and financial workflow pipeline that parses unstructured PDFs and images into clean, structured datasets ready for accounting analytics and downstream ETL jobs.',
+        'Automated invoice OCR and financial extraction workflow that parses unstructured PDFs and images into normalized tabular records for accounting analytics and downstream ETL jobs.',
 
-      'arch.eyebrow': '02 · ENGINEERING ARCHITECTURE',
-      'arch.title': 'Six Faces of My Technical Stack',
+      'arch.eyebrow': '02 / ENGINEERING ARCHITECTURE',
+      'arch.title': 'Six-Domain Modular Stack',
       'arch.subtitle':
-        'Speedcubing taught me to inspect before moving, recognize patterns under pressure, and optimize algorithms end-to-end. Here is how that translates to Forward Deployed AI.',
+        'Speedcubing builds a specific engineering habit: inspect the full state before making a move, recognize recurring structures under time pressure, and keep sequences minimal.',
 
-      'face.blue.title': 'AI Agents, RAG & Evals',
+      'face.blue.title': 'AI Agents, RAG & Verification',
       'face.blue.desc':
-        'Multi-tenant retrieval, hybrid search, citation grounding, MCP tool servers, structured JSON outputs, and automated evaluation suites that prevent regressions.',
+        'Multi-tenant retrieval, evidence-grounded claim verification, literal quote alignment, MCP tool servers, and deterministic pytest evals.',
       'face.red.title': 'Forward Deployed Execution',
       'face.red.desc':
-        'Sitting directly with business and clinical operators to scope messy requirements, wire CRM/WhatsApp/e-commerce webhooks, and ship production systems in days.',
+        'Working directly with commercial and clinical teams to turn rough operational pain points into reliable WhatsApp, CRM, and e-commerce integrations.',
       'face.green.title': 'Data Engineering & Tabular ML',
       'face.green.desc':
-        'End-to-end ETL/ELT pipelines, messy dataset normalization, SQL optimization, gradient boosting (LightGBM), and clear analytics reporting.',
+        'End-to-end ETL/ELT pipelines, messy dataset normalization, SQL query optimization, LightGBM gradient boosting, and BI reporting.',
       'face.orange.title': 'Edge AI & Signal Processing',
       'face.orange.desc':
-        'Hardware-software integration bridging embedded microcontrollers, RF Wi-Fi CSI capture, FFT structural telemetry, and real-time MQTT/Docker vision loops.',
-      'face.yellow.title': 'Local LLMs & Lean Infra',
+        'Hardware-software systems linking ESP32-S3 microcontrollers, RF Wi-Fi CSI capture, FFT structural telemetry, and real-time MQTT vision loops.',
+      'face.yellow.title': 'Local LLMs & Lean Inference',
       'face.yellow.desc':
-        'Running quantized models (Gemma 4) offline and shipping PyTorch-free ONNX inference services inside lightweight Docker containers to cut cloud costs.',
-      'face.slate.title': 'Research & Team Leadership',
+        'Quantized offline models (Gemma 4) and PyTorch-free ONNX Runtime microservices packaged in small Docker images for low-cost deployment.',
+      'face.slate.title': 'Systems Porting & Leadership',
       'face.slate.desc':
-        'Leading university research teams (SYNTHESIS), mentoring developers at Bentho, speaking on AI Safety, and delivering under strict hackathon deadlines.',
+        'Cross-platform Windows/Unix systems porting, leading SYNTHESIS research, coordinating developers at Bentho, and delivering under hackathon constraints.',
 
-      'resume.eyebrow': '03 · FOR HIRING MANAGERS (FDE / APPLIED AI)',
-      'resume.title': 'Executive Resume Summary',
+      'resume.eyebrow': '03 / FOR HIRING MANAGERS (FDE / APPLIED AI)',
+      'resume.title': 'Resume Summary',
       'resume.subtitle':
-        'Clean, verifiable overview built for engineering managers and technical recruiters. Print or save as a 1-page PDF directly from your browser.',
-      'resume.print': 'Print / Save PDF Resume',
+        'Factual overview formatted for engineering managers and technical recruiters. Print or export as a clean 1-page PDF directly from the browser.',
+      'resume.print': 'Print / Save PDF',
       'resume.emailCta': 'Email for Interview',
-      'resume.expTitle': 'Experience & Leadership',
+      'resume.expTitle': 'Experience & Research',
       'resume.exp1Role': 'Co-founder & Forward Deployed AI Engineer',
       'resume.exp1b1':
-        'Architected and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM & Tienda Nube integrations, eval suites, and MCP servers.',
+        'Built and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM & Tienda Nube integrations, eval suites, and MCP servers.',
       'resume.exp1b2':
-        'Led engineering delivery with production clients including Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital, and Núcleo Educación.',
+        'Delivered production systems with Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital, and Núcleo Educación.',
       'resume.exp2Role': 'Research Leader (Proyecto Tri)',
       'resume.exp2b1':
-        'Directing 3D Wi-Fi CSI volumetric sensing hardware & ML pipeline (4× ESP32-S3, Raspberry Pi edge hub, Faraday cavity, 3D Voxel Cross-Attention).',
-      'resume.exp2b2': 'Published open capture and 2D localization codebases under <code>triceraptor-Usta</code>.',
-      'resume.exp3Role': 'ML Researcher',
+        'Leading 3D Wi-Fi CSI volumetric sensing hardware & ML pipeline (4× ESP32-S3, Raspberry Pi edge hub, Faraday cavity, 3D Voxel Cross-Attention).',
+      'resume.exp2b2': 'Published open capture and 2D localization repositories under <code>triceraptor-Usta</code>.',
+      'resume.exp3Role': 'ML Researcher & OSS Builder',
       'resume.exp3b1':
-        'Building offline quantized LLM (Gemma 4) Socratic tutoring mobile application for rural schools without reliable connectivity.',
+        'Developing an offline quantized LLM (Gemma 4) Socratic tutoring mobile app for rural schools without reliable internet.',
       'resume.exp3b2':
-        'Delivered LightGBM optimal messaging window predictor (Proyecto Everwood, Dec 2026) and applied AI workflows with Hospital San Rafael × Living Labs.',
+        'Built LightGBM optimal messaging predictor (Proyecto Everwood, Dec 2026), Hospital San Rafael × Living Labs AI workflows, and public OSS tools (<code>headroom-windows-c</code>, <code>factcheck-lens</code>, <code>cite-lens</code>, <code>voxcube-stt</code>).',
 
-      'resume.eduTitle': 'Education & Distinctions',
+      'resume.eduTitle': 'Education & Honors',
       'resume.edu1Title': 'B.S. in Data & AI Engineering',
       'resume.edu1Date': 'Final Semesters',
-      'resume.honorGpa': 'GPA: 4.792 / 5.0',
-      'resume.honorSchol': '100% Academic Scholarship',
-      'resume.honorAward': 'Premio Excelencia Tomasina 2025',
+      'resume.honorGpa': 'GPA 4.792 / 5.0',
+      'resume.honorSchol': '100% Scholarship',
+      'resume.honorAward': 'Excelencia Tomasina 2025',
       'resume.edu2Title': 'Systems Technician (Técnico en Sistemas)',
-      'resume.compTitle': 'Competitive & Community Highlights',
+      'resume.compTitle': 'Competitions & Languages',
       'resume.hack1':
-        '<strong>2nd Place — Data Cleaning &amp; Normalization Hackathon</strong>: complex dataset repair and pipeline quality under time pressure.',
+        '<strong>Data Cleaning &amp; Normalization Hackathon</strong>: complex dataset repair and quality assurance under time pressure.',
       'resume.hack2':
-        '<strong>6th Place — Competitive Programming Hackathon</strong>: algorithmic problem solving and runtime optimization.',
+        '<strong>Competitive Programming Hackathon</strong>: algorithmic problem solving and runtime efficiency.',
       'resume.langLine':
-        '<strong>Languages</strong>: Spanish (Native) · English (B1-High, written &amp; technical collaboration ready for US/LATAM EST teams).',
+        '<strong>Languages</strong>: Spanish (Native) · English (B1-High, clear written and technical collaboration for US/LATAM EST teams).',
 
-      'sprint.eyebrow': '04 · FOR BUSINESSES & FOUNDERS (LATAM / REMOTE)',
+      'sprint.eyebrow': '04 / FOR BUSINESSES & FOUNDERS (LATAM / REMOTE)',
       'sprint.title': '5-Day AI & WhatsApp Automation Sprint',
       'sprint.lead':
-        'Need a real AI system working in production this month — not a slide deck? I build focused, fixed-scope automations for growing businesses in 5 business days with clean handoff and zero vendor lock-in.',
+        'Need a working automation in production this month instead of a consulting deck? I ship focused, fixed-scope AI workflows in five business days with clean handoff and full ownership of your code.',
       'sprint.d1':
-        '<strong>WhatsApp Sales &amp; Support Agents</strong> connected directly to Kommo CRM, Google Sheets, or Tienda Nube.',
+        '<strong>WhatsApp Sales &amp; Support Agents</strong> wired directly to Kommo CRM, Google Sheets, or Tienda Nube.',
       'sprint.d2':
-        '<strong>Grounded RAG Knowledge Assistants</strong> trained on your PDFs, catalogs, and policies with strict citation checks.',
+        '<strong>Grounded RAG Knowledge Assistants</strong> built over your PDFs, catalogs, and policies with source citations.',
       'sprint.d3':
-        '<strong>Invoice &amp; Document OCR Pipelines</strong> that extract structured data automatically into your accounting or CRM workflow.',
-      'sprint.s1Title': 'Audit & Architecture',
-      'sprint.s1Desc': 'Map your bottleneck, define exact KPIs, and lock a clean 5-day build spec.',
-      'sprint.s2Title': 'Build, Integrate & Eval',
-      'sprint.s2Desc': 'Develop the agent/pipeline, connect WhatsApp or CRM webhooks, and test edge cases.',
+        '<strong>Invoice &amp; Document OCR Pipelines</strong> extracting structured fields straight into accounting or CRM tools.',
+      'sprint.s1Title': 'Audit & Technical Spec',
+      'sprint.s1Desc': 'Map the bottleneck, define measurable outcomes, and lock a 5-day build scope.',
+      'sprint.s2Title': 'Build, Integrate & Test',
+      'sprint.s2Desc': 'Implement the agent or pipeline, connect WhatsApp/CRM webhooks, and test edge cases.',
       'sprint.s3Title': 'Production Deploy & Handoff',
-      'sprint.s3Desc': 'Live launch with monitoring, documentation, and full ownership of your code.',
-      'sprint.waCta': 'Chat on WhatsApp',
+      'sprint.s3Desc': 'Live deployment with logs, runbook documentation, and 100% repo ownership.',
+      'sprint.waCta': 'Message on WhatsApp ↗',
       'sprint.emailCta': 'Book via Email',
-      'sprint.footnote': 'Direct engineering · EN / ES · Fast December availability',
+      'sprint.footnote': 'DIRECT ENGINEERING · EN / ES · DECEMBER AVAILABILITY OPEN',
 
-      'contact.eyebrow': '05 · LET\'S BUILD',
-      'contact.title': 'Direct Contact',
+      'contact.eyebrow': '05 / DIRECT CONTACT',
+      'contact.title': 'Get in Touch',
       'contact.subtitle':
-        'Hiring for a Forward Deployed AI Engineer / Applied AI role, or looking to automate a real operational workflow? Reach out directly.',
+        'Hiring for a Junior FDE / Applied AI role, or looking to ship a concrete automation workflow? Reach out directly.',
       'contact.emailLabel': 'EMAIL',
-      'contact.copy': 'Copy email',
-      'contact.copied': 'Copied!',
+      'contact.copy': 'Copy address',
+      'contact.copied': 'Copied',
       'contact.ghHint': 'Open-source repos & research code',
       'contact.liValue': 'Juan David Quijano Bustos ↗',
-      'contact.liHint': 'Experience, awards & messages',
+      'contact.liHint': 'Background, honors & messages',
       'contact.waHint': 'Fastest channel for automation sprints',
 
-      'footer.note': 'Built with pure HTML, CSS & ES6 JS. Inspired by a 3×3 Rubik\'s Cube.',
+      'footer.note': 'Static HTML, CSS & ES6 JS · Built for Cloudflare Pages',
       'footer.source': 'Source on GitHub ↗'
     },
 
     es: {
       pageTitle: 'Juan David Quijano Bustos — Ingeniero de IA Forward Deployed | quijano.dev',
       skip: 'Saltar al contenido principal',
-      'nav.systems': 'Sistemas',
-      'nav.architecture': 'Arquitectura',
-      'nav.resume': 'Hoja de Vida',
-      'nav.sprint': 'Sprint 5 Días',
-      'nav.contact': 'Contacto',
+      'nav.systems': '01 / Sistemas',
+      'nav.architecture': '02 / Arquitectura',
+      'nav.resume': '03 / Hoja de Vida',
+      'nav.sprint': '04 / Sprint',
+      'nav.contact': '05 / Contacto',
 
-      'hero.badge': 'Disponible para roles FDE / IA Aplicada Remotos y Sprints de Automatización · EST',
-      'hero.headline': 'Ingeniero de IA Forward Deployed convirtiendo problemas complejos en sistemas en producción.',
+      'hero.badge': 'DISPONIBLE · ROLES FDE / IA APLICADA REMOTOS Y SPRINTS DE AUTOMATIZACIÓN (EST)',
+      'hero.role': 'Ingeniero de IA Forward Deployed y Co-fundador en Bentho.',
       'hero.lead':
-        'Co-fundador en <strong>Bentho</strong> y estudiante de últimos semestres de Ingeniería de Datos e IA (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Despliego RAG multi-tenant, agentes de ventas en WhatsApp y CRM, evaluaciones automáticas, sensado 3D Wi-Fi CSI en el borde y LLMs offline — abordando cada sistema como un Cubo de Rubik 3×3: <em>inspeccionar, reconocer patrones y ejecutar con precisión</em>.',
-      'hero.ctaHiring': 'Para Recruiters / Hiring',
-      'hero.ctaClient': 'Sprint de Automatización IA (5 Días)',
+        'Estudiante de últimos semestres de Ingeniería de Datos e IA en Tunja, Colombia (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Construyo sistemas RAG multi-tenant, agentes en WhatsApp y CRM, herramientas de verificación de noticias y citas, sensado 3D Wi-Fi CSI y utilidades Windows/edge. Como al analizar un espacio de estados 3×3, mi trabajo se basa en inspección rigurosa, reconocimiento de patrones y ejecución limpia.',
+      'hero.ctaHiring': 'Hoja de Vida y Perfil',
+      'hero.ctaClient': 'Sprint de Automatización (5 Días)',
 
       'metrics.gpa': 'Promedio · Beca 100%',
       'metrics.clients': 'Despliegues IA en Producción',
       'metrics.award': 'Excelencia Tomasina',
-      'metrics.tz': 'Colombia · Remoto EST',
+      'metrics.tz': 'Tunja, CO · Remoto EST',
 
-      'cube.label': 'CARA DE INGENIERÍA 3×3',
-      'cube.scramble': 'Mezclar',
-      'cube.solve': 'Resolver',
-      'cube.stateSolved': 'Estado: Resuelto · Haz clic en un bloque',
-      'cube.stateScrambled': 'Estado: Mezclado · Pulsa Resolver',
-      'cube.stateSolving': 'Resolviendo: Inspección → Patrón → Ejecución',
+      'cube.label': 'MATRIZ DE ESTADOS // ÍNDICE 3×3',
+      'cube.scramble': 'Permutar',
+      'cube.solve': 'Canónico',
+      'cube.stateSolved': 'Estado: Canónico · Elige una celda para ir',
+      'cube.stateScrambled': 'Estado: Permutado · Pulsa Canónico',
+      'cube.stateSolving': 'Restaurando permutación identidad I...',
 
-      'tile.rag': 'Bentho',
-      'tile.fde': 'Salud IA',
-      'tile.csi': 'Sensado 3D',
-      'tile.ml': 'Everwood',
-      'tile.all': 'Todo',
-      'tile.llm': 'SEEDIA',
+      'tile.ver': 'Factcheck',
+      'tile.csi': 'Proyecto Tri',
+      'tile.all': 'Índice (11)',
 
-      'systems.eyebrow': '01 · MATRIZ BENTO MODULAR 3×3',
-      'systems.title': 'Sistemas en Producción, Investigación y Open Source',
+      'systems.eyebrow': '01 / PRODUCCIÓN, INVESTIGACIÓN Y OPEN SOURCE',
+      'systems.title': 'Sistemas y Repositorios Seleccionados',
       'systems.subtitle':
-        'Nueve desarrollos verificables que abarcan IA Forward Deployed, procesamiento de señales en el borde, gradient boosting, innovación en salud y microservicios Python abiertos.',
+        'Once desarrollos en IA Forward Deployed, investigación en sensado inalámbrico, ML tabular, colaboración en salud y repositorios open-source independientes.',
 
-      'filter.all': 'Todos (9)',
+      'filter.all': 'Todos (11)',
       'filter.rag': 'IA y RAG',
-      'filter.edge': 'Edge e IA Local',
+      'filter.edge': 'Edge y Local',
       'filter.ml': 'ML y Datos',
       'filter.oss': 'Open Source',
+
+      'group.prod': 'Despliegues en Producción y Semilleros de Investigación',
+      'group.oss': 'Repositorios Open Source y Herramientas de Desarrollo',
 
       'p1.tag': 'Producción · Co-fundador & FDE',
       'p1.title': 'Bentho — RAG Multi-Tenant y Salesbots de WhatsApp',
       'p1.desc':
-        'Co-fundé y desplegué sistemas de IA de principio a fin para organizaciones reales en Colombia: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp integrados con <strong>Kommo CRM</strong> y <strong>Tienda Nube</strong>, suites de evaluación, servidores MCP y microservicios en contenedores.',
+        'Co-fundé y desplegué sistemas de IA en producción para organizaciones en Colombia: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp integrados con <strong>Kommo CRM</strong> y <strong>Tienda Nube</strong>, suites de evaluación, servidores MCP y microservicios Python en Docker.',
       'p1.clientsLabel': 'Implementado con:',
-      'p1.cta': 'Solicitar una implementación similar →',
+      'p1.cta': 'Cotizar sprint de 5 días →',
 
       'p2.tag': 'Líder de Investigación · SYNTHESIS',
-      'p2.title': 'Proyecto Tri — Sensado Volumétrico 3D con Wi-Fi CSI',
+      'p2.title': 'Proyecto Tri — Sensado 3D Wi-Fi CSI',
       'p2.desc':
-        'Liderando investigación de sensado inalámbrico dentro de una cavidad de Faraday con <strong>4× ESP32-S3</strong>, un hub <strong>Raspberry Pi</strong> y modelos <strong>3D Voxel Cross-Attention</strong> para localizar objetos pasivos mediante Channel State Information (CSI) sin cámaras.',
+        'Dirección de investigación en sensado volumétrico inalámbrico dentro de una cavidad de Faraday con <strong>4× ESP32-S3</strong>, hub <strong>Raspberry Pi</strong> y modelos <strong>3D Voxel Cross-Attention</strong> para localizar objetos pasivos mediante Wi-Fi CSI sin cámaras.',
 
       'p3.tag': 'ML Aplicado · Gradient Boosting',
-      'p3.title': 'Proyecto Everwood — Ventanas Óptimas de Mensajería',
+      'p3.title': 'Proyecto Everwood — Ventanas de Mensajería',
       'p3.desc':
-        'Construí un pipeline temporal de limpieza de datos y <strong>LightGBM (Microsoft)</strong> para predecir el horario óptimo de contacto a clientes a partir de registros históricos, equilibrando fatiga de contacto y probabilidad de conversión bajo confidencialidad de investigación.',
+        'Construí un pipeline temporal de limpieza de datos y <strong>LightGBM (Microsoft)</strong> para predecir el horario óptimo de contacto a clientes a partir de registros históricos, equilibrando fatiga de contacto y tasa de respuesta bajo NDA de investigación.',
       'p3.note': 'Investigación privada · Arquitectura disponible en entrevista',
 
       'p4.tag': 'Salud · Living Labs',
       'p4.title': 'Hospital San Rafael × Living Labs',
       'p4.desc':
-        'Colaboración de IA aplicada y transformación digital en el sector salud, conectando las necesidades clínicas con ejecución de ingeniería para convertir cuellos de botella operativos en flujos confiables.',
+        'Colaboración en IA aplicada y transformación digital conectando equipos clínicos con ingeniería — aterrizando cuellos de botella reales en flujos de software confiables para personal de salud regional.',
       'p4.note': 'Colaboración institucional · Boyacá, Colombia',
 
       'p5.tag': 'Investigador · SEEDIA',
-      'p5.title': 'SEEDIA — Tutor Socrático Offline con Gemma 4',
+      'p5.title': 'SEEDIA — Tutor Socrático Offline (Gemma 4)',
       'p5.desc':
-        'Diseño de una aplicación móvil con un LLM cuantizado en dispositivo (<strong>Gemma 4</strong>) para colegios rurales sin internet estable, guiando a estudiantes paso a paso con método socrático en lugar de entregar respuestas directas.',
-      'p5.note': 'Investigación universitaria activa · Impacto STEM rural',
+        'Aplicación móvil con <strong>Gemma 4</strong> cuantizado en dispositivo para colegios rurales sin internet estable — guiando a estudiantes paso a paso con método socrático en lugar de entregar respuestas directas.',
+      'p5.note': 'Investigación universitaria · Acceso STEM rural',
 
-      'p6.tag': 'Open Source · RAG y Evals',
+      'p10.tag': 'Open Source · Port a Windows y CLI',
+      'p10.desc':
+        'Porté a Windows nativo el monitor y rotador de cuota CLI <code>headroom</code> (antes solo Unix/macOS: <code>fcntl_compat.py</code> con <code>msvcrt.locking</code>, Windows Keyring, instalador PowerShell) y añadí soporte para <strong>Grok (SuperGrok)</strong> y <strong>Google Antigravity</strong>, rotación preservando conversación (<code>share-history</code>), huella multi-org y dashboard en vivo de velocidad de consumo.',
+
+      'p11.tag': 'Open Source · Verificador de Noticias',
+      'p11.desc':
+        'Motor de verificación de noticias y afirmaciones basado en evidencia (Python + FastAPI) con deduplicación por conflicto de entidades, expansión de consultas sin LLM, validación de redirecciones URL en vivo, verificación geográfica + postura en dos etapas, veredictos bilingües (EN/ES) y análisis de falacias citando fuentes.',
+
+      'p6.tag': 'Open Source · Evals de Citas',
       'p6.desc':
-        'Librería Python independiente para verificación determinista de citas, alineación exacta ignorando tildes/puntuación y mapeo a marcas de tiempo <code>[inicio–fin s]</code> en transcripciones para pipelines de extracción sin alucinaciones.',
+        'Librería Python sin dependencias externas para verificación determinista de citas (normalizando tildes y puntuación), alineación exacta a marcas de tiempo <code>[inicio–fin s]</code> de Whisper/Parakeet, extracción con esquema JSON cerrado y cadenas de respaldo con cooldown.',
 
       'p7.tag': 'Open Source · Microservicio de Audio',
       'p7.desc':
-        'Microservicio FastAPI + Docker de Speech-to-Text sin PyTorch que combina <strong>ONNX Parakeet</strong> con filtro anti-alucinaciones <strong>Silero VAD</strong>, normalización ffmpeg en memoria (16kHz mono PCM) y control de concurrencia asíncrono.',
+        'Microservicio FastAPI + Docker de Speech-to-Text sin PyTorch que combina <strong>ONNX Parakeet</strong> con filtro anti-alucinaciones <strong>Silero VAD</strong>, normalización ffmpeg en memoria (16kHz PCM), control de concurrencia asíncrono y métricas Prometheus en <code>/metrics</code>.',
 
       'p8.tag': 'Open Source · Visión Edge-Cloud',
       'p8.desc':
-        'Plataforma híbrida de reconocimiento facial y seguimiento en tiempo real construida con <strong>YOLOv8 / DeepFace</strong> sobre microservicios elásticos en <strong>Docker</strong>, persistencia en <strong>Redis</strong> y mensajería <strong>MQTT</strong> de baja latencia.',
+        'Plataforma híbrida de reconocimiento facial y rastreo en tiempo real que integra <strong>YOLOv8 / DeepFace</strong> con contenedores <strong>Docker</strong>, persistencia en <strong>Redis</strong> y envío de eventos por <strong>MQTT</strong> de baja latencia a actuadores físicos.',
 
       'p9.tag': 'Open Source · OCR Documental',
       'p9.desc':
-        'Pipeline automatizado de extracción de facturas y flujos financieros que convierte PDFs e imágenes no estructuradas en datasets limpios listos para contabilidad y procesos ETL.',
+        'Flujo automatizado de OCR de facturas y extracción financiera que convierte PDFs e imágenes no estructuradas en tablas normalizadas listas para contabilidad y procesos ETL.',
 
-      'arch.eyebrow': '02 · ARQUITECTURA DE INGENIERÍA',
-      'arch.title': 'Las Seis Caras de Mi Stack Técnico',
+      'arch.eyebrow': '02 / ARQUITECTURA DE INGENIERÍA',
+      'arch.title': 'Stack Modular en Seis Dominios',
       'arch.subtitle':
-        'Armar el Cubo de Rubik me enseñó a inspeccionar antes de mover, reconocer patrones bajo presión y optimizar secuencias de inicio a fin. Así lo aplico a la ingeniería de IA.',
+        'El speedcubing forma un hábito concreto de ingeniería: inspeccionar el estado completo antes de actuar, reconocer estructuras repetitivas bajo presión y mantener secuencias mínimas.',
 
-      'face.blue.title': 'Agentes de IA, RAG y Evals',
+      'face.blue.title': 'Agentes IA, RAG y Verificación',
       'face.blue.desc':
-        'Recuperación multi-tenant, búsqueda híbrida, verificación de citas, servidores MCP, salidas JSON estrictas y pruebas automatizadas que evitan regresiones.',
+        'Recuperación multi-tenant, verificación de afirmaciones con evidencia, alineación literal de citas, servidores MCP y evaluaciones deterministas en pytest.',
       'face.red.title': 'Ejecución Forward Deployed',
       'face.red.desc':
-        'Trabajo directo con equipos comerciales y clínicos para aterrizar requisitos ambiguos, conectar webhooks de CRM/WhatsApp/e-commerce y salir a producción en días.',
+        'Trabajo directo con equipos comerciales y clínicos para convertir problemas operativos reales en integraciones confiables con WhatsApp, CRM y comercio electrónico.',
       'face.green.title': 'Ingeniería de Datos y ML Tabular',
       'face.green.desc':
-        'Pipelines ETL/ELT de punta a punta, limpieza de datasets complejos, optimización SQL, gradient boosting (LightGBM) y analítica accionable.',
+        'Pipelines ETL/ELT completos, normalización de datasets complejos, optimización SQL, gradient boosting con LightGBM y reportería analítica.',
       'face.orange.title': 'Edge AI y Procesamiento de Señales',
       'face.orange.desc':
-        'Integración hardware-software con microcontroladores embebidos, captura RF Wi-Fi CSI, telemetría estructural FFT y lazos de visión MQTT/Docker en tiempo real.',
-      'face.yellow.title': 'LLMs Locales e Infraestructura Ligera',
+        'Sistemas hardware-software que conectan microcontroladores ESP32-S3, captura RF Wi-Fi CSI, telemetría estructural FFT y lazos de visión MQTT en tiempo real.',
+      'face.yellow.title': 'LLMs Locales e Inferencia Ligera',
       'face.yellow.desc':
-        'Ejecución offline de modelos cuantizados (Gemma 4) y microservicios de inferencia ONNX sin PyTorch en contenedores Docker livianos para reducir costos cloud.',
-      'face.slate.title': 'Investigación y Liderazgo Técnico',
+        'Modelos cuantizados offline (Gemma 4) y microservicios ONNX Runtime sin PyTorch en imágenes Docker compactas para desplegar a bajo costo.',
+      'face.slate.title': 'Portabilidad de Sistemas y Liderazgo',
       'face.slate.desc':
-        'Dirección de semillero de investigación (SYNTHESIS), liderazgo de desarrolladores en Bentho, charlas de AI Safety y entrega bajo presión en hackathons.',
+        'Portabilidad Windows/Unix, dirección del semillero SYNTHESIS, coordinación de desarrolladores en Bentho y entregas bajo presión en hackathons.',
 
-      'resume.eyebrow': '03 · PARA HIRING MANAGERS (FDE / IA APLICADA)',
-      'resume.title': 'Resumen Ejecutivo de Hoja de Vida',
+      'resume.eyebrow': '03 / PARA HIRING MANAGERS (FDE / IA APLICADA)',
+      'resume.title': 'Resumen de Hoja de Vida',
       'resume.subtitle':
-        'Resumen limpio y verificable pensado para líderes de ingeniería y reclutadores técnicos. Imprime o guarda en PDF de 1 página directamente desde tu navegador.',
-      'resume.print': 'Imprimir / Guardar CV en PDF',
+        'Resumen directo y verificable para líderes de ingeniería y reclutadores técnicos. Imprime o guarda como PDF de 1 página desde el navegador.',
+      'resume.print': 'Imprimir / Guardar PDF',
       'resume.emailCta': 'Escribir para Entrevista',
-      'resume.expTitle': 'Experiencia y Liderazgo',
+      'resume.expTitle': 'Experiencia e Investigación',
       'resume.exp1Role': 'Co-fundador e Ingeniero de IA Forward Deployed',
       'resume.exp1b1':
         'Arquitectura y despliegue de RAG multi-tenant (Claris), Salesbots de WhatsApp, integraciones con Kommo CRM y Tienda Nube, evals y servidores MCP.',
       'resume.exp1b2':
-        'Entrega técnica directa con clientes en producción como Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital y Núcleo Educación.',
+        'Entrega de sistemas en producción con Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital y Núcleo Educación.',
       'resume.exp2Role': 'Líder de Investigación (Proyecto Tri)',
       'resume.exp2b1':
         'Dirección del sistema de sensado volumétrico 3D Wi-Fi CSI (4× ESP32-S3, hub Raspberry Pi, cavidad de Faraday y 3D Voxel Cross-Attention).',
       'resume.exp2b2': 'Publicación de repositorios abiertos de captura y localización 2D en <code>triceraptor-Usta</code>.',
-      'resume.exp3Role': 'Investigador en Machine Learning',
+      'resume.exp3Role': 'Investigador ML y Creador Open Source',
       'resume.exp3b1':
         'Desarrollo de aplicación móvil de tutoría socrática offline con LLM cuantizado (Gemma 4) para colegios rurales sin internet estable.',
       'resume.exp3b2':
-        'Modelo LightGBM para ventanas óptimas de mensajería (Proyecto Everwood, Dic 2026) y flujos de IA aplicada con Hospital San Rafael × Living Labs.',
+        'Predictor LightGBM de ventanas óptimas de mensajería (Proyecto Everwood, Dic 2026), flujos con Hospital San Rafael × Living Labs y herramientas abiertas (<code>headroom-windows-c</code>, <code>factcheck-lens</code>, <code>cite-lens</code>, <code>voxcube-stt</code>).',
 
       'resume.eduTitle': 'Educación y Distinciones',
       'resume.edu1Title': 'Ingeniería de Datos e Inteligencia Artificial',
       'resume.edu1Date': 'Últimos Semestres',
-      'resume.honorGpa': 'Promedio: 4.792 / 5.0',
-      'resume.honorSchol': 'Beca Académica del 100%',
-      'resume.honorAward': 'Premio Excelencia Tomasina 2025',
+      'resume.honorGpa': 'Promedio 4.792 / 5.0',
+      'resume.honorSchol': 'Beca 100%',
+      'resume.honorAward': 'Excelencia Tomasina 2025',
       'resume.edu2Title': 'Técnico en Sistemas',
-      'resume.compTitle': 'Logros Competitivos e Idiomas',
+      'resume.compTitle': 'Competencias e Idiomas',
       'resume.hack1':
-        '<strong>2.º Lugar — Hackathon de Limpieza y Normalización de Datos</strong>: depuración de datasets complejos y calidad de datos bajo presión.',
+        '<strong>Hackathon de Limpieza y Normalización de Datos</strong>: depuración de datasets complejos y calidad de datos bajo presión.',
       'resume.hack2':
-        '<strong>6.º Lugar — Hackathon de Programación Competitiva</strong>: resolución algorítmica y eficiencia de código.',
+        '<strong>Hackathon de Programación Competitiva</strong>: resolución algorítmica y eficiencia de ejecución.',
       'resume.langLine':
-        '<strong>Idiomas</strong>: Español (Nativo) · Inglés (B1-Alto, colaboración técnica y escrita lista para equipos remotos EST).',
+        '<strong>Idiomas</strong>: Español (Nativo) · Inglés (B1-Alto, colaboración escrita y técnica lista para equipos remotos EST).',
 
-      'sprint.eyebrow': '04 · PARA EMPRESAS Y EMPRENDEDORES (COLOMBIA / LATAM)',
+      'sprint.eyebrow': '04 / PARA EMPRESAS Y EMPRENDEDORES (COLOMBIA / LATAM)',
       'sprint.title': 'Sprint de 5 Días: Automatización IA y WhatsApp',
       'sprint.lead':
-        '¿Necesitas un sistema de IA funcionando en producción este mismo mes — no una presentación? Construyo automatizaciones con alcance cerrado en 5 días hábiles, con entrega limpia y sin atarte a licencias cerradas.',
+        '¿Necesitas una automatización funcionando en producción este mes y no una presentación de consultoría? Entrego flujos de IA con alcance cerrado en cinco días hábiles, documentación clara y propiedad total del código.',
       'sprint.d1':
         '<strong>Agentes de Ventas y Soporte en WhatsApp</strong> conectados directo a Kommo CRM, Google Sheets o Tienda Nube.',
       'sprint.d2':
-        '<strong>Asistentes RAG de Conocimiento</strong> entrenados con tus PDFs, catálogos y políticas, con citas verificables.',
+        '<strong>Asistentes RAG de Conocimiento</strong> sobre tus PDFs, catálogos y políticas, con citas verificables.',
       'sprint.d3':
-        '<strong>Pipelines OCR de Facturas y Documentos</strong> que extraen datos estructurados automáticamente a tu flujo contable o CRM.',
-      'sprint.s1Title': 'Auditoría y Arquitectura',
-      'sprint.s1Desc': 'Mapeamos el cuello de botella, definimos KPIs exactos y cerramos la especificación de 5 días.',
+        '<strong>Pipelines OCR de Facturas y Documentos</strong> que extraen campos estructurados directo a contabilidad o CRM.',
+      'sprint.s1Title': 'Auditoría y Especificación',
+      'sprint.s1Desc': 'Mapeamos el cuello de botella, definimos metas medibles y cerramos el alcance de 5 días.',
       'sprint.s2Title': 'Construcción, Integración y Pruebas',
       'sprint.s2Desc': 'Desarrollo del agente o pipeline, conexión de webhooks de WhatsApp/CRM y pruebas en casos borde.',
       'sprint.s3Title': 'Despliegue y Entrega Total',
-      'sprint.s3Desc': 'Salida a producción con monitoreo, documentación y propiedad 100% de tu código.',
-      'sprint.waCta': 'Hablar por WhatsApp',
+      'sprint.s3Desc': 'Salida a producción con logs, guía operativa y 100% de propiedad del repositorio.',
+      'sprint.waCta': 'Escribir por WhatsApp ↗',
       'sprint.emailCta': 'Agendar por Correo',
-      'sprint.footnote': 'Ingeniería directa · ES / EN · Cupos abiertos para diciembre',
+      'sprint.footnote': 'INGENIERÍA DIRECTA · ES / EN · CUPOS ABIERTOS EN DICIEMBRE',
 
-      'contact.eyebrow': '05 · CONSTRUYAMOS',
-      'contact.title': 'Contacto Directo',
+      'contact.eyebrow': '05 / CONTACTO DIRECTO',
+      'contact.title': 'Conversemos',
       'contact.subtitle':
-        '¿Buscas un Ingeniero de IA Forward Deployed / Applied AI para tu equipo, o quieres automatizar un proceso real en tu negocio? Escríbeme directo.',
+        '¿Buscas un Ingeniero de IA Forward Deployed / Applied AI para tu equipo, o quieres automatizar un proceso concreto? Escríbeme directo.',
       'contact.emailLabel': 'CORREO',
       'contact.copy': 'Copiar correo',
-      'contact.copied': '¡Copiado!',
+      'contact.copied': 'Copiado',
       'contact.ghHint': 'Repositorios open-source y código de investigación',
       'contact.liValue': 'Juan David Quijano Bustos ↗',
-      'contact.liHint': 'Experiencia, premios y mensajes directos',
+      'contact.liHint': 'Trayectoria, distinciones y mensajes',
       'contact.waHint': 'Canal más rápido para sprints de automatización',
 
-      'footer.note': 'Construido en HTML, CSS y JS puro. Inspirado en un Cubo de Rubik 3×3.',
+      'footer.note': 'HTML, CSS y JS estático · Listo para Cloudflare Pages',
       'footer.source': 'Código en GitHub ↗'
     }
   };
 
   let currentLang = 'en';
+  let statePermuted = false;
 
   function detectInitialLang() {
     const params = new URLSearchParams(window.location.search);
     const qLang = (params.get('lang') || '').toLowerCase();
-    if (qLang === 'es' || qLang === 'en') {
-      return qLang;
-    }
+    if (qLang === 'es' || qLang === 'en') return qLang;
     try {
       const saved = localStorage.getItem('quijano_lang');
       if (saved === 'es' || saved === 'en') return saved;
@@ -418,10 +433,9 @@
       btn.setAttribute('aria-pressed', String(active));
     });
 
-    // Update cube state caption if scrambled
-    const cubeStateEl = document.getElementById('cube-state-text');
-    if (cubeStateEl && cubeScrambled) {
-      cubeStateEl.textContent = dict['cube.stateScrambled'];
+    const caption = document.getElementById('state-caption');
+    if (caption && statePermuted) {
+      caption.textContent = dict['cube.stateScrambled'];
     }
 
     try {
@@ -430,7 +444,7 @@
   }
 
   // =========================================================================
-  // 2. Theme Toggle (Light / Dark)
+  // 2. Theme Toggle (Warm Ivory Light / Charcoal Dark)
   // =========================================================================
   const themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) {
@@ -445,7 +459,7 @@
   }
 
   // =========================================================================
-  // 3. Language Switcher Events
+  // 3. Language Switcher
   // =========================================================================
   document.querySelectorAll('.lang-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -457,10 +471,14 @@
   });
 
   // =========================================================================
-  // 4. Bento Grid Filter Tabs
+  // 4. Domain Filter Tabs (hides empty group headers automatically)
   // =========================================================================
   const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
-  const bentoCards = Array.from(document.querySelectorAll('.bento-card'));
+  const workCards = Array.from(document.querySelectorAll('.work-card'));
+  const groupProdLabel = document.getElementById('group-prod');
+  const gridProd = document.getElementById('grid-prod');
+  const groupOssLabel = document.getElementById('group-oss');
+  const gridOss = document.getElementById('grid-oss');
 
   function setFilter(category) {
     filterTabs.forEach((tab) => {
@@ -469,12 +487,23 @@
       tab.setAttribute('aria-selected', String(active));
     });
 
-    bentoCards.forEach((card) => {
+    workCards.forEach((card) => {
       const cats = (card.getAttribute('data-categories') || '').split(/\s+/);
       const match = category === 'all' || cats.includes(category);
       card.classList.toggle('is-hidden', !match);
       card.classList.remove('is-highlighted');
     });
+
+    if (gridProd && groupProdLabel) {
+      const visibleProd = gridProd.querySelectorAll('.work-card:not(.is-hidden)').length;
+      groupProdLabel.style.display = visibleProd ? '' : 'none';
+      gridProd.style.display = visibleProd ? '' : 'none';
+    }
+    if (gridOss && groupOssLabel) {
+      const visibleOss = gridOss.querySelectorAll('.work-card:not(.is-hidden)').length;
+      groupOssLabel.style.display = visibleOss ? '' : 'none';
+      gridOss.style.display = visibleOss ? '' : 'none';
+    }
   }
 
   filterTabs.forEach((tab) => {
@@ -484,95 +513,102 @@
   });
 
   // =========================================================================
-  // 5. Interactive 3x3 Rubik's Cube Face (Scramble / Solve / Jump)
+  // 5. Abstract 3x3 Hairline Modular State Matrix (Permute / Canonical / Jump)
   // =========================================================================
-  const rubikGrid = document.getElementById('rubik-grid');
-  const cubeTiles = rubikGrid ? Array.from(rubikGrid.querySelectorAll('.rubik-tile')) : [];
-  const originalColors = cubeTiles.map((t) => t.getAttribute('data-color'));
-  const cubePalette = ['blue', 'red', 'green', 'orange', 'yellow', 'slate'];
-  const cubeAlgorithms = [
-    "R U R' U'",
-    "F R U R' U' F'",
-    "R U2 R' U' R U' R'",
-    "L' U' L U'",
-    "M2 U M2 U2 M2 U M2"
+  const matrixEl = document.getElementById('state-matrix');
+  const cells = matrixEl ? Array.from(matrixEl.querySelectorAll('.state-cell')) : [];
+  const originalIndices = cells.map((c) => c.getAttribute('data-idx') || 'ink');
+  const swatchClasses = ['sq-blue', 'sq-red', 'sq-green', 'sq-orange', 'sq-yellow', 'sq-ink'];
+  const permCycles = [
+    '(1 3 9 7)(2 6 8 4)',
+    '(1 2 3)(4 6)(7 9 8)',
+    '(1 9)(2 8)(3 7)(4 6)',
+    '(1 4 7 8 9 6 3 2)'
   ];
-  const cubeStateEl = document.getElementById('cube-state-text');
-  const cubeMovesEl = document.getElementById('cube-moves');
-  let cubeScrambled = false;
-  let cubeAnimating = false;
+  const captionEl = document.getElementById('state-caption');
+  const cycleEl = document.getElementById('state-cycle');
+  const permuteBtn = document.getElementById('state-permute');
+  const resetBtn = document.getElementById('state-reset');
+  let animating = false;
+  let permStep = 0;
 
-  function triggerTileFlip(tile, delay, nextColor) {
-    setTimeout(() => {
-      tile.classList.add('is-flipping');
-      setTimeout(() => {
-        tile.setAttribute('data-color', nextColor);
-        tile.classList.remove('is-flipping');
-      }, 130);
-    }, delay);
+  function setCellSwatch(cell, idxName) {
+    const sq = cell.querySelector('.state-sq');
+    if (!sq) return;
+    swatchClasses.forEach((cls) => sq.classList.remove(cls));
+    sq.classList.add('sq-' + idxName);
   }
 
-  const scrambleBtn = document.getElementById('cube-scramble');
-  const solveBtn = document.getElementById('cube-solve');
+  if (permuteBtn && resetBtn && cells.length === 9) {
+    const outerOrder = [0, 1, 2, 5, 8, 7, 6, 3]; // clockwise perimeter permutation
 
-  if (scrambleBtn && solveBtn && cubeTiles.length === 9) {
-    scrambleBtn.addEventListener('click', () => {
-      if (cubeAnimating) return;
-      cubeAnimating = true;
-      cubeScrambled = true;
+    permuteBtn.addEventListener('click', () => {
+      if (animating) return;
+      animating = true;
+      statePermuted = true;
+      permStep = (permStep + 1) % outerOrder.length;
 
-      cubeTiles.forEach((tile, idx) => {
-        const randColor = cubePalette[(idx * 2 + Math.floor(Math.random() * cubePalette.length)) % cubePalette.length];
-        triggerTileFlip(tile, idx * 35, randColor);
+      outerOrder.forEach((cellPos, i) => {
+        const cell = cells[cellPos];
+        const nextIdx = originalIndices[outerOrder[(i + permStep) % outerOrder.length]];
+        setTimeout(() => {
+          cell.classList.add('is-permuting');
+          setTimeout(() => {
+            setCellSwatch(cell, nextIdx);
+            cell.classList.remove('is-permuting');
+          }, 90);
+        }, i * 28);
       });
 
-      if (cubeMovesEl) {
-        cubeMovesEl.textContent = cubeAlgorithms[Math.floor(Math.random() * cubeAlgorithms.length)];
+      if (cycleEl) {
+        cycleEl.textContent = 'σ = ' + permCycles[permStep % permCycles.length];
       }
-      if (cubeStateEl) {
-        cubeStateEl.textContent = TRANSLATIONS[currentLang]['cube.stateScrambled'];
+      if (captionEl) {
+        captionEl.textContent = TRANSLATIONS[currentLang]['cube.stateScrambled'];
       }
       setTimeout(() => {
-        cubeAnimating = false;
-      }, 480);
+        animating = false;
+      }, 360);
     });
 
-    solveBtn.addEventListener('click', () => {
-      if (cubeAnimating) return;
-      cubeAnimating = true;
+    resetBtn.addEventListener('click', () => {
+      if (animating) return;
+      animating = true;
+      permStep = 0;
 
-      if (cubeStateEl) {
-        cubeStateEl.textContent = TRANSLATIONS[currentLang]['cube.stateSolving'];
-      }
-      if (cubeMovesEl) {
-        cubeMovesEl.textContent = "R U R' U' · PLL ✓";
+      if (captionEl) {
+        captionEl.textContent = TRANSLATIONS[currentLang]['cube.stateSolving'];
       }
 
-      cubeTiles.forEach((tile, idx) => {
-        triggerTileFlip(tile, idx * 45, originalColors[idx]);
+      cells.forEach((cell, i) => {
+        setTimeout(() => {
+          cell.classList.add('is-permuting');
+          setTimeout(() => {
+            setCellSwatch(cell, originalIndices[i]);
+            cell.classList.remove('is-permuting');
+          }, 90);
+        }, i * 24);
       });
 
       setTimeout(() => {
-        cubeScrambled = false;
-        cubeAnimating = false;
-        if (cubeStateEl) {
-          cubeStateEl.textContent = TRANSLATIONS[currentLang]['cube.stateSolved'];
-        }
-      }, 560);
+        statePermuted = false;
+        animating = false;
+        if (cycleEl) cycleEl.textContent = 'σ = I';
+        if (captionEl) captionEl.textContent = TRANSLATIONS[currentLang]['cube.stateSolved'];
+      }, 380);
     });
 
-    // Clicking any tile resets filter to show it and smoothly highlights the target project
-    cubeTiles.forEach((tile) => {
-      tile.addEventListener('click', () => {
-        const targetId = tile.getAttribute('data-target');
+    cells.forEach((cell) => {
+      cell.addEventListener('click', () => {
+        const targetId = cell.getAttribute('data-target');
         setFilter('all');
         if (!targetId) return;
         const targetEl = document.getElementById(targetId);
         if (targetEl) {
           targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          if (targetEl.classList.contains('bento-card')) {
+          if (targetEl.classList.contains('work-card')) {
             targetEl.classList.add('is-highlighted');
-            setTimeout(() => targetEl.classList.remove('is-highlighted'), 1800);
+            setTimeout(() => targetEl.classList.remove('is-highlighted'), 1600);
           }
         }
       });
@@ -590,7 +626,7 @@
         copyEmailBtn.textContent = TRANSLATIONS[currentLang]['contact.copied'];
         setTimeout(() => {
           copyEmailBtn.textContent = TRANSLATIONS[currentLang]['contact.copy'];
-        }, 1800);
+        }, 1600);
       };
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -605,9 +641,7 @@
 
   const printBtn = document.getElementById('print-resume-btn');
   if (printBtn) {
-    printBtn.addEventListener('click', () => {
-      window.print();
-    });
+    printBtn.addEventListener('click', () => window.print());
   }
 
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -617,7 +651,6 @@
       const isOpen = siteNav.classList.toggle('open');
       mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
     });
-
     siteNav.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         siteNav.classList.remove('open');
@@ -626,6 +659,5 @@
     });
   }
 
-  // Initialize language on load
   applyLanguage(detectInitialLang());
 })();
