@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" width="380" height="156" role="img" aria-label="Bill-Analyst invoice OCR to structured table pipeline">
+  <rect width="380" height="156" fill="#F7F4ED"/>
+
+  <!-- Invoice Doc -->
+  <rect x="34" y="24" width="84" height="108" rx="5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <rect x="46" y="38" width="38" height="6" rx="1.5" fill="#18181B"/>
+  <rect x="46" y="52" width="60" height="4" rx="1" fill="#D6D1C7"/>
+  <rect x="46" y="62" width="48" height="4" rx="1" fill="#D6D1C7"/>
+  <!-- OCR Scan Line -->
+  <line x1="28" y1="78" x2="124" y2="78" stroke="#F38020" stroke-width="2"/>
+  <rect x="46" y="90" width="60" height="4" rx="1" fill="#D6D1C7"/>
+  <rect x="74" y="106" width="32" height="10" rx="2" fill="#FEFCE8" stroke="#D49B00" stroke-width="1"/>
+  <text x="90" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#A16207">TOTAL</text>
+
+  <line x1="126" y1="78" x2="160" y2="78" stroke="#18181B" stroke-width="1.2"/>
+  <polygon points="160,74 167,78 160,82" fill="#18181B"/>
+
+  <!-- Clean Extracted Table -->
+  <rect x="170" y="34" width="178" height="88" rx="6" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <rect x="170" y="34" width="178" height="22" rx="6" fill="#F4F1EA"/>
+  <text x="184" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#44403C">VENDOR</text>
+  <text x="256" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#44403C">TAX</text>
+  <text x="304" y="48.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#44403C">TOTAL</text>
+
+  <line x1="170" y1="78" x2="348" y2="78" stroke="#EAE5DC" stroke-width="1"/>
+  <line x1="170" y1="100" x2="348" y2="100" stroke="#EAE5DC" stroke-width="1"/>
+
+  <text x="184" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#141413">INV-041</text>
+  <text x="256" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#78716C">19%</text>
+  <text x="304" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#C94F0C">JSON ✓</text>
+
+  <text x="184" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#141413">INV-042</text>
+  <text x="256" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#78716C">19%</text>
+  <text x="304" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" font-weight="600" fill="#2F8F46">ETL ✓</text>
+
+</svg>

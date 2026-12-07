@@ -643,8 +643,25 @@ code {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 24px;
+  padding: 20px;
   transition: border-color var(--transition), background-color var(--transition);
+}
+
+.card-visual {
+  margin-bottom: 14px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #F7F4ED;
+  aspect-ratio: 380 / 156;
+}
+
+.card-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .work-card:hover {

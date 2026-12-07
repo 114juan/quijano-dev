@@ -47,9 +47,9 @@
 
       'p1.tag': 'Co-founder & FDE',
       'p1.date': 'Jun 2026 – Present',
-      'p1.title': 'Bentho — RAG, Agents & Adaptive Interfaces',
+      'p1.title': 'Bentho — RAG, Agents & RAG-to-Video',
       'p1.desc':
-        'Co-founded and shipped production AI products: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), an autonomous <strong>RAG-to-Video agentic pipeline</strong> (image, video &amp; voice synthesis) on self-hosted GPUs, custom <strong>prompt-cache &amp; agent-loop cost optimization</strong> (local-GPU vs. frontier-API routing), and self-configurable (RSI) interactive UIs.',
+        'Multi-tenant RAG (<strong>Claris</strong>), WhatsApp/CRM Salesbots, autonomous <strong>RAG-to-Video</strong> on self-hosted GPUs, custom <strong>cache-hit &amp; loop optimization</strong>, and adaptive RSI UIs.',
       'p1.clientsLabel': 'Deployed:',
       'p1.cta': 'Scope a 5-day build →',
 
@@ -57,57 +57,57 @@
       'p4.date': 'Apr – Sep 2026',
       'p4.title': 'Hospital San Rafael × Living Labs',
       'p4.desc':
-        'Developer focused on <strong>AI hardware infrastructure &amp; GPU orchestration</strong> — managing and synchronizing GPUs for local LLM inference, model quantization (<strong>GGUF / FP16 / int8</strong>), and fine-tuning workloads alongside Bentho\'s on-prem GPU stack.',
-      'p4.note': 'Institutional collaboration · Boyacá, Colombia',
+        '<strong>GPU orchestration</strong> developer synchronizing local GPUs for private LLM inference, <strong>GGUF / FP16 / int8</strong> quantization, and fine-tuning workloads.',
+      'p4.note': 'Boyacá, Colombia · Healthcare AI',
 
       'p3.tag': 'Technical Lead (16 Devs)',
       'p3.date': 'Apr – Sep 2026',
       'p3.title': 'Proyecto Everwood — Sales Optimization ML',
       'p3.desc':
-        'Served via Living Labs as <strong>Technical Lead of a 16-student engineering team</strong> owning data cleaning and sales-optimization ML modeling, and personally built and delivered the final <strong>Microsoft LightGBM</strong> model predicting optimal customer messaging windows.',
-      'p3.note': 'Private research · Architecture walkthrough in interview',
+        '<strong>Tech Lead of a 16-student team</strong> (data cleaning &amp; sales ML via Living Labs); built and delivered the final <strong>LightGBM</strong> model for optimal messaging windows.',
+      'p3.note': 'Private research · Walkthrough in interview',
 
       'p12.tag': '31st Research Summer Fellow',
       'p12.date': 'Jun – Jul 2026',
-      'p12.title': 'Programa Delfín · Tec de Monterrey — MindTrack',
+      'p12.title': 'Tec de Monterrey · MindTrack Pipeline',
       'p12.desc':
-        'Part of a 6-person international research team (Tec de Monterrey, Universidad de Colima, USTA Colombia, and a Data Science PhD candidate from China) on hospital-authorized, patient-consented mental-health pattern detection. Co-engineered large-scale multi-platform data extraction pipelines across <strong>TikTok, Instagram, and Facebook</strong> to build the ML training dataset.',
-      'p12.note': 'Programa Delfín · MindTrack Data Pipeline',
+        '6-person international team (Tec de Monterrey, Colima, USTA, China PhD). Co-engineered <strong>TikTok, Instagram &amp; Facebook</strong> extraction pipelines for consented mental-health ML.',
+      'p12.note': 'Programa Delfín · Research Fellowship',
 
       'p2.tag': 'Research Leader · SYNTHESIS',
       'p2.title': 'Proyecto Tri — 3D Wi-Fi CSI Sensing',
       'p2.desc':
-        'Leading wireless volumetric sensing research inside a Faraday cavity with <strong>4× ESP32-S3</strong> nodes, a <strong>Raspberry Pi</strong> edge hub, and <strong>3D Voxel Cross-Attention</strong> models to localize passive objects from Wi-Fi CSI without cameras.',
+        'Camera-free 3D object localization inside a Faraday cavity using <strong>4× ESP32-S3</strong>, a <strong>Raspberry Pi</strong> hub, and <strong>3D Voxel Cross-Attention</strong>.',
 
       'p5.tag': 'Researcher · SEEDIA',
-      'p5.title': 'SEEDIA — Offline Socratic Tutor (Gemma 4)',
+      'p5.title': 'SEEDIA — Offline Socratic Tutor',
       'p5.desc':
-        'On-device quantized <strong>Gemma 4</strong> Socratic tutoring mobile application built for rural high schools without stable internet — guiding students step by step instead of returning raw answers.',
-      'p5.note': 'University research · Rural STEM access',
+        'On-device quantized <strong>Gemma 4</strong> Socratic mobile tutor built for rural high schools with zero or unstable internet connectivity.',
+      'p5.note': 'University research · Rural STEM',
 
       'p10.tag': 'Windows Port & AI CLI',
       'p10.desc':
-        'Ported the Unix/macOS-only <code>headroom</code> AI CLI capacity tracker &amp; rotator to native Windows (<code>fcntl_compat.py</code> via <code>msvcrt.locking</code>, Windows Keyring, PowerShell installer) and added <strong>Grok (SuperGrok)</strong> &amp; <strong>Google Antigravity</strong> tracking, conversation-preserving <code>share-history</code> rotation, multi-seat org fingerprinting, and a live spend-velocity dashboard.',
+        'Native Windows port of <code>headroom</code> (<code>msvcrt.locking</code>, Keyring, PowerShell) + <strong>Grok &amp; Antigravity</strong> tracking, <code>share-history</code> session rotation, and live spend dashboard.',
 
       'p11.tag': 'News Verification',
       'p11.desc':
-        'Evidence-grounded news and claim verification engine (Python + FastAPI) with entity-conflict deduplication, zero-LLM query expansion, live URL redirect validation, two-stage geographic + LLM stance verification, bilingual (EN/ES) verdict aggregation, and index-cited logical fallacy analysis.',
+        'Evidence-grounded FastAPI claim verifier with live URL redirect checks, geo + LLM stance verification, bilingual EN/ES verdicts, and cited fallacy analysis.',
 
       'p6.tag': 'Citation Evals',
       'p6.desc':
-        'Zero-dependency Python library for deterministic quote verification across accents and punctuation, multi-tier Whisper/Parakeet <code>[start–end s]</code> transcript timestamp alignment, strict closed JSON-schema extraction, and cooldown-aware fallback chains.',
+        'Zero-dependency Python library for deterministic quote checks, exact <code>[start–end s]</code> transcript timestamp alignment, and closed-schema extraction.',
 
       'p7.tag': 'Audio Microservice',
       'p7.desc':
-        'PyTorch-free FastAPI + Docker Speech-to-Text microservice combining <strong>ONNX Parakeet</strong> with <strong>Silero VAD</strong> anti-hallucination gating, in-memory ffmpeg 16kHz PCM normalization, async backpressure control, and Prometheus <code>/metrics</code>.',
+        'PyTorch-free FastAPI + Docker STT service running <strong>ONNX Parakeet</strong> + <strong>Silero VAD</strong> gating, in-memory ffmpeg normalization, and <code>/metrics</code>.',
 
       'p8.tag': 'Edge-Cloud Vision',
       'p8.desc':
-        'Hybrid edge-cloud facial recognition and real-time tracking system combining <strong>YOLOv8 / DeepFace</strong> with containerized <strong>Docker</strong> workers, <strong>Redis</strong> state persistence, and low-latency <strong>MQTT</strong> dispatch to physical actuators.',
+        'Hybrid edge-cloud real-time facial tracking on <strong>YOLOv8 / DeepFace</strong> with Docker workers, Redis state, and low-latency MQTT actuator loops.',
 
       'p9.tag': 'Document OCR',
       'p9.desc':
-        'Automated invoice OCR and financial extraction workflow that parses unstructured PDFs and images into normalized tabular records for accounting analytics and downstream ETL jobs.',
+        'Automated invoice OCR workflow parsing unstructured PDFs and images into clean structured tables for accounting and ETL pipelines.',
 
       'arch.eyebrow': 'Architecture',
       'arch.title': 'Six-Domain Engineering Stack',
@@ -255,9 +255,9 @@
 
       'p1.tag': 'Co-fundador & FDE',
       'p1.date': 'Jun 2026 – Actualidad',
-      'p1.title': 'Bentho — RAG, Agentes e Interfaces Adaptativas',
+      'p1.title': 'Bentho — RAG, Agentes y RAG-to-Video',
       'p1.desc':
-        'Co-fundé y desplegué productos IA en producción: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), pipeline agéntico autónomo <strong>RAG-to-Video</strong> (síntesis de imagen, video y voz) sobre GPUs propios, capas de <strong>optimización de caché y ciclos de agentes</strong> (ruteo GPU local vs. API) e interfaces auto-configurables (RSI).',
+        'RAG multi-tenant (<strong>Claris</strong>), Salesbots WhatsApp/CRM, pipeline autónomo <strong>RAG-to-Video</strong> en GPUs propios, <strong>optimización de caché y ciclos</strong>, e interfaces RSI.',
       'p1.clientsLabel': 'Clientes:',
       'p1.cta': 'Cotizar sprint de 5 días →',
 
@@ -265,57 +265,57 @@
       'p4.date': 'Abr – Sep 2026',
       'p4.title': 'Hospital San Rafael × Living Labs',
       'p4.desc':
-        'Desarrollador enfocado en <strong>infraestructura de hardware IA y orquestación de GPUs</strong> — gestionando y sincronizando GPUs para inferencia local de LLMs, cuantización de modelos (<strong>GGUF / FP16 / int8</strong>) y fine-tuning junto al stack on-prem de Bentho.',
-      'p4.note': 'Colaboración institucional · Boyacá, Colombia',
+        '<strong>Orquestación de GPUs</strong> sincronizando hardware local para inferencia privada, cuantización <strong>GGUF / FP16 / int8</strong> y fine-tuning.',
+      'p4.note': 'Boyacá, Colombia · IA en Salud',
 
       'p3.tag': 'Líder Técnico (16 Devs)',
       'p3.date': 'Abr – Sep 2026',
-      'p3.title': 'Proyecto Everwood — ML de Optimización de Ventas',
+      'p3.title': 'Proyecto Everwood — ML de Ventas',
       'p3.desc':
-        'Vía Living Labs fui <strong>Líder Técnico de un equipo de 16 estudiantes</strong> a cargo de la limpieza de datos y modelado ML para optimización de ventas, y construí y entregué personalmente el modelo final <strong>Microsoft LightGBM</strong> para ventanas óptimas de mensajería.',
-      'p3.note': 'Investigación privada · Arquitectura disponible en entrevista',
+        '<strong>Líder Técnico de 16 estudiantes</strong> (limpieza de datos y ML de ventas vía Living Labs); autor del modelo final <strong>LightGBM</strong> de horarios óptimos.',
+      'p3.note': 'Investigación privada · Walkthrough en entrevista',
 
       'p12.tag': 'XXXI Verano de Investigación',
       'p12.date': 'Jun – Jul 2026',
-      'p12.title': 'Programa Delfín · Tec de Monterrey — MindTrack',
+      'p12.title': 'Tec de Monterrey · MindTrack Pipeline',
       'p12.desc':
-        'Integrante de un equipo internacional de 6 personas (Tec de Monterrey, Universidad de Colima, USTA Colombia y un doctorando en Ciencia de Datos de China) en investigación de detección de patrones de salud mental autorizada por hospital y pacientes. Co-diseñé pipelines a gran escala para extraer datos de <strong>TikTok, Instagram y Facebook</strong> para entrenar modelos ML.',
-      'p12.note': 'Programa Delfín · MindTrack Data Pipeline',
+        'Equipo internacional de 6 personas (Tec de Monterrey, Colima, USTA, PhD China). Co-diseñé pipelines de <strong>TikTok, Instagram y Facebook</strong> para ML en salud mental.',
+      'p12.note': 'Programa Delfín · Estancia Científica',
 
       'p2.tag': 'Líder de Investigación · SYNTHESIS',
       'p2.title': 'Proyecto Tri — Sensado 3D Wi-Fi CSI',
       'p2.desc':
-        'Dirección de investigación en sensado volumétrico inalámbrico dentro de una cavidad de Faraday con <strong>4× ESP32-S3</strong>, hub <strong>Raspberry Pi</strong> y modelos <strong>3D Voxel Cross-Attention</strong> para localizar objetos pasivos mediante Wi-Fi CSI sin cámaras.',
+        'Localización 3D sin cámaras dentro de cavidad de Faraday con <strong>4× ESP32-S3</strong>, hub <strong>Raspberry Pi</strong> y <strong>3D Voxel Cross-Attention</strong>.',
 
       'p5.tag': 'Investigador · SEEDIA',
-      'p5.title': 'SEEDIA — Tutor Socrático Offline (Gemma 4)',
+      'p5.title': 'SEEDIA — Tutor Socrático Offline',
       'p5.desc':
-        'Aplicación móvil con <strong>Gemma 4</strong> cuantizado en dispositivo para colegios rurales sin internet estable — guiando a estudiantes paso a paso con método socrático en lugar de entregar respuestas directas.',
-      'p5.note': 'Investigación universitaria · Acceso STEM rural',
+        'App móvil con <strong>Gemma 4</strong> cuantizado en dispositivo para colegios rurales sin conectividad estable.',
+      'p5.note': 'Investigación universitaria · STEM rural',
 
       'p10.tag': 'Port a Windows y CLI IA',
       'p10.desc':
-        'Porté a Windows nativo el monitor y rotador de cuota CLI <code>headroom</code> (antes solo Unix/macOS: <code>fcntl_compat.py</code> con <code>msvcrt.locking</code>, Windows Keyring, instalador PowerShell) y añadí soporte para <strong>Grok (SuperGrok)</strong> y <strong>Google Antigravity</strong>, rotación preservando conversación (<code>share-history</code>), huella multi-org y dashboard en vivo de velocidad de consumo.',
+        'Port nativo a Windows de <code>headroom</code> (<code>msvcrt.locking</code>, Keyring, PowerShell) + soporte <strong>Grok y Antigravity</strong>, rotación <code>share-history</code> y dashboard en vivo.',
 
       'p11.tag': 'Verificador de Noticias',
       'p11.desc':
-        'Motor de verificación de noticias y afirmaciones basado en evidencia (Python + FastAPI) con deduplicación por conflicto de entidades, expansión de consultas sin LLM, validación de redirecciones URL en vivo, verificación geográfica + postura en dos etapas, veredictos bilingües (EN/ES) y análisis de falacias citando fuentes.',
+        'Motor FastAPI basado en evidencia con validación de URLs en vivo, postura geo + LLM, veredictos bilingües EN/ES y análisis de falacias citando fuentes.',
 
       'p6.tag': 'Evals de Citas',
       'p6.desc':
-        'Librería Python sin dependencias externas para verificación determinista de citas (normalizando tildes y puntuación), alineación exacta a marcas de tiempo <code>[inicio–fin s]</code> de Whisper/Parakeet, extracción con esquema JSON cerrado y cadenas de respaldo con cooldown.',
+        'Librería Python sin dependencias para verificación literal de citas, alineación exacta <code>[inicio–fin s]</code> y extracción JSON cerrada.',
 
       'p7.tag': 'Microservicio de Audio',
       'p7.desc':
-        'Microservicio FastAPI + Docker de Speech-to-Text sin PyTorch que combina <strong>ONNX Parakeet</strong> con filtro anti-alucinaciones <strong>Silero VAD</strong>, normalización ffmpeg en memoria (16kHz PCM), control de concurrencia asíncrono y métricas Prometheus en <code>/metrics</code>.',
+        'Servicio STT FastAPI + Docker sin PyTorch con <strong>ONNX Parakeet</strong>, filtro <strong>Silero VAD</strong>, normalización ffmpeg en memoria y <code>/metrics</code>.',
 
       'p8.tag': 'Visión Edge-Cloud',
       'p8.desc':
-        'Plataforma híbrida de reconocimiento facial y rastreo en tiempo real que integra <strong>YOLOv8 / DeepFace</strong> con contenedores <strong>Docker</strong>, persistencia en <strong>Redis</strong> y envío de eventos por <strong>MQTT</strong> de baja latencia a actuadores físicos.',
+        'Seguimiento facial híbrido en tiempo real con <strong>YOLOv8 / DeepFace</strong>, workers Docker, Redis y eventos MQTT de baja latencia.',
 
       'p9.tag': 'OCR Documental',
       'p9.desc':
-        'Flujo automatizado de OCR de facturas y extracción financiera que convierte PDFs e imágenes no estructuradas en tablas normalizadas listas para contabilidad y procesos ETL.',
+        'Flujo OCR automatizado que convierte facturas en PDF e imagen a tablas estructuradas listas para contabilidad y ETL.',
 
       'arch.eyebrow': 'Arquitectura',
       'arch.title': 'Stack de Ingeniería en Seis Dominios',

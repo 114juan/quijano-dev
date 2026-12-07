@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" width="380" height="156" role="img" aria-label="Bentho RAG-to-Video and agent routing architecture">
+  <rect width="380" height="156" fill="#F7F4ED"/>
+
+  <!-- Source Knowledge -->
+  <rect x="20" y="34" width="76" height="40" rx="5" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <text x="58" y="51" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#141413">RAG KB</text>
+  <text x="58" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#78716C">Claris</text>
+
+  <rect x="20" y="86" width="76" height="36" rx="5" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <text x="58" y="108" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#57534E">CRM / Web</text>
+
+  <!-- Connectors -->
+  <path d="M 96 54 L 128 74 M 96 104 L 128 84" stroke="#B8B1A6" stroke-width="1.2" fill="none"/>
+
+  <!-- Central Cache & Hybrid Router -->
+  <rect x="128" y="42" width="114" height="72" rx="6" fill="#FFF5EC" stroke="#F38020" stroke-width="1.5"/>
+  <text x="185" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#C94F0C">CACHE + ROUTER</text>
+  <rect x="140" y="74" width="90" height="14" rx="3" fill="#FFFFFF" stroke="#F5C49B" stroke-width="1"/>
+  <text x="185" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#44403C">GPU Local / API</text>
+  <text x="185" y="104" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#78716C">Loop &amp; Context Opt</text>
+
+  <!-- Output Connectors -->
+  <path d="M 242 62 L 268 44 M 242 78 L 268 78 M 242 94 L 268 112" stroke="#F38020" stroke-width="1.2" fill="none"/>
+
+  <!-- Outputs -->
+  <rect x="268" y="26" width="92" height="30" rx="5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <text x="314" y="45" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#141413">RAG→Video</text>
+
+  <rect x="268" y="63" width="92" height="30" rx="5" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <text x="314" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#44403C">Salesbots</text>
+
+  <rect x="268" y="100" width="92" height="30" rx="5" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <text x="314" y="119" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#44403C">RSI Agent UI</text>
+
+</svg>

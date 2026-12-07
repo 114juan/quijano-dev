@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" width="380" height="156" role="img" aria-label="GPU orchestration and model quantization pipeline">
+  <rect width="380" height="156" fill="#F7F4ED"/>
+
+  <!-- 3 Synchronized GPU Nodes -->
+  <rect x="24" y="28" width="94" height="28" rx="4" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <rect x="32" y="37" width="8" height="10" rx="1.5" fill="#D93832"/>
+  <text x="48" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#141413">GPU 0</text>
+  <text x="108" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#78716C">SYNC</text>
+
+  <rect x="24" y="64" width="94" height="28" rx="4" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <rect x="32" y="73" width="8" height="10" rx="1.5" fill="#F38020"/>
+  <text x="48" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#141413">GPU 1</text>
+  <text x="108" y="82" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#78716C">SYNC</text>
+
+  <rect x="24" y="100" width="94" height="28" rx="4" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <rect x="32" y="109" width="8" height="10" rx="1.5" fill="#78716C"/>
+  <text x="48" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#44403C">GPU N</text>
+  <text x="108" y="118" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#78716C">POOL</text>
+
+  <!-- Sync Bus -->
+  <path d="M 118 42 L 146 78 M 118 78 L 146 78 M 118 114 L 146 78" stroke="#B8B1A6" stroke-width="1.2" fill="none"/>
+
+  <!-- Quantization Block -->
+  <rect x="146" y="46" width="96" height="64" rx="6" fill="#FFF5EC" stroke="#F38020" stroke-width="1.4"/>
+  <text x="194" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#C94F0C">QUANTIZE</text>
+  <text x="194" y="86" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#44403C">GGUF · FP16</text>
+  <text x="194" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#78716C">int8 · LoRA</text>
+
+  <line x1="242" y1="78" x2="266" y2="78" stroke="#F38020" stroke-width="1.3"/>
+
+  <!-- Private Serving -->
+  <rect x="266" y="38" width="90" height="36" rx="5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <text x="311" y="54" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#141413">Local LLM</text>
+  <text x="311" y="67" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#78716C">Private Infer</text>
+
+  <rect x="266" y="84" width="90" height="34" rx="5" fill="#FFFFFF" stroke="#D6D1C7" stroke-width="1.2"/>
+  <text x="311" y="105" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#44403C">Fine-Tuning</text>
+
+</svg>

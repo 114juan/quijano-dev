@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" width="380" height="156" role="img" aria-label="factcheck-lens evidence-grounded news verification flow">
+  <rect width="380" height="156" fill="#F7F4ED"/>
+
+  <rect x="18" y="54" width="76" height="48" rx="5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.2"/>
+  <text x="56" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#141413">Claim</text>
+  <text x="56" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#78716C">EN / ES</text>
+
+  <line x1="94" y1="78" x2="122" y2="78" stroke="#B8B1A6" stroke-width="1.2"/>
+
+  <rect x="122" y="34" width="118" height="88" rx="6" fill="#FFFFFF" stroke="#D93832" stroke-width="1.4"/>
+  <text x="181" y="56" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#B91C1C">EVIDENCE CHECK</text>
+  <text x="181" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#44403C">URL Redirects</text>
+  <text x="181" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#44403C">Geo + LLM Stance</text>
+  <text x="181" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#78716C">Fallacy Index</text>
+
+  <line x1="240" y1="78" x2="266" y2="78" stroke="#D93832" stroke-width="1.2"/>
+
+  <rect x="266" y="48" width="94" height="60" rx="6" fill="#FFF5EC" stroke="#F38020" stroke-width="1.4"/>
+  <text x="313" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#C94F0C">VERDICT</text>
+  <text x="313" y="92" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2" fill="#44403C">Cited Sources</text>
+
+</svg>

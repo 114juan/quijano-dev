@@ -227,13 +227,16 @@
         <div class="card-grid" id="grid-prod">
           <!-- 1. BENTHO -->
           <article class="work-card" id="proj-bentho" data-categories="rag infra">
+            <div class="card-visual">
+              <img src="assets/cards/bentho.svg" alt="Bentho RAG-to-Video and hybrid cache-routing architecture" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-orange"></span><span data-i18n="p1.tag">Co-founder &amp; FDE</span></span>
               <span class="card-date" data-i18n="p1.date">Jun 2026 – Present</span>
             </div>
-            <h3 class="card-title" data-i18n="p1.title">Bentho — RAG, Agents &amp; Adaptive Interfaces</h3>
+            <h3 class="card-title" data-i18n="p1.title">Bentho — RAG, Agents &amp; RAG-to-Video</h3>
             <p class="card-desc" data-i18n="p1.desc">
-              Co-founded and shipped production AI products: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), an autonomous <strong>RAG-to-Video agentic pipeline</strong> (image, video &amp; voice synthesis) on self-hosted GPUs, custom <strong>prompt-cache &amp; agent-loop cost optimization</strong> (local-GPU vs. frontier-API routing), and self-configurable (RSI) interactive UIs.
+              Multi-tenant RAG (<strong>Claris</strong>), WhatsApp/CRM Salesbots, autonomous <strong>RAG-to-Video</strong> on self-hosted GPUs, custom <strong>cache-hit &amp; loop optimization</strong>, and adaptive RSI UIs.
             </p>
             <div class="client-row" aria-label="Production clients">
               <span class="client-label" data-i18n="p1.clientsLabel">Deployed:</span>
@@ -244,7 +247,7 @@
               <span>Núcleo Educación</span>
             </div>
             <div class="tag-row">
-              <span>RAG / Evals</span><span>RAG-to-Video</span><span>Prompt Caching</span><span>Context Eng.</span><span>Agentic RSI UI</span><span>Self-Hosted GPU</span>
+              <span>RAG-to-Video</span><span>Prompt Caching</span><span>Context Eng.</span><span>RSI UI</span><span>Self-Hosted GPU</span>
             </div>
             <div class="card-footer">
               <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">bentho.ai ↗</a>
@@ -254,70 +257,82 @@
 
           <!-- 2. HOSPITAL SAN RAFAEL x LIVING LABS -->
           <article class="work-card" id="proj-hospital" data-categories="infra rag">
+            <div class="card-visual">
+              <img src="assets/cards/gpu-sanrafael.svg" alt="Multi-GPU synchronization, GGUF quantization, and local LLM serving" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-red"></span><span data-i18n="p4.tag">GPU Infra · Living Labs</span></span>
               <span class="card-date" data-i18n="p4.date">Apr – Sep 2026</span>
             </div>
             <h3 class="card-title" data-i18n="p4.title">Hospital San Rafael × Living Labs</h3>
             <p class="card-desc" data-i18n="p4.desc">
-              Developer focused on <strong>AI hardware infrastructure &amp; GPU orchestration</strong> — managing and synchronizing GPUs for local LLM inference, model quantization (<strong>GGUF / FP16 / int8</strong>), and fine-tuning workloads alongside Bentho's on-prem GPU stack.
+              <strong>GPU orchestration</strong> developer synchronizing local GPUs for private LLM inference, <strong>GGUF / FP16 / int8</strong> quantization, and fine-tuning workloads.
             </p>
             <div class="tag-row">
-              <span>GPU Orchestration</span><span>Local Inference</span><span>Quantization</span><span>Fine-Tuning</span><span>Healthcare AI</span>
+              <span>GPU Orchestration</span><span>Quantization</span><span>Fine-Tuning</span><span>Local LLM</span>
             </div>
             <div class="card-footer">
-              <span class="card-note" data-i18n="p4.note">Institutional collaboration · Boyacá, Colombia</span>
+              <span class="card-note" data-i18n="p4.note">Boyacá, Colombia · Healthcare AI</span>
             </div>
           </article>
 
           <!-- 3. PROYECTO EVERWOOD (via Living Labs) -->
           <article class="work-card" id="proj-everwood" data-categories="ml">
+            <div class="card-visual">
+              <img src="assets/cards/everwood.svg" alt="LightGBM gradient boosting tree and optimal customer messaging peak curve" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-green"></span><span data-i18n="p3.tag">Technical Lead (16 Devs)</span></span>
               <span class="card-date" data-i18n="p3.date">Apr – Sep 2026</span>
             </div>
             <h3 class="card-title" data-i18n="p3.title">Proyecto Everwood — Sales Optimization ML</h3>
             <p class="card-desc" data-i18n="p3.desc">
-              Served via Living Labs as <strong>Technical Lead of a 16-student engineering team</strong> owning data cleaning and sales-optimization ML modeling, and personally built and delivered the final <strong>Microsoft LightGBM</strong> model predicting optimal customer messaging windows.
+              <strong>Tech Lead of a 16-student team</strong> (data cleaning &amp; sales ML via Living Labs); built and delivered the final <strong>LightGBM</strong> model for optimal messaging windows.
             </p>
             <div class="tag-row">
-              <span>Tech Lead (16)</span><span>LightGBM</span><span>Sales ML</span><span>Data Cleaning</span><span>Living Labs</span>
+              <span>Tech Lead (16)</span><span>LightGBM</span><span>Sales ML</span><span>Living Labs</span>
             </div>
             <div class="card-footer">
-              <span class="card-note" data-i18n="p3.note">Private research · Architecture walkthrough in interview</span>
+              <span class="card-note" data-i18n="p3.note">Private research · Walkthrough in interview</span>
             </div>
           </article>
 
           <!-- 4. PROGRAMA DELFIN — TECNOLOGICO DE MONTERREY (MINDTRACK) -->
           <article class="work-card" id="proj-delfin" data-categories="ml rag">
+            <div class="card-visual">
+              <img src="assets/cards/mindtrack.svg" alt="MindTrack TikTok, Instagram, and Facebook consent-based extraction pipeline" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-blue"></span><span data-i18n="p12.tag">31st Research Summer Fellow</span></span>
               <span class="card-date" data-i18n="p12.date">Jun – Jul 2026</span>
             </div>
-            <h3 class="card-title" data-i18n="p12.title">Programa Delfín · Tec de Monterrey — MindTrack</h3>
+            <h3 class="card-title" data-i18n="p12.title">Tec de Monterrey · MindTrack Pipeline</h3>
             <p class="card-desc" data-i18n="p12.desc">
-              Part of a 6-person international research team (Tec de Monterrey, Universidad de Colima, USTA Colombia, and a Data Science PhD candidate from China) on hospital-authorized, patient-consented mental-health pattern detection. Co-engineered large-scale multi-platform data extraction pipelines across <strong>TikTok, Instagram, and Facebook</strong> to build the ML training dataset.
+              6-person international team (Tec de Monterrey, Colima, USTA, China PhD). Co-engineered <strong>TikTok, Instagram &amp; Facebook</strong> extraction pipelines for consented mental-health ML.
             </p>
             <div class="tag-row">
-              <span>Tec de Monterrey</span><span>TikTok / IG / FB</span><span>Data Pipelines</span><span>NLP / ML</span><span>Python</span>
+              <span>Tec de Monterrey</span><span>TikTok / IG / FB</span><span>Data Pipelines</span><span>NLP</span>
             </div>
             <div class="card-footer">
-              <span class="card-note" data-i18n="p12.note">Programa Delfín · MindTrack Data Pipeline</span>
+              <span class="card-note" data-i18n="p12.note">Programa Delfín · Research Fellowship</span>
             </div>
           </article>
 
           <!-- 5. PROYECTO TRI -->
           <article class="work-card" id="proj-tri" data-categories="infra ml">
+            <div class="card-visual">
+              <img src="assets/cards/proyecto-tri.svg" alt="Proyecto Tri 4x ESP32-S3 Wi-Fi CSI volumetric 3D voxel attention" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-orange"></span><span data-i18n="p2.tag">Research Leader · SYNTHESIS</span></span>
               <span class="card-date">2025 – 2026</span>
             </div>
             <h3 class="card-title" data-i18n="p2.title">Proyecto Tri — 3D Wi-Fi CSI Sensing</h3>
             <p class="card-desc" data-i18n="p2.desc">
-              Leading wireless volumetric sensing research inside a Faraday cavity with <strong>4× ESP32-S3</strong> nodes, a <strong>Raspberry Pi</strong> edge hub, and <strong>3D Voxel Cross-Attention</strong> models to localize passive objects from Wi-Fi CSI without cameras.
+              Camera-free 3D object localization inside a Faraday cavity using <strong>4× ESP32-S3</strong>, a <strong>Raspberry Pi</strong> hub, and <strong>3D Voxel Cross-Attention</strong>.
             </p>
             <div class="tag-row">
-              <span>ESP32-S3</span><span>Raspberry Pi</span><span>Wi-Fi CSI</span><span>3D Attention</span><span>C++ / Python</span>
+              <span>ESP32-S3</span><span>Raspberry Pi</span><span>Wi-Fi CSI</span><span>3D Attention</span>
             </div>
             <div class="card-footer">
               <a href="https://github.com/triceraptor-Usta/tri-captura-csi" target="_blank" rel="noopener noreferrer" class="card-link">tri-captura-csi ↗</a>
@@ -327,19 +342,22 @@
 
           <!-- 6. SEEDIA RESEARCH -->
           <article class="work-card" id="proj-seedia" data-categories="infra rag">
+            <div class="card-visual">
+              <img src="assets/cards/seedia.svg" alt="SEEDIA offline quantized Gemma 4 Socratic tutoring mobile app" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-yellow"></span><span data-i18n="p5.tag">Researcher · SEEDIA</span></span>
               <span class="card-date">2025 – 2026</span>
             </div>
-            <h3 class="card-title" data-i18n="p5.title">SEEDIA — Offline Socratic Tutor (Gemma 4)</h3>
+            <h3 class="card-title" data-i18n="p5.title">SEEDIA — Offline Socratic Tutor</h3>
             <p class="card-desc" data-i18n="p5.desc">
-              On-device quantized <strong>Gemma 4</strong> Socratic tutoring mobile application built for rural high schools without stable internet — guiding students step by step instead of returning raw answers.
+              On-device quantized <strong>Gemma 4</strong> Socratic mobile tutor built for rural high schools with zero or unstable internet connectivity.
             </p>
             <div class="tag-row">
-              <span>Gemma 4</span><span>Quantized LLMs</span><span>On-Device AI</span><span>Rural EdTech</span>
+              <span>Gemma 4</span><span>Quantized LLM</span><span>On-Device AI</span><span>EdTech</span>
             </div>
             <div class="card-footer">
-              <span class="card-note" data-i18n="p5.note">University research · Rural STEM access</span>
+              <span class="card-note" data-i18n="p5.note">University research · Rural STEM</span>
             </div>
           </article>
         </div>
@@ -351,18 +369,21 @@
         </div>
 
         <div class="card-grid" id="grid-oss">
-          <!-- 7. HEADROOM-WINDOWS-C -->
+          <!-- 7. HEADROOM-WINDOWS-C (REAL SCREENSHOT) -->
           <article class="work-card" id="proj-headroom" data-categories="oss infra">
+            <div class="card-visual">
+              <img src="assets/cards/headroom-paper.png" alt="headroom-windows-c live Paper-theme AI CLI capacity dashboard screenshot" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-ink"></span><span data-i18n="p10.tag">Windows Port &amp; AI CLI</span></span>
               <span class="card-date">WINDOWS / PY</span>
             </div>
             <h3 class="card-title">headroom-windows-c</h3>
             <p class="card-desc" data-i18n="p10.desc">
-              Ported the Unix/macOS-only <code>headroom</code> AI CLI capacity tracker &amp; rotator to native Windows (<code>fcntl_compat.py</code> via <code>msvcrt.locking</code>, Windows Keyring, PowerShell installer) and added <strong>Grok (SuperGrok)</strong> &amp; <strong>Google Antigravity</strong> tracking, conversation-preserving <code>share-history</code> rotation, multi-seat org fingerprinting, and a live spend-velocity dashboard.
+              Native Windows port of <code>headroom</code> (<code>msvcrt.locking</code>, Keyring, PowerShell) + <strong>Grok &amp; Antigravity</strong> tracking, <code>share-history</code> session rotation, and live spend dashboard.
             </p>
             <div class="tag-row">
-              <span>Python</span><span>Windows Port</span><span>msvcrt</span><span>PowerShell</span><span>Keyring</span><span>AI CLI</span>
+              <span>Python</span><span>Windows Port</span><span>PowerShell</span><span>Keyring</span><span>AI CLI</span>
             </div>
             <div class="card-footer">
               <a href="https://github.com/114juan/headroom-windows-c" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/headroom-windows-c ↗</a>
@@ -371,16 +392,19 @@
 
           <!-- 8. FACTCHECK-LENS -->
           <article class="work-card" id="proj-factcheck" data-categories="oss rag">
+            <div class="card-visual">
+              <img src="assets/cards/factcheck-lens.svg" alt="factcheck-lens evidence-grounded news verification flow" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-red"></span><span data-i18n="p11.tag">News Verification</span></span>
               <span class="card-date">MIT</span>
             </div>
             <h3 class="card-title">factcheck-lens</h3>
             <p class="card-desc" data-i18n="p11.desc">
-              Evidence-grounded news and claim verification engine (Python + FastAPI) with entity-conflict deduplication, zero-LLM query expansion, live URL redirect validation, two-stage geographic + LLM stance verification, bilingual (EN/ES) verdict aggregation, and index-cited logical fallacy analysis.
+              Evidence-grounded FastAPI claim verifier with live URL redirect checks, geo + LLM stance verification, bilingual EN/ES verdicts, and cited fallacy analysis.
             </p>
             <div class="tag-row">
-              <span>Python</span><span>FastAPI</span><span>Fact-Checking</span><span>RAG</span><span>EN / ES</span><span>Pytest</span>
+              <span>Python</span><span>FastAPI</span><span>Fact-Checking</span><span>EN / ES</span><span>Pytest</span>
             </div>
             <div class="card-footer">
               <a href="https://github.com/114juan/factcheck-lens" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/factcheck-lens ↗</a>
@@ -389,16 +413,19 @@
 
           <!-- 9. CITE-LENS -->
           <article class="work-card" id="proj-citelens" data-categories="oss rag">
+            <div class="card-visual">
+              <img src="assets/cards/cite-lens.svg" alt="cite-lens literal quote verification and transcript timestamp snapping" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-blue"></span><span data-i18n="p6.tag">Citation Evals</span></span>
               <span class="card-date">MIT</span>
             </div>
             <h3 class="card-title">cite-lens</h3>
             <p class="card-desc" data-i18n="p6.desc">
-              Zero-dependency Python library for deterministic quote verification across accents and punctuation, multi-tier Whisper/Parakeet <code>[start–end s]</code> transcript timestamp alignment, strict closed JSON-schema extraction, and cooldown-aware fallback chains.
+              Zero-dependency Python library for deterministic quote checks, exact <code>[start–end s]</code> transcript timestamp alignment, and closed-schema extraction.
             </p>
             <div class="tag-row">
-              <span>Python</span><span>Citation Evals</span><span>RAG Grounding</span><span>Timestamps</span><span>Pytest</span>
+              <span>Python</span><span>Citation Evals</span><span>Timestamps</span><span>Pytest</span>
             </div>
             <div class="card-footer">
               <a href="https://github.com/114juan/cite-lens" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/cite-lens ↗</a>
@@ -407,16 +434,19 @@
 
           <!-- 10. VOXCUBE-STT -->
           <article class="work-card" id="proj-voxcube" data-categories="oss infra">
+            <div class="card-visual">
+              <img src="assets/cards/voxcube-stt.svg" alt="voxcube-stt PyTorch-free Silero VAD and ONNX Parakeet STT service" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-orange"></span><span data-i18n="p7.tag">Audio Microservice</span></span>
               <span class="card-date">MIT</span>
             </div>
             <h3 class="card-title">voxcube-stt</h3>
             <p class="card-desc" data-i18n="p7.desc">
-              PyTorch-free FastAPI + Docker Speech-to-Text microservice combining <strong>ONNX Parakeet</strong> with <strong>Silero VAD</strong> anti-hallucination gating, in-memory ffmpeg 16kHz PCM normalization, async backpressure control, and Prometheus <code>/metrics</code>.
+              PyTorch-free FastAPI + Docker STT service running <strong>ONNX Parakeet</strong> + <strong>Silero VAD</strong> gating, in-memory ffmpeg normalization, and <code>/metrics</code>.
             </p>
             <div class="tag-row">
-              <span>ONNX Runtime</span><span>Parakeet</span><span>Silero VAD</span><span>FastAPI</span><span>Docker</span>
+              <span>ONNX Runtime</span><span>Parakeet</span><span>Silero VAD</span><span>Docker</span>
             </div>
             <div class="card-footer">
               <a href="https://github.com/114juan/voxcube-stt" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/voxcube-stt ↗</a>
@@ -425,13 +455,16 @@
 
           <!-- 11. MOSASAURUS-FACEREC -->
           <article class="work-card" id="proj-mos" data-categories="oss ml infra">
+            <div class="card-visual">
+              <img src="assets/cards/mosasaurus.svg" alt="Mosasaurus-FaceRec hybrid edge-cloud YOLOv8 DeepFace MQTT architecture" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-green"></span><span data-i18n="p8.tag">Edge-Cloud Vision</span></span>
               <span class="card-date">PUBLIC</span>
             </div>
             <h3 class="card-title">Mosasaurus-FaceRec</h3>
             <p class="card-desc" data-i18n="p8.desc">
-              Hybrid edge-cloud facial recognition and real-time tracking system combining <strong>YOLOv8 / DeepFace</strong> with containerized <strong>Docker</strong> workers, <strong>Redis</strong> state persistence, and low-latency <strong>MQTT</strong> dispatch to physical actuators.
+              Hybrid edge-cloud real-time facial tracking on <strong>YOLOv8 / DeepFace</strong> with Docker workers, Redis state, and low-latency MQTT actuator loops.
             </p>
             <div class="tag-row">
               <span>YOLOv8</span><span>DeepFace</span><span>Docker</span><span>Redis</span><span>MQTT</span>
@@ -443,16 +476,19 @@
 
           <!-- 12. BILL-ANALYST -->
           <article class="work-card" id="proj-bill" data-categories="oss ml">
+            <div class="card-visual">
+              <img src="assets/cards/bill-analyst.svg" alt="Bill-Analyst invoice OCR to normalized table pipeline" loading="lazy" width="380" height="156" />
+            </div>
             <div class="card-meta">
               <span class="card-domain"><span class="idx-dot sq-yellow"></span><span data-i18n="p9.tag">Document OCR</span></span>
               <span class="card-date">PUBLIC</span>
             </div>
             <h3 class="card-title">Bill-Analyst</h3>
             <p class="card-desc" data-i18n="p9.desc">
-              Automated invoice OCR and financial extraction workflow that parses unstructured PDFs and images into normalized tabular records for accounting analytics and downstream ETL jobs.
+              Automated invoice OCR workflow parsing unstructured PDFs and images into clean structured tables for accounting and ETL pipelines.
             </p>
             <div class="tag-row">
-              <span>Python</span><span>Invoice OCR</span><span>PDF Parsing</span><span>ETL</span><span>Automation</span>
+              <span>Python</span><span>Invoice OCR</span><span>PDF Parsing</span><span>ETL</span>
             </div>
             <div class="card-footer">
               <a href="https://github.com/114juan/Bill-Analyst" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/Bill-Analyst ↗</a>
