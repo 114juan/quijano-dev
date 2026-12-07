@@ -14,17 +14,17 @@
       'nav.sprint': '5-Day Sprint',
       'nav.contact': 'Contact',
 
-      'hero.badge': 'Open to Remote FDE / Applied AI Roles & Dec Automation Sprints · EST',
+      'hero.badge': 'Open to FDE / Applied AI Roles & Dec Automation Sprints',
       'hero.role': 'Forward Deployed AI Engineer & Co-founder at Bentho.',
       'hero.lead':
-        'Final-semester Data &amp; AI Engineering student in Tunja, Colombia (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I extract and centralize messy public/web and operational data into zero-friction AI products — from multi-tenant RAG, adaptive agentic dashboards (<a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">bentho.ai</a>), and on-prem GPU quantization to LightGBM forecasting and 3D Wi-Fi CSI edge sensing.',
+        'Forward Deployed AI Engineer &amp; Co-founder at <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> based in Tunja, Colombia (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I extract and centralize messy public/web and operational data into zero-friction AI products — from multi-tenant RAG, adaptive agentic dashboards, and self-hosted GPU quantization to LightGBM forecasting and 3D Wi-Fi CSI edge sensing.',
       'hero.ctaHiring': 'Resume & Hiring Info',
       'hero.ctaClient': '5-Day Automation Sprint',
 
       'metrics.gpa': 'GPA · 100% Scholarship',
       'metrics.lead': 'Everwood Sales ML',
       'metrics.delfin': 'Delfín Research Fellow',
-      'metrics.tz': 'Tunja, CO · Remote Ready',
+      'metrics.tz': 'Tunja, Boyacá',
 
       'sculpt.open': 'View →',
       'sculpt.next': 'Next face',
@@ -176,7 +176,7 @@
       'resume.comm1':
         '<strong>Community &amp; Events</strong>: PlatziConf Bogotá (Aug 2026), University AI Safety Keynote (Nov 2026), Python tutoring &amp; IEEE WIE STEM workshops.',
       'resume.langLine':
-        '<strong>Languages</strong>: Spanish (Native) · English (B1-High, clear written and technical collaboration for US/LATAM EST teams).',
+        '<strong>Languages</strong>: Spanish (Native) · English (B1-High, clear written and technical collaboration).',
 
       'sprint.eyebrow': 'For Businesses & Founders',
       'sprint.title': '5-Day AI & WhatsApp Automation Sprint',
@@ -206,7 +206,7 @@
       'contact.copy': 'Copy address',
       'contact.copied': 'Copied',
       'contact.ghHint': 'Open-source repos & research code',
-      'contact.liValue': 'Juan David Quijano Bustos ↗',
+      'contact.liValue': 'linkedin.com/in/juandavidquijano ↗',
       'contact.liHint': 'Background, honors & messages',
       'contact.waHint': 'Fastest channel for automation sprints',
 
@@ -223,17 +223,17 @@
       'nav.sprint': 'Sprint 5 Días',
       'nav.contact': 'Contacto',
 
-      'hero.badge': 'Disponible para roles FDE / IA Aplicada Remotos y Sprints de Automatización · EST',
+      'hero.badge': 'Disponible para roles FDE / IA Aplicada y Sprints de Automatización',
       'hero.role': 'Ingeniero de IA Forward Deployed y Co-fundador en Bentho.',
       'hero.lead':
-        'Estudiante de últimos semestres de Ingeniería de Datos e IA en Tunja, Colombia (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Extraigo, centralizo y analizo datos públicos/web y operativos para convertirlos en productos de IA sin fricción — desde RAG multi-tenant, dashboards agénticos adaptativos (<a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">bentho.ai</a>) y cuantización GPU local hasta modelos LightGBM y sensado 3D Wi-Fi CSI.',
+        'Ingeniero de IA Forward Deployed y Co-fundador en <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> desde Tunja, Colombia (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Extraigo, centralizo y analizo datos públicos/web y operativos para convertirlos en productos de IA sin fricción — desde RAG multi-tenant, dashboards agénticos adaptativos y cuantización GPU local hasta modelos LightGBM y sensado 3D Wi-Fi CSI.',
       'hero.ctaHiring': 'Hoja de Vida y Perfil',
       'hero.ctaClient': 'Sprint de Automatización (5 Días)',
 
       'metrics.gpa': 'Promedio · Beca 100%',
       'metrics.lead': 'Líder ML Everwood',
       'metrics.delfin': 'Verano Delfín Tec MTY',
-      'metrics.tz': 'Tunja, CO · Remoto EST',
+      'metrics.tz': 'Tunja, Boyacá',
 
       'sculpt.open': 'Ver →',
       'sculpt.next': 'Siguiente cara',
@@ -385,7 +385,7 @@
       'resume.comm1':
         '<strong>Comunidad y Eventos</strong>: PlatziConf Bogotá (Ago 2026), Ponencia Universitaria de AI Safety (Nov 2026), tutorías de Python y talleres STEM en IEEE WIE.',
       'resume.langLine':
-        '<strong>Idiomas</strong>: Español (Nativo) · Inglés (B1-Alto, colaboración escrita y técnica lista para equipos remotos EST).',
+        '<strong>Idiomas</strong>: Español (Nativo) · Inglés (B1-Alto, colaboración escrita y técnica).',
 
       'sprint.eyebrow': 'Para Empresas y Emprendedores',
       'sprint.title': 'Sprint de 5 Días: Automatización IA y WhatsApp',
@@ -415,7 +415,7 @@
       'contact.copy': 'Copiar correo',
       'contact.copied': 'Copiado',
       'contact.ghHint': 'Repositorios open-source y código de investigación',
-      'contact.liValue': 'Juan David Quijano Bustos ↗',
+      'contact.liValue': 'linkedin.com/in/juandavidquijano ↗',
       'contact.liHint': 'Trayectoria, distinciones y mensajes',
       'contact.waHint': 'Canal más rápido para sprints de automatización',
 
