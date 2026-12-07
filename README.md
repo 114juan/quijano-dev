@@ -1,8 +1,8 @@
 # quijano.dev
 
-Personal engineering portfolio of **Juan David Quijano Bustos** — Forward Deployed AI Engineer & Co-founder at **Bentho**.
+Personal engineering portfolio of **Juan David Quijano Bustos** — Forward Deployed AI Engineer & Co-founder at **Bentho** (Premio Excelencia Tomasina 2025 & 2026).
 
-Built with a **minimalist Cloudflare Ivory** editorial design: generous warm ivory whitespace (`#FAF9F6`), whisper-soft borders, `IBM Plex Sans` + `IBM Plex Mono`, Cloudflare Orange (`#F38020`) focal accents, an interactive sculptural 3D-projected **Megaminx** mapped 1-to-1 to 12 engineering systems, instant **EN / ES** switching (`?lang=en` / `?lang=es`), a printable 1-page ATS resume view, and a **5-Day AI & WhatsApp Automation Sprint** section.
+Minimalist Cloudflare Ivory design (`#FAF9F6`), sculptural interactive 3D **Megaminx** mapped 1-to-1 to 12 visual system cards, instant **EN / ES** toggle (`?lang=en` / `?lang=es`), printable 1-page resume, and a **5-Day AI & WhatsApp Automation Sprint** section.
 
 ## 12 Featured Systems & Open-Source Repositories
 

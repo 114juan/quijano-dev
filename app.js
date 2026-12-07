@@ -17,11 +17,11 @@
       'hero.badge': 'Open to FDE / Applied AI Roles & Dec Automation Sprints',
       'hero.role': 'Forward Deployed AI Engineer & Co-founder at Bentho.',
       'hero.lead':
-        'Forward Deployed AI Engineer &amp; Co-founder at <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> based in Tunja, Colombia (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I extract and centralize messy public/web and operational data into zero-friction AI products — from multi-tenant RAG, adaptive agentic dashboards, and self-hosted GPU quantization to LightGBM forecasting and 3D Wi-Fi CSI edge sensing.',
+        'Forward Deployed AI Engineer &amp; Co-founder at <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> (Premio Excelencia Tomasina 2025 &amp; 2026). I turn messy public/web and operational data into zero-friction AI products — from multi-tenant RAG, self-hosted GPU quantization, and adaptive agentic UIs to LightGBM forecasting and 3D Wi-Fi CSI sensing.',
       'hero.ctaHiring': 'Resume & Hiring Info',
       'hero.ctaClient': '5-Day Automation Sprint',
 
-      'metrics.gpa': 'GPA · 100% Scholarship',
+      'metrics.award': 'Excelencia Tomasina',
       'metrics.lead': 'Everwood Sales ML',
       'metrics.delfin': 'Delfín Research Fellow',
       'metrics.tz': 'Tunja, Boyacá',
@@ -34,7 +34,7 @@
       'systems.eyebrow': 'Selected Work',
       'systems.title': '12 Systems & Open-Source Repositories',
       'systems.subtitle':
-        'Six production and research programs plus six standalone open-source repositories — covering Forward Deployed AI, GPU orchestration, tabular ML, NLP research, wireless sensing, and developer tools.',
+        'Six production and research builds plus six open-source repos across Forward Deployed AI, GPU infra, tabular ML, NLP research, and edge sensing.',
 
       'filter.all': 'All (12)',
       'filter.rag': 'AI & RAG',
@@ -113,58 +113,56 @@
       'arch.eyebrow': 'Architecture',
       'arch.title': 'Six-Domain Engineering Stack',
       'arch.subtitle':
-        'Solving high-order twisty puzzles like the Megaminx builds a clear engineering habit: inspect the full state first, decompose sub-structures cleanly, and keep execution minimal.',
+        'Solving twisty puzzles like the Megaminx builds one core habit: inspect the state first, decompose cleanly, and keep execution minimal.',
 
       'face.blue.title': 'AI Agents, RAG & Verification',
       'face.blue.desc':
-        'Multi-tenant retrieval, context &amp; prompt engineering, custom cache-hit layers, agent loop optimization, evidence-grounded verification, MCP servers, and pytest evals.',
+        'Multi-tenant retrieval, prompt/context engineering, cache-hit layers, agent loop tuning, evidence verification, MCP, and pytest evals.',
       'face.red.title': 'GPU Orchestration & Local LLMs',
       'face.red.desc':
-        'Synchronizing self-hosted GPUs for local LLM inference, autonomous RAG-to-Video synthesis (image/video/voice), quantization (GGUF/FP16/int8), fine-tuning, and hybrid local-vs-API routing.',
+        'Self-hosted GPU sync for local inference, RAG-to-Video synthesis (image/video/voice), quantization (GGUF/FP16/int8), fine-tuning, and hybrid GPU/API routing.',
       'face.green.title': 'Data Engineering & Tabular ML',
       'face.green.desc':
-        'Multi-platform extraction pipelines (TikTok/Instagram/Facebook), leading 16-developer data cleaning, LightGBM sales optimization, SQL, and Power BI.',
+        'Multi-platform extraction (TikTok/Instagram/Facebook), 16-dev data cleaning leadership, LightGBM sales optimization, SQL, and Power BI.',
       'face.orange.title': 'Forward Deployed Automation',
       'face.orange.desc':
-        'Turning operational bottlenecks into zero-friction products — never handing teams raw Excel dumps. From WhatsApp/Kommo CRM bots to adaptive self-modifying (RSI) dashboards non-technical users adjust themselves.',
+        'Turning bottlenecks into zero-friction products — never raw Excel dumps. WhatsApp/Kommo bots to self-configurable (RSI) dashboards.',
       'face.yellow.title': 'Edge AI & Signal Processing',
       'face.yellow.desc':
-        'Hardware-software systems linking ESP32-S3 microcontrollers, RF Wi-Fi CSI capture, PyTorch-free ONNX STT inference, and MQTT vision loops.',
+        'Hardware-software systems linking ESP32-S3, RF Wi-Fi CSI capture, PyTorch-free ONNX STT inference, and MQTT vision loops.',
       'face.slate.title': 'Systems Porting & Tech Leadership',
       'face.slate.desc':
-        'Native Windows/Unix systems porting, leading 16-student ML delivery (Everwood), directing SYNTHESIS research, and shipping under strict deadlines.',
+        'Windows/Unix systems porting, leading 16-student ML delivery (Everwood), directing SYNTHESIS research, and shipping on tight deadlines.',
 
       'resume.eyebrow': 'For Hiring Managers',
       'resume.title': 'Resume Summary',
       'resume.subtitle':
-        'Factual overview formatted for engineering managers and technical recruiters. Print or save as a 1-page PDF directly from the browser.',
+        'Concise overview for engineering managers and recruiters. Print or save as a 1-page PDF from your browser.',
       'resume.print': 'Print / Save PDF',
       'resume.emailCta': 'Email for Interview',
       'resume.expTitle': 'Experience & Research',
       'resume.exp1Role': 'Co-founder & Forward Deployed AI Engineer',
       'resume.exp1b1':
-        'Built and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM &amp; Tienda Nube integrations, eval suites, MCP servers, and an autonomous <strong>RAG-to-Video agentic pipeline</strong> (image, video &amp; voice synthesis) running on self-hosted GPUs via local model quantization.',
+        'Shipped multi-tenant RAG (Claris), WhatsApp/Kommo/Tienda Nube Salesbots, MCP servers, evals, and an autonomous <strong>RAG-to-Video</strong> pipeline on self-hosted GPUs via local quantization.',
       'resume.exp1b2':
-        'Engineered custom <strong>cache-hit optimization</strong> layers, prompt/context engineering, agent loop optimization, and hybrid local-GPU vs. frontier-API routing to cut token spend, paired with public social/web extraction and self-configurable (RSI) UIs delivering actionable clarity instead of raw Excel dumps.',
+        'Built custom <strong>cache-hit</strong> layers, context/loop optimization, hybrid local-GPU vs. API routing, and self-configurable (RSI) UIs replacing raw Excel dumps.',
       'resume.expDelfinRole': '31st Research Summer Fellow',
       'resume.expDelfinb1':
-        'Worked in a 6-person international research team (Tec de Monterrey, U. de Colima, USTA, and a China-based Data Science PhD candidate) on hospital-authorized, patient-consented mental-health pattern detection; co-engineered large-scale <strong>TikTok, Instagram, and Facebook</strong> extraction pipelines for the <strong>MindTrack Data Pipeline</strong>.',
+        '6-person international team (Tec de Monterrey, Colima, USTA, China Data Science PhD) on hospital-authorized mental-health detection; co-engineered <strong>TikTok, Instagram &amp; Facebook</strong> pipelines for <strong>MindTrack</strong>.',
       'resume.expEverRole': 'Technical Lead (16-Student Team)',
       'resume.expEverb1':
-        'Led a 16-student engineering team owning data cleaning and sales-optimization ML modeling; personally engineered and delivered the final Microsoft LightGBM model for optimal customer messaging windows.',
+        'Led a 16-student team in data cleaning and sales-optimization ML; engineered and delivered the final Microsoft LightGBM model for optimal messaging windows.',
       'resume.expGpuRole': 'AI Hardware & GPU Orchestration Developer',
       'resume.expGpub1':
-        'Managed and synchronized local GPUs for private LLM inference, model quantization (GGUF/FP16/int8), and fine-tuning workloads supporting regional healthcare AI workflows.',
+        'Synchronized local GPUs for private LLM inference, model quantization (GGUF/FP16/int8), and fine-tuning in healthcare AI workflows.',
       'resume.exp2Role': 'Research Leader & ML Researcher',
       'resume.exp2b1':
-        'Directing Proyecto Tri 3D Wi-Fi CSI volumetric sensing (4× ESP32-S3, Raspberry Pi, Faraday cavity, 3D Voxel Cross-Attention; <code>triceraptor-Usta</code>) and building SEEDIA\'s offline quantized Gemma 4 tutor for rural schools.',
+        'Directing Proyecto Tri 3D Wi-Fi CSI sensing (4× ESP32-S3, Raspberry Pi, 3D Voxel Cross-Attention; <code>triceraptor-Usta</code>) and SEEDIA\'s offline quantized Gemma 4 tutor.',
 
       'resume.eduTitle': 'Education & Honors',
       'resume.edu1Title': 'B.S. in Data & AI Engineering',
       'resume.edu1Date': 'Jan 2025 – Nov 2028',
-      'resume.honorGpa': 'GPA 4.792 / 5.0',
-      'resume.honorSchol': '100% Scholarship',
-      'resume.honorAward': 'Excelencia Tomasina 2025',
+      'resume.honorAward': 'Premio Excelencia Tomasina (2025 & 2026)',
       'resume.edu2Title': 'Systems Technician (Técnico Laboral en Sistemas)',
       'resume.edu2Date': 'Jul 2023 – Dec 2024',
       'resume.edu2Desc': 'Instituto Cenis de Colombia · Capstone: built the institution\'s official website.',
@@ -181,7 +179,7 @@
       'sprint.eyebrow': 'For Businesses & Founders',
       'sprint.title': '5-Day AI & WhatsApp Automation Sprint',
       'sprint.lead':
-        'Need a working automation in production this month instead of a consulting deck? I ship focused, fixed-scope AI workflows in five business days with clean handoff and full ownership of your code.',
+        'Need a live automation this month instead of a slide deck? I ship fixed-scope AI workflows in five business days with clean handoff and full code ownership.',
       'sprint.d1':
         '<strong>WhatsApp Sales &amp; Support Agents</strong> wired directly to Kommo CRM, Google Sheets, or Tienda Nube.',
       'sprint.d2':
@@ -226,11 +224,11 @@
       'hero.badge': 'Disponible para roles FDE / IA Aplicada y Sprints de Automatización',
       'hero.role': 'Ingeniero de IA Forward Deployed y Co-fundador en Bentho.',
       'hero.lead':
-        'Ingeniero de IA Forward Deployed y Co-fundador en <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> desde Tunja, Colombia (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Extraigo, centralizo y analizo datos públicos/web y operativos para convertirlos en productos de IA sin fricción — desde RAG multi-tenant, dashboards agénticos adaptativos y cuantización GPU local hasta modelos LightGBM y sensado 3D Wi-Fi CSI.',
+        'Ingeniero de IA Forward Deployed y Co-fundador en <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> (Premio Excelencia Tomasina 2025 y 2026). Convierto datos públicos/web y operativos en productos de IA sin fricción — desde RAG multi-tenant, cuantización GPU local e interfaces agénticas hasta modelos LightGBM y sensado 3D Wi-Fi CSI.',
       'hero.ctaHiring': 'Hoja de Vida y Perfil',
       'hero.ctaClient': 'Sprint de Automatización (5 Días)',
 
-      'metrics.gpa': 'Promedio · Beca 100%',
+      'metrics.award': 'Excelencia Tomasina',
       'metrics.lead': 'Líder ML Everwood',
       'metrics.delfin': 'Verano Delfín Tec MTY',
       'metrics.tz': 'Tunja, Boyacá',
@@ -243,7 +241,7 @@
       'systems.eyebrow': 'Trabajo Seleccionado',
       'systems.title': '12 Sistemas y Repositorios Open Source',
       'systems.subtitle':
-        'Seis programas en producción e investigación más seis repositorios open-source — abarcando IA Forward Deployed, orquestación GPU, ML tabular, investigación NLP, sensado inalámbrico y herramientas para desarrolladores.',
+        'Seis sistemas en producción e investigación más seis repos open-source en IA Forward Deployed, infra GPU, ML tabular, NLP y sensado edge.',
 
       'filter.all': 'Todos (12)',
       'filter.rag': 'IA y RAG',
@@ -322,58 +320,56 @@
       'arch.eyebrow': 'Arquitectura',
       'arch.title': 'Stack de Ingeniería en Seis Dominios',
       'arch.subtitle':
-        'Resolver rompecabezas de alto orden como el Megaminx forma un hábito concreto de ingeniería: inspeccionar primero el espacio de estados, descomponer subestructuras y mantener la ejecución mínima.',
+        'Resolver rompecabezas como el Megaminx forma un hábito claro: inspeccionar primero, descomponer limpio y ejecutar con mínima fricción.',
 
       'face.blue.title': 'Agentes IA, RAG y Verificación',
       'face.blue.desc':
-        'Recuperación multi-tenant, ingeniería de contexto y prompts, capas de prompt caching, optimización de ciclos de agentes, verificación con evidencia, MCP y evals en pytest.',
+        'Recuperación multi-tenant, contexto/prompts, capas cache-hit, optimización de ciclos, verificación con evidencia, MCP y evals.',
       'face.red.title': 'Orquestación GPU y LLMs Locales',
       'face.red.desc':
-        'Sincronización de GPUs propios para inferencia local, síntesis autónoma RAG-to-Video (imagen/video/voz), cuantización (GGUF/FP16/int8), fine-tuning y ruteo híbrido local vs. API.',
+        'GPUs propios para inferencia local, síntesis RAG-to-Video (imagen/video/voz), cuantización (GGUF/FP16/int8), fine-tuning y ruteo GPU/API.',
       'face.green.title': 'Ingeniería de Datos y ML Tabular',
       'face.green.desc':
-        'Pipelines multiplataforma (TikTok/Instagram/Facebook), liderazgo de limpieza de datos con 16 desarrolladores, LightGBM en ventas, SQL y Power BI.',
+        'Extracción multiplataforma (TikTok/Instagram/Facebook), liderazgo de limpieza con 16 devs, LightGBM en ventas, SQL y Power BI.',
       'face.orange.title': 'Automatización Forward Deployed',
       'face.orange.desc':
-        'Convertir cuellos de botella en productos accionables sin fricción — nunca entregar Excels crudos imposibles de usar. Desde bots de WhatsApp/Kommo CRM hasta dashboards agénticos RSI configurables por usuarios no técnicos.',
+        'Convertir cuellos de botella en productos sin fricción — nunca Excels crudos. Bots WhatsApp/Kommo e interfaces RSI auto-configurables.',
       'face.yellow.title': 'Edge AI y Procesamiento de Señales',
       'face.yellow.desc':
-        'Sistemas hardware-software conectando microcontroladores ESP32-S3, captura RF Wi-Fi CSI, inferencia STT ONNX sin PyTorch y lazos de visión MQTT.',
+        'Hardware-software conectando ESP32-S3, captura RF Wi-Fi CSI, inferencia STT ONNX sin PyTorch y lazos de visión MQTT.',
       'face.slate.title': 'Portabilidad y Liderazgo Técnico',
       'face.slate.desc':
-        'Portabilidad nativa Windows/Unix, liderazgo de entregas ML con 16 estudiantes (Everwood), dirección del semillero SYNTHESIS y ejecución bajo fechas límite.',
+        'Portabilidad Windows/Unix, liderazgo ML de 16 estudiantes (Everwood), dirección de SYNTHESIS y entregas en plazos cortos.',
 
       'resume.eyebrow': 'Para Hiring Managers',
       'resume.title': 'Resumen de Hoja de Vida',
       'resume.subtitle':
-        'Resumen directo y verificable para líderes de ingeniería y reclutadores técnicos. Imprime o guarda como PDF de 1 página desde el navegador.',
+        'Resumen conciso para líderes de ingeniería y reclutadores. Imprime o guarda como PDF de 1 página desde el navegador.',
       'resume.print': 'Imprimir / Guardar PDF',
       'resume.emailCta': 'Escribir para Entrevista',
       'resume.expTitle': 'Experiencia e Investigación',
       'resume.exp1Role': 'Co-fundador e Ingeniero de IA Forward Deployed',
       'resume.exp1b1':
-        'Arquitectura y despliegue de RAG multi-tenant (Claris), Salesbots en WhatsApp, integraciones con Kommo CRM y Tienda Nube, evals, servidores MCP y un pipeline agéntico autónomo <strong>RAG-to-Video</strong> (síntesis de imagen, video y voz) sobre GPUs propios con modelos cuantizados.',
+        'Despliegue de RAG multi-tenant (Claris), Salesbots WhatsApp/Kommo/Tienda Nube, MCP, evals y pipeline autónomo <strong>RAG-to-Video</strong> en GPUs propios con cuantización.',
       'resume.exp1b2':
-        'Diseño de capas propias de <strong>optimización de caché (cache-hit)</strong>, ingeniería de contexto/prompts, optimización de ciclos de agentes y ruteo híbrido GPU local vs. API para reducir consumo de tokens, junto con extracción web/social e interfaces RSI que entregan claridad accionable sin Excels crudos.',
+        'Capas propias de <strong>cache-hit</strong>, ingeniería de contexto/ciclos, ruteo híbrido GPU local vs. API e interfaces RSI reemplazando Excels crudos.',
       'resume.expDelfinRole': 'Investigador XXXI Verano Científico',
       'resume.expDelfinb1':
-        'Equipo internacional de 6 investigadores (Tec de Monterrey, U. de Colima, USTA y doctorando en Ciencia de Datos de China) en detección de patrones de salud mental autorizada por hospital y pacientes; co-diseñé pipelines a gran escala en <strong>TikTok, Instagram y Facebook</strong> para <strong>MindTrack Data Pipeline</strong>.',
+        'Equipo internacional de 6 personas (Tec de Monterrey, Colima, USTA, PhD Ciencia de Datos China) en salud mental autorizada; co-diseñé pipelines de <strong>TikTok, Instagram y Facebook</strong> para <strong>MindTrack</strong>.',
       'resume.expEverRole': 'Líder Técnico (Equipo de 16 Estudiantes)',
       'resume.expEverb1':
-        'Dirección de un equipo de 16 estudiantes en limpieza de datos y modelado ML para optimización de ventas; autor del modelo final Microsoft LightGBM entregado para ventanas óptimas de mensajería.',
+        'Dirección de 16 estudiantes en limpieza de datos y ML de ventas; autor del modelo final Microsoft LightGBM de horarios óptimos.',
       'resume.expGpuRole': 'Desarrollador de Hardware IA y Orquestación GPU',
       'resume.expGpub1':
-        'Gestión y sincronización de GPUs locales para inferencia privada de LLMs, cuantización (GGUF/FP16/int8) y fine-tuning en flujos de IA para salud.',
+        'Sincronización de GPUs locales para inferencia privada, cuantización (GGUF/FP16/int8) y fine-tuning en IA para salud.',
       'resume.exp2Role': 'Líder e Investigador ML',
       'resume.exp2b1':
-        'Dirección del sensado 3D Wi-Fi CSI en Proyecto Tri (4× ESP32-S3, Raspberry Pi, cavidad de Faraday, 3D Voxel Cross-Attention; <code>triceraptor-Usta</code>) y desarrollo del tutor offline Gemma 4 en SEEDIA.',
+        'Dirección de Proyecto Tri 3D Wi-Fi CSI (4× ESP32-S3, Raspberry Pi, 3D Voxel Cross-Attention; <code>triceraptor-Usta</code>) y tutor offline Gemma 4 en SEEDIA.',
 
       'resume.eduTitle': 'Educación y Distinciones',
       'resume.edu1Title': 'Ingeniería de Datos e Inteligencia Artificial',
       'resume.edu1Date': 'Ene 2025 – Nov 2028',
-      'resume.honorGpa': 'Promedio 4.792 / 5.0',
-      'resume.honorSchol': 'Beca 100%',
-      'resume.honorAward': 'Excelencia Tomasina 2025',
+      'resume.honorAward': 'Premio Excelencia Tomasina (2025 y 2026)',
       'resume.edu2Title': 'Técnico Laboral en Sistemas',
       'resume.edu2Date': 'Jul 2023 – Dic 2024',
       'resume.edu2Desc': 'Instituto Cenis de Colombia · Proyecto final: desarrollo del sitio web oficial de la institución.',
@@ -390,7 +386,7 @@
       'sprint.eyebrow': 'Para Empresas y Emprendedores',
       'sprint.title': 'Sprint de 5 Días: Automatización IA y WhatsApp',
       'sprint.lead':
-        '¿Necesitas una automatización funcionando en producción este mes y no una presentación de consultoría? Entrego flujos de IA con alcance cerrado en cinco días hábiles, documentación clara y propiedad total del código.',
+        '¿Necesitas una automatización en vivo este mes y no una presentación? Entrego flujos de IA de alcance cerrado en cinco días hábiles con propiedad total del código.',
       'sprint.d1':
         '<strong>Agentes de Ventas y Soporte en WhatsApp</strong> conectados directo a Kommo CRM, Google Sheets o Tienda Nube.',
       'sprint.d2':
