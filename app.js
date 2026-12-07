@@ -164,7 +164,9 @@
       'resume.honorGpa': 'GPA 4.792 / 5.0',
       'resume.honorSchol': '100% Scholarship',
       'resume.honorAward': 'Excelencia Tomasina 2025',
-      'resume.edu2Title': 'Systems Technician (Técnico en Sistemas)',
+      'resume.edu2Title': 'Systems Technician (Técnico Laboral en Sistemas)',
+      'resume.edu2Date': 'Jul 2023 – Dec 2024',
+      'resume.edu2Desc': 'Instituto Cenis de Colombia · Capstone: built the institution\'s official website.',
       'resume.compTitle': 'Competitions, Community & Languages',
       'resume.hack1':
         '<strong>Data Cleaning &amp; Normalization Hackathon</strong>: complex dataset repair and quality assurance under time pressure.',
@@ -370,7 +372,9 @@
       'resume.honorGpa': 'Promedio 4.792 / 5.0',
       'resume.honorSchol': 'Beca 100%',
       'resume.honorAward': 'Excelencia Tomasina 2025',
-      'resume.edu2Title': 'Técnico en Sistemas',
+      'resume.edu2Title': 'Técnico Laboral en Sistemas',
+      'resume.edu2Date': 'Jul 2023 – Dic 2024',
+      'resume.edu2Desc': 'Instituto Cenis de Colombia · Proyecto final: desarrollo del sitio web oficial de la institución.',
       'resume.compTitle': 'Competencias, Comunidad e Idiomas',
       'resume.hack1':
         '<strong>Hackathon de Limpieza y Normalización de Datos</strong>: depuración de datasets complejos y calidad de datos bajo presión.',
