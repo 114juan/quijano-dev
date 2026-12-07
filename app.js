@@ -17,7 +17,7 @@
       'hero.badge': 'Open to Remote FDE / Applied AI Roles & Dec Automation Sprints · EST',
       'hero.role': 'Forward Deployed AI Engineer & Co-founder at Bentho.',
       'hero.lead':
-        'Final-semester Data &amp; AI Engineering student in Tunja, Colombia (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I build multi-tenant RAG systems, on-prem GPU inference &amp; quantization pipelines, WhatsApp/CRM agents, LightGBM forecasting models, 3D Wi-Fi CSI edge sensing, and open-source AI verification tools.',
+        'Final-semester Data &amp; AI Engineering student in Tunja, Colombia (4.792/5.0 GPA, Premio Excelencia Tomasina 2025). I extract and centralize messy public/web and operational data into zero-friction AI products — from multi-tenant RAG, adaptive agentic dashboards (<a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">bentho.ai</a>), and on-prem GPU quantization to LightGBM forecasting and 3D Wi-Fi CSI edge sensing.',
       'hero.ctaHiring': 'Resume & Hiring Info',
       'hero.ctaClient': '5-Day Automation Sprint',
 
@@ -47,9 +47,9 @@
 
       'p1.tag': 'Co-founder & FDE',
       'p1.date': 'Jun 2026 – Present',
-      'p1.title': 'Bentho — Multi-Tenant RAG & Salesbots',
+      'p1.title': 'Bentho — RAG, Agents & Adaptive Interfaces',
       'p1.desc':
-        'Co-founded and deployed end-to-end AI systems: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots wired into <strong>Kommo CRM</strong> and <strong>Tienda Nube</strong>, eval suites, MCP servers, and on-prem GPU inference infrastructure.',
+        'Co-founded and shipped production AI products: multi-tenant RAG (<strong>Claris</strong>), WhatsApp Salesbots (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), on-prem GPU inference, and public social/web data pipelines feeding <strong>agentic analysis</strong> and <strong>self-configurable (RSI) interactive UIs</strong> — giving non-technical teams actionable clarity instead of raw Excel dumps.',
       'p1.clientsLabel': 'Deployed:',
       'p1.cta': 'Scope a 5-day build →',
 
@@ -125,7 +125,7 @@
         'Multi-platform extraction pipelines (TikTok/Instagram/Facebook), leading 16-developer data cleaning, LightGBM sales optimization, SQL, and Power BI.',
       'face.orange.title': 'Forward Deployed Automation',
       'face.orange.desc':
-        'Working directly with commercial and clinical teams to wire WhatsApp Salesbots, Kommo CRM, Tienda Nube webhooks, and OCR pipelines into production.',
+        'Turning operational bottlenecks into zero-friction products — never handing teams raw Excel dumps. From WhatsApp/Kommo CRM bots to adaptive self-modifying (RSI) dashboards non-technical users adjust themselves.',
       'face.yellow.title': 'Edge AI & Signal Processing',
       'face.yellow.desc':
         'Hardware-software systems linking ESP32-S3 microcontrollers, RF Wi-Fi CSI capture, PyTorch-free ONNX STT inference, and MQTT vision loops.',
@@ -142,9 +142,9 @@
       'resume.expTitle': 'Experience & Research',
       'resume.exp1Role': 'Co-founder & Forward Deployed AI Engineer',
       'resume.exp1b1':
-        'Built and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM & Tienda Nube integrations, eval suites, MCP servers, and on-prem GPU inference infrastructure.',
+        'Built and deployed multi-tenant RAG (Claris), WhatsApp Salesbots, Kommo CRM & Tienda Nube integrations, eval suites, MCP servers, and on-prem GPU inference infrastructure across Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital, and Núcleo Educación.',
       'resume.exp1b2':
-        'Delivered production systems with Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital, and Núcleo Educación.',
+        'Combine public social/web data extraction &amp; centralization (synthesizing techniques from <strong>MindTrack</strong> and <strong>factcheck-lens</strong>) with agentic analysis and self-configurable (RSI) interactive UIs so non-technical operators get immediate, actionable clarity instead of raw spreadsheets or Excel dumps.',
       'resume.expDelfinRole': '31st Research Summer Fellow',
       'resume.expDelfinb1':
         'Worked in a 6-person international research team (Tec de Monterrey, U. de Colima, USTA, and a China-based Data Science PhD candidate) on hospital-authorized, patient-consented mental-health pattern detection; co-engineered large-scale <strong>TikTok, Instagram, and Facebook</strong> extraction pipelines for the <strong>MindTrack Data Pipeline</strong>.',
@@ -225,7 +225,7 @@
       'hero.badge': 'Disponible para roles FDE / IA Aplicada Remotos y Sprints de Automatización · EST',
       'hero.role': 'Ingeniero de IA Forward Deployed y Co-fundador en Bentho.',
       'hero.lead':
-        'Estudiante de últimos semestres de Ingeniería de Datos e IA en Tunja, Colombia (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Construyo sistemas RAG multi-tenant, infraestructura GPU on-prem para inferencia y cuantización, agentes en WhatsApp/CRM, modelos LightGBM de optimización de ventas, sensado 3D Wi-Fi CSI y herramientas open-source de verificación.',
+        'Estudiante de últimos semestres de Ingeniería de Datos e IA en Tunja, Colombia (promedio 4.792/5.0, Premio Excelencia Tomasina 2025). Extraigo, centralizo y analizo datos públicos/web y operativos para convertirlos en productos de IA sin fricción — desde RAG multi-tenant, dashboards agénticos adaptativos (<a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">bentho.ai</a>) y cuantización GPU local hasta modelos LightGBM y sensado 3D Wi-Fi CSI.',
       'hero.ctaHiring': 'Hoja de Vida y Perfil',
       'hero.ctaClient': 'Sprint de Automatización (5 Días)',
 
@@ -255,9 +255,9 @@
 
       'p1.tag': 'Co-fundador & FDE',
       'p1.date': 'Jun 2026 – Actualidad',
-      'p1.title': 'Bentho — RAG Multi-Tenant y Salesbots',
+      'p1.title': 'Bentho — RAG, Agentes e Interfaces Adaptativas',
       'p1.desc':
-        'Co-fundé y desplegué sistemas de IA de punta a punta: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp integrados con <strong>Kommo CRM</strong> y <strong>Tienda Nube</strong>, suites de evaluación, servidores MCP e infraestructura GPU local.',
+        'Co-fundé y desplegué productos IA en producción: RAG multi-tenant (<strong>Claris</strong>), Salesbots en WhatsApp (<strong>Kommo CRM</strong> / <strong>Tienda Nube</strong>), inferencia GPU local y pipelines de datos públicos/web conectados a <strong>análisis agéntico</strong> e <strong>interfaces auto-configurables (RSI)</strong> para entregar claridad accionable sin Excels crudos.',
       'p1.clientsLabel': 'Clientes:',
       'p1.cta': 'Cotizar sprint de 5 días →',
 
@@ -333,7 +333,7 @@
         'Pipelines multiplataforma (TikTok/Instagram/Facebook), liderazgo de limpieza de datos con 16 desarrolladores, LightGBM en ventas, SQL y Power BI.',
       'face.orange.title': 'Automatización Forward Deployed',
       'face.orange.desc':
-        'Trabajo directo con equipos comerciales y clínicos para llevar Salesbots de WhatsApp, Kommo CRM, webhooks de Tienda Nube y pipelines OCR a producción.',
+        'Convertir cuellos de botella en productos accionables sin fricción — nunca entregar Excels crudos imposibles de usar. Desde bots de WhatsApp/Kommo CRM hasta dashboards agénticos RSI configurables por usuarios no técnicos.',
       'face.yellow.title': 'Edge AI y Procesamiento de Señales',
       'face.yellow.desc':
         'Sistemas hardware-software conectando microcontroladores ESP32-S3, captura RF Wi-Fi CSI, inferencia STT ONNX sin PyTorch y lazos de visión MQTT.',
@@ -350,9 +350,9 @@
       'resume.expTitle': 'Experiencia e Investigación',
       'resume.exp1Role': 'Co-fundador e Ingeniero de IA Forward Deployed',
       'resume.exp1b1':
-        'Arquitectura y despliegue de RAG multi-tenant (Claris), Salesbots de WhatsApp, integraciones con Kommo CRM y Tienda Nube, evals, servidores MCP e infraestructura GPU local.',
+        'Arquitectura y despliegue de RAG multi-tenant (Claris), Salesbots de WhatsApp, integraciones con Kommo CRM y Tienda Nube, evals, servidores MCP e infraestructura GPU local con Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital y Núcleo Educación.',
       'resume.exp1b2':
-        'Entrega de sistemas en producción con Kebelle, Hospital San Rafael, Lex & Asociados, Meridian Capital y Núcleo Educación.',
+        'Combinación de extracción y centralización de datos públicos de redes y web (sintetizando técnicas de <strong>MindTrack</strong> y <strong>factcheck-lens</strong>) con análisis agéntico e interfaces interactivas auto-configurables (RSI) para que usuarios no técnicos actúen de inmediato en lugar de recibir hojas de cálculo o Excels crudos.',
       'resume.expDelfinRole': 'Investigador XXXI Verano Científico',
       'resume.expDelfinb1':
         'Equipo internacional de 6 investigadores (Tec de Monterrey, U. de Colima, USTA y doctorando en Ciencia de Datos de China) en detección de patrones de salud mental autorizada por hospital y pacientes; co-diseñé pipelines a gran escala en <strong>TikTok, Instagram y Facebook</strong> para <strong>MindTrack Data Pipeline</strong>.',

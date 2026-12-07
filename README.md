@@ -7,7 +7,7 @@ Built with a **minimalist Cloudflare Ivory** editorial design: generous warm ivo
 ## 12 Featured Systems & Open-Source Repositories
 
 - **Production & Research (06)**:
-  1. **Bentho** *(Jun 2026 – Present)* — Multi-tenant RAG (`Claris`), WhatsApp Salesbots, Kommo CRM / Tienda Nube, evals, MCP servers, on-prem GPU inference.
+  1. **[Bentho](https://bentho.ai)** *(Jun 2026 – Present)* — Multi-tenant RAG (`Claris`), WhatsApp Salesbots, Kommo CRM / Tienda Nube, evals, MCP servers, on-prem GPU inference, and public web/social data pipelines powering agentic analysis and self-configurable (RSI) interactive interfaces.
   2. **Hospital San Rafael × Living Labs** *(Apr – Sep 2026)* — AI hardware infrastructure & GPU orchestration (local inference, GGUF/FP16/int8 quantization, fine-tuning).
   3. **Proyecto Everwood (Living Labs)** *(Apr – Sep 2026)* — Technical Lead of a 16-student team for data cleaning & sales-optimization ML; delivered final Microsoft LightGBM model.
   4. **Programa Delfín · Tecnológico de Monterrey** *(Jun – Jul 2026)* — 31st Research Summer Fellow (`MindTrack Data Pipeline`): 6-person international research team (Tec de Monterrey, Universidad de Colima, USTA Colombia, and a Data Science PhD candidate from China); co-engineered large-scale TikTok, Instagram, and Facebook extraction pipelines for patient-consented mental-health ML research.
