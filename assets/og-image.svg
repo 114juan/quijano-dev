@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Juan David Quijano Bustos — quijano.dev">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Crisp architectural paper background -->
+  <rect width="1200" height="630" fill="#FAFAFA"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Top 6-face Rubik color strip -->
+  <rect x="0" y="0" width="200" height="8" fill="#1E88E5"/>
+  <rect x="200" y="0" width="200" height="8" fill="#E53935"/>
+  <rect x="400" y="0" width="200" height="8" fill="#43A047"/>
+  <rect x="600" y="0" width="200" height="8" fill="#FB8C00"/>
+  <rect x="800" y="0" width="200" height="8" fill="#FDD835"/>
+  <rect x="1000" y="0" width="200" height="8" fill="#0F172A"/>
+
+  <!-- Outer card frame -->
+  <rect x="56" y="56" width="1088" height="518" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Left Content -->
+  <g transform="translate(108, 128)">
+    <!-- Domain pill -->
+    <rect x="0" y="0" width="186" height="40" rx="20" fill="#0F172A"/>
+    <circle cx="24" cy="20" r="5" fill="#43A047"/>
+    <text x="40" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" fill="#F8FAFC">quijano.dev</text>
+
+    <!-- Name -->
+    <text x="0" y="122" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#0F172A">Juan David</text>
+    <text x="0" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#0F172A">Quijano Bustos</text>
+
+    <!-- Role -->
+    <text x="0" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#334155">Forward Deployed AI Engineer &amp; Co-founder @ Bentho</text>
+
+    <!-- Pillars -->
+    <text x="0" y="286" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" fill="#64748B">RAG · AI Agents · Evals · Edge AI · Wi-Fi CSI · Local LLMs</text>
+
+    <!-- Color chips -->
+    <g transform="translate(0, 326)">
+      <rect x="0" y="0" width="128" height="36" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+      <circle cx="18" cy="18" r="5" fill="#1E88E5"/>
+      <text x="32" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1E3A8A">AI &amp; RAG</text>
+
+      <rect x="140" y="0" width="136" height="36" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+      <circle cx="158" cy="18" r="5" fill="#E53935"/>
+      <text x="172" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#7F1D1D">Production</text>
+
+      <rect x="288" y="0" width="132" height="36" rx="8" fill="#F0FDF4" stroke="#BBF7D0"/>
+      <circle cx="306" cy="18" r="5" fill="#43A047"/>
+      <text x="320" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#14532D">Data &amp; ML</text>
+
+      <rect x="432" y="0" width="122" height="36" rx="8" fill="#FFF7ED" stroke="#FED7AA"/>
+      <circle cx="450" cy="18" r="5" fill="#FB8C00"/>
+      <text x="464" y="23" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#7C2D12">Edge AI</text>
+    </g>
+  </g>
+
+  <!-- Right 3x3 Rubik's Cube Geometric Motif -->
+  <g transform="translate(806, 152)">
+    <rect x="0" y="0" width="284" height="284" rx="28" fill="#0F172A"/>
+    <!-- Row 1 -->
+    <rect x="22" y="22" width="72" height="72" rx="14" fill="#1E88E5"/>
+    <rect x="106" y="22" width="72" height="72" rx="14" fill="#E53935"/>
+    <rect x="190" y="22" width="72" height="72" rx="14" fill="#FDD835"/>
+    <!-- Row 2 -->
+    <rect x="22" y="106" width="72" height="72" rx="14" fill="#43A047"/>
+    <rect x="106" y="106" width="72" height="72" rx="14" fill="#F8FAFC"/>
+    <rect x="190" y="106" width="72" height="72" rx="14" fill="#FB8C00"/>
+    <!-- Row 3 -->
+    <rect x="22" y="190" width="72" height="72" rx="14" fill="#FB8C00"/>
+    <rect x="106" y="190" width="72" height="72" rx="14" fill="#1E88E5"/>
+    <rect x="190" y="190" width="72" height="72" rx="14" fill="#43A047"/>
+
+    <!-- Center cube micro-label -->
+    <text x="142" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="22" font-weight="700" fill="#0F172A">3×3</text>
+  </g>
+
+  <!-- Bottom caption -->
+  <text x="806" y="476" font-family="ui-monospace, SFMono-Regular, monospace" font-size="15" fill="#64748B">Tunja, Colombia · Remote / EST · EN / ES</text>
+</svg>
