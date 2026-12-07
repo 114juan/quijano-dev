@@ -50,7 +50,8 @@
       'p1.title': 'Bentho — RAG, Agents & RAG-to-Video',
       'p1.desc':
         'Multi-tenant RAG (<strong>Claris</strong>), WhatsApp/CRM Salesbots, autonomous <strong>RAG-to-Video</strong> on self-hosted GPUs, custom <strong>cache-hit &amp; loop optimization</strong>, and adaptive RSI UIs.',
-      'p1.clientsLabel': 'Deployed:',
+      'p1.clientsLabel': 'Sectors:',
+      'p1.sectors': 'Healthcare · Legal · Fintech · E-commerce · EdTech',
       'p1.cta': 'Scope a 5-day build →',
 
       'p4.tag': 'GPU Infra · Living Labs',
@@ -258,7 +259,8 @@
       'p1.title': 'Bentho — RAG, Agentes y RAG-to-Video',
       'p1.desc':
         'RAG multi-tenant (<strong>Claris</strong>), Salesbots WhatsApp/CRM, pipeline autónomo <strong>RAG-to-Video</strong> en GPUs propios, <strong>optimización de caché y ciclos</strong>, e interfaces RSI.',
-      'p1.clientsLabel': 'Clientes:',
+      'p1.clientsLabel': 'Sectores:',
+      'p1.sectors': 'Salud · Legal · Fintech · E-commerce · EdTech',
       'p1.cta': 'Cotizar sprint de 5 días →',
 
       'p4.tag': 'Infra GPU · Living Labs',
