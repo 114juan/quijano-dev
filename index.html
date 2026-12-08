@@ -79,55 +79,86 @@
   <div class="top-rule" aria-hidden="true"></div>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
 
-  <!-- Minimal Header -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="quijano.dev home">
-        <svg class="brand-pentagon" viewBox="0 0 24 24" aria-hidden="true">
-          <polygon points="12,2 21.5,8.9 17.9,20.1 6.1,20.1 2.5,8.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-          <polygon points="12,7.2 16.5,10.5 14.8,15.8 9.2,15.8 7.5,10.5" fill="#F38020" stroke="#C94F0C" stroke-width="0.9" stroke-linejoin="round"/>
-        </svg>
-        <span>quijano<span class="brand-tld">.dev</span></span>
-      </a>
+  <!-- Floating Interactive Dock (No Static Top Header) -->
+  <nav class="floating-dock" id="floating-dock" aria-label="Interactive controls and navigation">
+    <button type="button" class="dock-brand" id="dock-home" aria-label="quijano.dev top">
+      <svg class="brand-pentagon" viewBox="0 0 24 24" aria-hidden="true">
+        <polygon points="12,2 21.5,8.9 17.9,20.1 6.1,20.1 2.5,8.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="12,7.2 16.5,10.5 14.8,15.8 9.2,15.8 7.5,10.5" fill="#F38020" stroke="#C94F0C" stroke-width="0.9" stroke-linejoin="round"/>
+      </svg>
+      <span>quijano<span class="brand-tld">.dev</span></span>
+    </button>
 
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#systems" data-i18n="nav.systems">Systems</a>
-        <a href="#architecture" data-i18n="nav.architecture">Architecture</a>
-        <a href="#resume" data-i18n="nav.resume">Resume</a>
-        <a href="#sprint" data-i18n="nav.sprint">5-Day Sprint</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-      </nav>
+    <span class="dock-sep dock-sep-dots" aria-hidden="true"></span>
 
-      <div class="header-controls">
-        <div class="lang-toggle" role="group" aria-label="Language switcher">
-          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-        </div>
+    <div class="dock-dots" id="dock-dots" role="group" aria-label="12 Megaminx face progress"></div>
+    <span class="dock-pct" id="dock-pct">0%</span>
 
-        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle ivory / charcoal mode">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
-          </svg>
-        </button>
+    <span class="dock-sep dock-sep-actions" aria-hidden="true"></span>
 
-        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-        </button>
-      </div>
+    <div class="dock-actions">
+      <button type="button" class="dock-btn" id="dock-scramble" data-i18n="cube.scramble">Scramble</button>
+      <button type="button" class="dock-btn primary" id="dock-solve" data-i18n="cube.solve">Solve</button>
+      <button type="button" class="dock-btn" id="dock-step" data-i18n="cube.step">Step →</button>
     </div>
-  </header>
+
+    <span class="dock-sep" aria-hidden="true"></span>
+
+    <div class="dock-utilities">
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle ivory / charcoal mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+
+      <button type="button" class="dock-index-btn" id="dock-index" aria-expanded="false" aria-controls="index-drawer">
+        <span data-i18n="dock.index">Index</span>
+        <span class="dock-index-count">(12)</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Slide-Over Index (12) Drawer -->
+  <div class="index-drawer" id="index-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <div>
+          <p class="mono" data-i18n="drawer.eyebrow">12 FACES · 62 CUBIES</p>
+          <h2 class="drawer-title" id="drawer-title" data-i18n="drawer.title">Project Index</h2>
+        </div>
+        <button type="button" class="drawer-close" id="drawer-close" data-i18n="drawer.close">Close (Esc)</button>
+      </div>
+
+      <div class="drawer-sections" aria-label="Page sections">
+        <a href="#systems" class="drawer-nav-link" data-i18n="nav.systems">Systems</a>
+        <a href="#architecture" class="drawer-nav-link" data-i18n="nav.architecture">Stack</a>
+        <a href="#resume" class="drawer-nav-link" data-i18n="nav.resume">Resume</a>
+        <a href="#sprint" class="drawer-nav-link" data-i18n="nav.sprint">5-Day Sprint</a>
+        <a href="#contact" class="drawer-nav-link" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <div class="drawer-list" id="drawer-list"></div>
+
+      <div class="drawer-foot">
+        <span id="drawer-progress">0 / 12 solved</span>
+        <a href="#sprint" class="card-link drawer-nav-link" data-i18n="drawer.sprintLink">5-Day Sprint →</a>
+      </div>
+    </aside>
+  </div>
 
   <main id="main">
     <!-- HERO SECTION -->
-    <section class="hero">
+    <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="status-line">
@@ -169,21 +200,28 @@
           </dl>
         </div>
 
-        <!-- Floating Interactive 3D Megaminx -->
-        <aside class="megaminx-sculpture" aria-label="Interactive 3D Megaminx project navigator">
-          <div class="sculpture-stage" id="megaminx-viewport">
-            <svg id="megaminx-svg" viewBox="0 0 360 320" role="img" aria-label="Interactive 3D Megaminx mapped to 12 engineering systems"></svg>
+        <!-- Live 62-Cubie Three.js 3D Megaminx (ZERO Face Monograms, Random Congruent Scramble on Reload) -->
+        <aside class="megaminx-stage-wrap" aria-label="Interactive 62-cubie 3D Megaminx">
+          <div class="megaminx-canvas-box">
+            <canvas id="megaminx-canvas" aria-label="Interactive 62-cubie 3D Megaminx mapped to 12 projects"></canvas>
+            <div class="megaminx-fallback" id="megaminx-fallback" data-i18n="cube.fallback">
+              Interactive 3D Megaminx requires WebGL. Browse all 12 projects below.
+            </div>
           </div>
 
-          <div class="sculpture-caption">
-            <span class="idx-dot" id="sculpt-swatch" style="background:#F38020" aria-hidden="true"></span>
-            <span class="sculpture-label" id="sculpt-label">Bentho: RAG, Agents &amp; RAG-to-Video</span>
-            <button type="button" class="sculpture-open" id="sculpt-jump" data-i18n="sculpt.open">View →</button>
+          <div class="stage-readout">
+            <span class="idx-dot" id="stage-swatch" style="background:#F38020" aria-hidden="true"></span>
+            <span class="stage-label" id="stage-label">Bentho: RAG, Agents &amp; RAG-to-Video</span>
+            <button type="button" class="stage-open" id="stage-jump" data-i18n="cube.open">View →</button>
           </div>
 
-          <div class="sculpture-controls">
-            <button type="button" class="subtle-link-btn" id="sculpt-next" data-i18n="sculpt.next">Next face</button>
-            <button type="button" class="subtle-link-btn" id="sculpt-auto" aria-pressed="true" data-i18n="sculpt.pause">Pause</button>
+          <div class="stage-bar">
+            <span id="stage-moves">0 / 20 moves</span>
+            <div class="stage-bar-actions">
+              <button type="button" class="mini-pill-btn" id="stage-scramble" data-i18n="cube.scramble">Scramble</button>
+              <button type="button" class="mini-pill-btn primary" id="stage-solve" data-i18n="cube.solve">Solve</button>
+              <button type="button" class="mini-pill-btn" id="stage-step" data-i18n="cube.step">Step →</button>
+            </div>
           </div>
         </aside>
       </div>
@@ -499,7 +537,7 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="eyebrow" data-i18n="arch.eyebrow">Architecture</p>
+            <p class="eyebrow" data-i18n="arch.eyebrow">Stack</p>
             <h2 class="section-title" data-i18n="arch.title">Six-Domain Engineering Stack</h2>
             <p class="section-subtitle" data-i18n="arch.subtitle">Six areas I work in regularly: Python backends, local GPUs, tabular ML, automations, and embedded hardware.</p>
           </div>
@@ -811,6 +849,8 @@
     </div>
   </footer>
 
+  <script src="vendor/three.min.js"></script>
+  <script src="megaminx.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

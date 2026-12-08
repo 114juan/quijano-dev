@@ -2,7 +2,7 @@
 
 Personal portfolio of **Juan David Quijano Bustos**, Forward Deployed AI Engineer and Co-founder at **Bentho** (Premio Excelencia Tomasina 2025 & 2026).
 
-Static HTML, CSS, and vanilla JS built for Cloudflare Pages (`#FAF9F6` warm ivory theme, interactive 3D Megaminx mapped to 12 project cards, EN/ES toggle via `?lang=en` or `?lang=es`, 1-page printable resume, and a 5-day WhatsApp/AI automation sprint section).
+Static HTML, CSS, and vanilla JS built for Cloudflare Pages (`#FAF9F6` warm ivory theme, floating interactive dock with no static header, interactive 62-cubie Three.js 3D Megaminx with random congruent scrambles on every reload and sequential mechanical solve turns, EN/ES toggle via `?lang=en` or `?lang=es`, 12 visual project cards, 1-page printable resume, and a 5-day WhatsApp/AI automation sprint section).
 
 ## Featured Work & Repositories
 

@@ -9,10 +9,23 @@
       pageTitle: 'Juan David Quijano Bustos | Forward Deployed AI Engineer',
       skip: 'Skip to main content',
       'nav.systems': 'Systems',
-      'nav.architecture': 'Architecture',
+      'nav.architecture': 'Stack',
       'nav.resume': 'Resume',
       'nav.sprint': '5-Day Sprint',
       'nav.contact': 'Contact',
+
+      'dock.index': 'Index',
+      'drawer.eyebrow': '12 FACES · 62 CUBIES',
+      'drawer.title': 'Project Index',
+      'drawer.close': 'Close (Esc)',
+      'drawer.sprintLink': '5-Day Sprint →',
+
+      'cube.scramble': 'Scramble',
+      'cube.solve': 'Solve',
+      'cube.pause': 'Pause',
+      'cube.step': 'Step →',
+      'cube.open': 'View →',
+      'cube.fallback': 'Interactive 3D Megaminx requires WebGL. Browse all 12 projects below.',
 
       'hero.badge': 'Open to FDE / Applied AI Roles & Dec Automation Sprints',
       'hero.role': 'Forward Deployed AI Engineer & Co-founder at Bentho.',
@@ -25,11 +38,6 @@
       'metrics.lead': 'Everwood Sales ML',
       'metrics.delfin': 'Delfín Research Fellow',
       'metrics.tz': 'Tunja, Boyacá',
-
-      'sculpt.open': 'View →',
-      'sculpt.next': 'Next face',
-      'sculpt.pause': 'Pause',
-      'sculpt.resume': 'Rotate',
 
       'systems.eyebrow': 'Selected Work',
       'systems.title': '12 Systems & Open-Source Repos',
@@ -110,7 +118,7 @@
       'p9.desc':
         'Invoice OCR scripts that parse PDFs and photos into clean tables ready for accounting and ETL jobs.',
 
-      'arch.eyebrow': 'Architecture',
+      'arch.eyebrow': 'Stack',
       'arch.title': 'Six-Domain Engineering Stack',
       'arch.subtitle':
         'Six areas I work in regularly: Python backends, local GPUs, tabular ML, automations, and embedded hardware.',
@@ -221,6 +229,19 @@
       'nav.sprint': 'Sprint 5 días',
       'nav.contact': 'Contacto',
 
+      'dock.index': 'Índice',
+      'drawer.eyebrow': '12 CARAS · 62 PIEZAS',
+      'drawer.title': 'Índice de proyectos',
+      'drawer.close': 'Cerrar (Esc)',
+      'drawer.sprintLink': 'Sprint 5 días →',
+
+      'cube.scramble': 'Mezclar',
+      'cube.solve': 'Resolver',
+      'cube.pause': 'Pausar',
+      'cube.step': 'Paso →',
+      'cube.open': 'Ver →',
+      'cube.fallback': 'El Megaminx 3D interactivo requiere WebGL. Explora los 12 proyectos abajo.',
+
       'hero.badge': 'Disponible para roles FDE / IA Aplicada y sprints de automatización',
       'hero.role': 'Forward Deployed AI Engineer y cofundador en Bentho.',
       'hero.lead':
@@ -232,11 +253,6 @@
       'metrics.lead': 'Líder ML Everwood',
       'metrics.delfin': 'Verano Delfín Tec MTY',
       'metrics.tz': 'Tunja, Boyacá',
-
-      'sculpt.open': 'Ver →',
-      'sculpt.next': 'Siguiente cara',
-      'sculpt.pause': 'Pausar',
-      'sculpt.resume': 'Rotar',
 
       'systems.eyebrow': 'Trabajo seleccionado',
       'systems.title': '12 sistemas y repos open source',
@@ -420,25 +436,36 @@
     }
   };
 
-  // 12 Megaminx Faces -> Exact 1-to-1 Mapping to All 12 Engineering Systems
+  // Cloudflare Ivory-Harmonized 12-Face Palette (Face 0 = Bentho #F38020)
+  // Mapped 1-to-1 to the 12 verified NDA-clean projects (ZERO monograms stamped on 3D faces)
   const FACE_DOMAINS = [
-    { code: 'RAG', color: '#F38020', target: 'proj-bentho',    en: 'Bentho: RAG, Agents & RAG-to-Video',   es: 'Bentho: RAG, agentes y RAG-to-Video' },
-    { code: 'GPU', color: '#D93832', target: 'proj-hospital',  en: 'Hospital San Rafael: Local GPU Sync',  es: 'Hospital San Rafael: GPUs locales' },
-    { code: 'ML',  color: '#2F8F46', target: 'proj-everwood',  en: 'Everwood: 16-Dev Lead & LightGBM',     es: 'Everwood: líder 16 devs y LightGBM' },
-    { code: 'TEC', color: '#1E88E5', target: 'proj-delfin',    en: 'Tec de Monterrey: MindTrack Pipeline', es: 'Tec de Monterrey: MindTrack Pipeline' },
-    { code: 'CSI', color: '#EA580C', target: 'proj-tri',       en: 'Proyecto Tri: 3D Wi-Fi CSI',           es: 'Proyecto Tri: Wi-Fi CSI 3D' },
-    { code: 'LLM', color: '#CA8A04', target: 'proj-seedia',    en: 'SEEDIA: Offline Gemma 4 Tutor',        es: 'SEEDIA: tutor offline Gemma 4' },
-    { code: 'CLI', color: '#18181B', target: 'proj-headroom',  en: 'headroom-windows-c: Windows Port',     es: 'headroom-windows-c: port Windows' },
-    { code: 'VER', color: '#BE123C', target: 'proj-factcheck', en: 'factcheck-lens: News Verification',    es: 'factcheck-lens: verificador noticias' },
-    { code: 'EVL', color: '#2563EB', target: 'proj-citelens',  en: 'cite-lens: Citation Evals',            es: 'cite-lens: evals de citas' },
-    { code: 'STT', color: '#D97706', target: 'proj-voxcube',   en: 'voxcube-stt: ONNX Speech Service',     es: 'voxcube-stt: servicio STT ONNX' },
-    { code: 'CV',  color: '#15803D', target: 'proj-mos',       en: 'Mosasaurus-FaceRec: Edge Vision',      es: 'Mosasaurus-FaceRec: visión edge' },
-    { code: 'OCR', color: '#A16207', target: 'proj-bill',      en: 'Bill-Analyst: Invoice OCR',            es: 'Bill-Analyst: OCR de facturas' }
+    { id: 0,  color: '#F38020', target: 'proj-bentho',    en: 'Bentho: RAG, Agents & RAG-to-Video',   es: 'Bentho: RAG, agentes y RAG-to-Video' },
+    { id: 1,  color: '#C93B32', target: 'proj-hospital',  en: 'Hospital San Rafael: Local GPU Sync',  es: 'Hospital San Rafael: GPUs locales' },
+    { id: 2,  color: '#2E7D4F', target: 'proj-everwood',  en: 'Everwood: 16-Dev Lead & LightGBM',     es: 'Everwood: líder 16 devs y LightGBM' },
+    { id: 3,  color: '#1E62B0', target: 'proj-delfin',    en: 'Tec de Monterrey: MindTrack Pipeline', es: 'Tec de Monterrey: MindTrack Pipeline' },
+    { id: 4,  color: '#D98C1F', target: 'proj-tri',       en: 'Proyecto Tri: 3D Wi-Fi CSI',           es: 'Proyecto Tri: Wi-Fi CSI 3D' },
+    { id: 5,  color: '#247B8A', target: 'proj-seedia',    en: 'SEEDIA: Offline Gemma 4 Tutor',        es: 'SEEDIA: tutor offline Gemma 4' },
+    { id: 6,  color: '#363634', target: 'proj-headroom',  en: 'headroom-windows-c: Windows Port',     es: 'headroom-windows-c: port Windows' },
+    { id: 7,  color: '#9E2F49', target: 'proj-factcheck', en: 'factcheck-lens: News Verification',    es: 'factcheck-lens: verificador noticias' },
+    { id: 8,  color: '#3F4D7A', target: 'proj-citelens',  en: 'cite-lens: Citation Evals',            es: 'cite-lens: evals de citas' },
+    { id: 9,  color: '#B85D24', target: 'proj-voxcube',   en: 'voxcube-stt: ONNX Speech Service',     es: 'voxcube-stt: servicio STT ONNX' },
+    { id: 10, color: '#6D8035', target: 'proj-mos',       en: 'Mosasaurus-FaceRec: Edge Vision',      es: 'Mosasaurus-FaceRec: visión edge' },
+    { id: 11, color: '#6E5082', target: 'proj-bill',      en: 'Bill-Analyst: Invoice OCR',            es: 'Bill-Analyst: OCR de facturas' }
   ];
 
   let currentLang = 'en';
-  let activeFaceIdx = 0;
-  let autoSpin = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  let engine = null;
+  let lastCubeState = {
+    moveIndex: 0,
+    totalMoves: 20,
+    solvedFaces: new Array(12).fill(false),
+    solvedCount: 0,
+    percent: 0,
+    isSolved: false,
+    isSolving: false,
+    isScrambling: false,
+    activeFaceId: 0
+  };
 
   function detectInitialLang() {
     const params = new URLSearchParams(window.location.search);
@@ -451,78 +478,8 @@
     return 'en';
   }
 
-  function updateSculptureCaption(idx) {
-    const meta = FACE_DOMAINS[idx] || FACE_DOMAINS[0];
-    const labelEl = document.getElementById('sculpt-label');
-    const swatchEl = document.getElementById('sculpt-swatch');
-    if (labelEl) labelEl.textContent = meta[currentLang] || meta.en;
-    if (swatchEl) swatchEl.style.background = meta.color;
-  }
-
-  function syncAutoBtnLabel() {
-    const autoBtn = document.getElementById('sculpt-auto');
-    if (!autoBtn) return;
-    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
-    autoBtn.textContent = autoSpin ? dict['sculpt.pause'] : dict['sculpt.resume'];
-    autoBtn.setAttribute('aria-pressed', String(autoSpin));
-  }
-
-  function applyLanguage(lang) {
-    const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
-    currentLang = lang;
-    document.documentElement.setAttribute('lang', lang);
-    document.title = dict.pageTitle;
-
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.getAttribute('data-i18n');
-      if (Object.prototype.hasOwnProperty.call(dict, key)) {
-        el.innerHTML = dict[key];
-      }
-    });
-
-    document.querySelectorAll('.lang-btn').forEach((btn) => {
-      const active = btn.getAttribute('data-lang') === lang;
-      btn.classList.toggle('active', active);
-      btn.setAttribute('aria-pressed', String(active));
-    });
-
-    updateSculptureCaption(activeFaceIdx);
-    syncAutoBtnLabel();
-
-    try {
-      localStorage.setItem('quijano_lang', lang);
-    } catch (e) {}
-  }
-
   // =========================================================================
-  // 2. Theme Toggle (Warm Ivory Light / Charcoal Dark)
-  // =========================================================================
-  const themeBtn = document.getElementById('theme-toggle');
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-      const next = current === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      try {
-        localStorage.setItem('quijano_theme', next);
-      } catch (e) {}
-    });
-  }
-
-  // =========================================================================
-  // 3. Language Switcher
-  // =========================================================================
-  document.querySelectorAll('.lang-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const lang = btn.getAttribute('data-lang');
-      if (lang && lang !== currentLang) {
-        applyLanguage(lang);
-      }
-    });
-  });
-
-  // =========================================================================
-  // 4. Domain Filter Tabs
+  // 2. Domain Filter + Card Jump Helper
   // =========================================================================
   const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
   const workCards = Array.from(document.querySelectorAll('.work-card'));
@@ -577,342 +534,272 @@
   }
 
   // =========================================================================
-  // 5. Floating 3D Megaminx (Exact Regular Dodecahedron)
+  // 3. Floating Dock Dots + Slide-Over Index (12) Drawer + Stage Sync
   // =========================================================================
-  const svgEl = document.getElementById('megaminx-svg');
-  const viewportEl = document.getElementById('megaminx-viewport');
-  const autoBtn = document.getElementById('sculpt-auto');
-  const nextBtn = document.getElementById('sculpt-next');
-  const jumpBtn = document.getElementById('sculpt-jump');
+  const dockDotsEl = document.getElementById('dock-dots');
+  const dockPctEl = document.getElementById('dock-pct');
+  const stageSwatchEl = document.getElementById('stage-swatch');
+  const stageLabelEl = document.getElementById('stage-label');
+  const stageMovesEl = document.getElementById('stage-moves');
+  const drawerEl = document.getElementById('index-drawer');
+  const drawerListEl = document.getElementById('drawer-list');
+  const drawerProgressEl = document.getElementById('drawer-progress');
+  const dockIndexBtn = document.getElementById('dock-index');
 
-  if (svgEl && viewportEl) {
-    const SVG_NS = 'http://www.w3.org/2000/svg';
-    const PHI = (1 + Math.sqrt(5)) / 2;
-    const INV_PHI = 1 / PHI;
-
-    const norm3 = (v) => {
-      const l = Math.hypot(v[0], v[1], v[2]) || 1;
-      return [v[0] / l, v[1] / l, v[2] / l];
-    };
-    const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-    const sub3 = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
-    const cross3 = (a, b) => [
-      a[1] * b[2] - a[2] * b[1],
-      a[2] * b[0] - a[0] * b[2],
-      a[0] * b[1] - a[1] * b[0]
-    ];
-    const lerp3 = (a, b, t) => [
-      a[0] + (b[0] - a[0]) * t,
-      a[1] + (b[1] - a[1]) * t,
-      a[2] + (b[2] - a[2]) * t
-    ];
-
-    // Exact 20 regular dodecahedron vertices
-    const rawVerts = [];
-    [-1, 1].forEach((sx) => [-1, 1].forEach((sy) => [-1, 1].forEach((sz) => rawVerts.push([sx, sy, sz]))));
-    [-1, 1].forEach((s1) =>
-      [-1, 1].forEach((s2) => {
-        rawVerts.push([0, s1 * INV_PHI, s2 * PHI]);
-        rawVerts.push([s1 * INV_PHI, s2 * PHI, 0]);
-        rawVerts.push([s2 * PHI, 0, s1 * INV_PHI]);
-      })
-    );
-    const VERTS = rawVerts.map(norm3);
-
-    // Exact 12 dual face normals: (0, ±φ, ±1), (±φ, ±1, 0), (±1, 0, ±φ)
-    const rawNormals = [
-      [1, 0, PHI], [-1, 0, PHI], [0, PHI, 1], [0, -PHI, 1],
-      [PHI, 1, 0], [PHI, -1, 0], [-PHI, 1, 0], [-PHI, -1, 0],
-      [0, PHI, -1], [0, -PHI, -1], [1, 0, -PHI], [-1, 0, -PHI]
-    ];
-
-    const DODECA_FACES = rawNormals.map((rn, idx) => {
-      const n = norm3(rn);
-      const ring = VERTS.slice()
-        .sort((a, b) => dot3(b, n) - dot3(a, n))
-        .slice(0, 5);
-      const center = [
-        ring.reduce((s, p) => s + p[0], 0) / 5,
-        ring.reduce((s, p) => s + p[1], 0) / 5,
-        ring.reduce((s, p) => s + p[2], 0) / 5
-      ];
-      const refProj = sub3(ring[0], [n[0] * dot3(ring[0], n), n[1] * dot3(ring[0], n), n[2] * dot3(ring[0], n)]);
-      const u = norm3(refProj);
-      const w = cross3(n, u);
-      ring.sort((a, b) => {
-        const da = sub3(a, center);
-        const db = sub3(b, center);
-        return Math.atan2(dot3(da, w), dot3(da, u)) - Math.atan2(dot3(db, w), dot3(db, u));
+  function buildDockDots() {
+    if (!dockDotsEl) return;
+    dockDotsEl.textContent = '';
+    FACE_DOMAINS.forEach((face) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'dock-dot';
+      btn.style.setProperty('--dot-color', face.color);
+      btn.setAttribute('data-face', String(face.id));
+      btn.setAttribute('title', face[currentLang] || face.en);
+      btn.setAttribute('aria-label', face[currentLang] || face.en);
+      btn.addEventListener('click', () => {
+        if (engine) engine.focusFace(face.id);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
-      return { idx, normal: n, ring, center, meta: FACE_DOMAINS[idx] };
+      dockDotsEl.appendChild(btn);
     });
+  }
 
-    function rot3(v, rx, ry) {
-      const cy = Math.cos(ry);
-      const sy = Math.sin(ry);
-      const x1 = v[0] * cy + v[2] * sy;
-      const z1 = -v[0] * sy + v[2] * cy;
-      const cx = Math.cos(rx);
-      const sx = Math.sin(rx);
-      const y2 = v[1] * cx - z1 * sx;
-      const z2 = v[1] * sx + z1 * cx;
-      return [x1, y2, z2];
-    }
+  function buildDrawerList() {
+    if (!drawerListEl) return;
+    drawerListEl.textContent = '';
+    const isEs = currentLang === 'es';
 
-    const CX = 180;
-    const CY = 160;
-    const RADIUS = 122;
-    const PERSP = 4.4;
+    FACE_DOMAINS.forEach((face) => {
+      const row = document.createElement('div');
+      row.className = 'drawer-row';
+      row.setAttribute('data-face', String(face.id));
 
-    function proj2(v) {
-      const d = PERSP / (PERSP - v[2]);
-      return [CX + v[0] * RADIUS * d, CY - v[1] * RADIUS * d];
-    }
-
-    const fmtPts = (pts) => pts.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
-
-    function el(tag, attrs) {
-      const node = document.createElementNS(SVG_NS, tag);
-      for (const k in attrs) {
-        node.setAttribute(k, attrs[k]);
-      }
-      return node;
-    }
-
-    const frontLayer = el('g', {});
-    svgEl.appendChild(frontLayer);
-
-    let rx = 0.40;
-    let ry = -0.36;
-    let vx = 0;
-    let vy = 0;
-    let targetRx = null;
-    let targetRy = null;
-    let hoveredFaceIdx = null;
-    let isDragging = false;
-    let dragMoved = false;
-    let lastX = 0;
-    let lastY = 0;
-
-    function faceTargetAngles(normal) {
-      const targetY = -Math.atan2(normal[0], normal[2]);
-      const zAfterY = Math.hypot(normal[0], normal[2]);
-      const targetX = Math.atan2(normal[1], zAfterY);
-      return { rx: targetX, ry: targetY };
-    }
-
-    function shortestAngleDelta(from, to) {
-      let d = (to - from) % (Math.PI * 2);
-      if (d > Math.PI) d -= Math.PI * 2;
-      if (d < -Math.PI) d += Math.PI * 2;
-      return d;
-    }
-
-    function renderMegaminx() {
-      frontLayer.textContent = '';
-
-      const frontFaces = [];
-      DODECA_FACES.forEach((f) => {
-        const rn = rot3(f.normal, rx, ry);
-        if (rn[2] <= 0.04) return;
-        const rRing = f.ring.map((p) => rot3(p, rx, ry));
-        const rCenter = rot3(f.center, rx, ry);
-        frontFaces.push({ face: f, rn, rRing, rCenter, pts2: rRing.map(proj2) });
+      const mainBtn = document.createElement('button');
+      mainBtn.type = 'button';
+      mainBtn.className = 'drawer-row-main';
+      mainBtn.addEventListener('click', () => {
+        closeDrawer();
+        if (engine) engine.focusFace(face.id);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
-      frontFaces.sort((a, b) => a.rCenter[2] - b.rCenter[2]);
+      const dot = document.createElement('span');
+      dot.className = 'idx-dot';
+      dot.style.background = face.color;
 
-      const frontMostIdx = frontFaces.length ? frontFaces[frontFaces.length - 1].face.idx : 0;
-      const focusIdx = hoveredFaceIdx !== null ? hoveredFaceIdx : frontMostIdx;
+      const textWrap = document.createElement('span');
+      textWrap.style.minWidth = '0';
 
-      if (focusIdx !== activeFaceIdx) {
-        activeFaceIdx = focusIdx;
-        updateSculptureCaption(activeFaceIdx);
-      }
+      const titleDiv = document.createElement('div');
+      titleDiv.className = 'drawer-row-title';
+      titleDiv.textContent = face[currentLang] || face.en;
 
-      frontFaces.forEach(({ face, rn, rRing, rCenter, pts2 }) => {
-        const isFocus = face.idx === focusIdx;
-        const g = el('g', { class: 'sculpt-face', 'data-face': String(face.idx) });
+      const subDiv = document.createElement('div');
+      subDiv.className = 'drawer-row-sub';
+      const solved = lastCubeState.solvedFaces[face.id];
+      subDiv.textContent =
+        String(face.id + 1).padStart(2, '0') +
+        ' · ' +
+        (solved ? (isEs ? 'Resuelta' : 'Solved') : isEs ? 'Mezclada' : 'Scrambled');
 
-        const baseFill = isFocus
-          ? 'var(--poly-face-active)'
-          : rn[2] > 0.62
-          ? 'var(--poly-face-hi)'
-          : rn[2] > 0.30
-          ? 'var(--poly-face-mid)'
-          : 'var(--poly-face-lo)';
+      textWrap.appendChild(titleDiv);
+      textWrap.appendChild(subDiv);
+      mainBtn.appendChild(dot);
+      mainBtn.appendChild(textWrap);
 
-        g.appendChild(
-          el('polygon', {
-            points: fmtPts(pts2),
-            fill: baseFill,
-            stroke: isFocus ? '#F38020' : 'var(--poly-stroke)',
-            'stroke-width': isFocus ? '1.55' : '1.0',
-            'stroke-linejoin': 'round'
-          })
-        );
-
-        // Clean 11-facet Megaminx cut lines
-        const inner3 = rRing.map((p) => lerp3(rCenter, p, 0.44));
-        const inner2 = inner3.map(proj2);
-
-        for (let k = 0; k < 5; k++) {
-          const p0 = rRing[k];
-          const p1 = rRing[(k + 1) % 5];
-          const eA = proj2(lerp3(p0, p1, 0.28));
-          const eB = proj2(lerp3(p0, p1, 0.72));
-          const i0 = inner2[k];
-          const i1 = inner2[(k + 1) % 5];
-          const seamStroke = isFocus ? 'rgba(243, 128, 32, 0.32)' : 'var(--poly-cut)';
-
-          g.appendChild(el('line', { x1: eA[0].toFixed(1), y1: eA[1].toFixed(1), x2: i0[0].toFixed(1), y2: i0[1].toFixed(1), stroke: seamStroke, 'stroke-width': '0.65' }));
-          g.appendChild(el('line', { x1: eB[0].toFixed(1), y1: eB[1].toFixed(1), x2: i1[0].toFixed(1), y2: i1[1].toFixed(1), stroke: seamStroke, 'stroke-width': '0.65' }));
-        }
-
-        g.appendChild(
-          el('polygon', {
-            points: fmtPts(inner2),
-            fill: isFocus ? '#F38020' : face.meta.color,
-            'fill-opacity': isFocus ? '0.20' : '0.12',
-            stroke: isFocus ? '#F38020' : 'var(--poly-stroke)',
-            'stroke-width': isFocus ? '0.95' : '0.65',
-            'stroke-opacity': isFocus ? '0.9' : '0.45',
-            'stroke-linejoin': 'round'
-          })
-        );
-
-        if (rn[2] > 0.36) {
-          const c2 = proj2(rCenter);
-          const txt = el('text', {
-            x: c2[0].toFixed(1),
-            y: (c2[1] + 3.4).toFixed(1),
-            'text-anchor': 'middle',
-            'font-family': 'IBM Plex Mono, ui-monospace, monospace',
-            'font-size': isFocus ? '10.5' : '9',
-            'font-weight': isFocus ? '600' : '500',
-            fill: isFocus ? 'var(--accent-ink)' : 'var(--ink-2)',
-            'pointer-events': 'none'
-          });
-          txt.textContent = face.meta.code;
-          g.appendChild(txt);
-        }
-
-        g.addEventListener('pointerenter', () => {
-          hoveredFaceIdx = face.idx;
-        });
-        g.addEventListener('pointerleave', () => {
-          if (hoveredFaceIdx === face.idx) hoveredFaceIdx = null;
-        });
-        g.addEventListener('click', () => {
-          if (dragMoved) return;
-          jumpToTarget(face.meta.target);
-        });
-
-        frontLayer.appendChild(g);
-      });
-    }
-
-    function tick() {
-      if (targetRx !== null && targetRy !== null) {
-        const dx = shortestAngleDelta(rx, targetRx);
-        const dy = shortestAngleDelta(ry, targetRy);
-        rx += dx * 0.14;
-        ry += dy * 0.14;
-        if (Math.abs(dx) < 0.004 && Math.abs(dy) < 0.004) {
-          rx = targetRx;
-          ry = targetRy;
-          targetRx = null;
-          targetRy = null;
-        }
-      } else if (!isDragging) {
-        rx += vx;
-        ry += vy;
-        vx *= 0.92;
-        vy *= 0.92;
-        if (autoSpin && hoveredFaceIdx === null) {
-          ry += 0.0034;
-          rx += Math.sin(ry * 0.5) * 0.00045;
-        }
-      }
-
-      rx = Math.max(-1.45, Math.min(1.45, rx));
-      renderMegaminx();
-      window.requestAnimationFrame(tick);
-    }
-
-    viewportEl.addEventListener('pointerdown', (e) => {
-      isDragging = true;
-      dragMoved = false;
-      targetRx = null;
-      targetRy = null;
-      lastX = e.clientX;
-      lastY = e.clientY;
-      vx = 0;
-      vy = 0;
-      if (viewportEl.setPointerCapture) {
-        try {
-          viewportEl.setPointerCapture(e.pointerId);
-        } catch (err) {}
-      }
-    });
-
-    viewportEl.addEventListener('pointermove', (e) => {
-      if (!isDragging) return;
-      const dx = e.clientX - lastX;
-      const dy = e.clientY - lastY;
-      if (Math.hypot(dx, dy) > 3) dragMoved = true;
-      vy = dx * 0.0085;
-      vx = dy * 0.0085;
-      ry += vy;
-      rx = Math.max(-1.45, Math.min(1.45, rx + vx));
-      lastX = e.clientX;
-      lastY = e.clientY;
-    });
-
-    const endDrag = () => {
-      isDragging = false;
-      setTimeout(() => {
-        dragMoved = false;
-      }, 40);
-    };
-    viewportEl.addEventListener('pointerup', endDrag);
-    viewportEl.addEventListener('pointercancel', endDrag);
-
-    if (autoBtn) {
-      autoBtn.addEventListener('click', () => {
-        autoSpin = !autoSpin;
-        syncAutoBtnLabel();
-      });
-    }
-
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        const nextIdx = (activeFaceIdx + 1) % DODECA_FACES.length;
-        const angles = faceTargetAngles(DODECA_FACES[nextIdx].normal);
-        targetRx = angles.rx;
-        targetRy = angles.ry;
-        hoveredFaceIdx = null;
-        autoSpin = false;
-        syncAutoBtnLabel();
-        activeFaceIdx = nextIdx;
-        updateSculptureCaption(nextIdx);
-      });
-    }
-
-    if (jumpBtn) {
+      const jumpBtn = document.createElement('button');
+      jumpBtn.type = 'button';
+      jumpBtn.className = 'drawer-row-jump';
+      jumpBtn.textContent = isEs ? 'Tarjeta ↓' : 'Card ↓';
       jumpBtn.addEventListener('click', () => {
-        const meta = FACE_DOMAINS[activeFaceIdx] || FACE_DOMAINS[0];
-        jumpToTarget(meta.target);
+        closeDrawer();
+        jumpToTarget(face.target);
+      });
+
+      row.appendChild(mainBtn);
+      row.appendChild(jumpBtn);
+      drawerListEl.appendChild(row);
+    });
+  }
+
+  function openDrawer() {
+    if (!drawerEl) return;
+    buildDrawerList();
+    drawerEl.classList.add('open');
+    drawerEl.setAttribute('aria-hidden', 'false');
+    if (dockIndexBtn) dockIndexBtn.setAttribute('aria-expanded', 'true');
+  }
+
+  function closeDrawer() {
+    if (!drawerEl) return;
+    drawerEl.classList.remove('open');
+    drawerEl.setAttribute('aria-hidden', 'true');
+    if (dockIndexBtn) dockIndexBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  function syncCubeUI(st) {
+    lastCubeState = st;
+    const isEs = currentLang === 'es';
+    const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+
+    // Update 12 dock progress dots
+    if (dockDotsEl) {
+      dockDotsEl.querySelectorAll('.dock-dot').forEach((btn, idx) => {
+        btn.classList.toggle('is-solved', Boolean(st.solvedFaces[idx]));
+        btn.classList.toggle('is-active', idx === st.activeFaceId);
       });
     }
 
-    renderMegaminx();
-    window.requestAnimationFrame(tick);
+    if (dockPctEl) {
+      dockPctEl.textContent = st.percent + '%';
+    }
+
+    // Active face readout pill below 3D Megaminx
+    const activeMeta = FACE_DOMAINS[st.activeFaceId] || FACE_DOMAINS[0];
+    if (stageSwatchEl) stageSwatchEl.style.background = activeMeta.color;
+    if (stageLabelEl) stageLabelEl.textContent = activeMeta[currentLang] || activeMeta.en;
+
+    // Move progress counter
+    if (stageMovesEl) {
+      if (st.isScrambling) {
+        stageMovesEl.textContent = isEs ? 'Mezclando...' : 'Scrambling...';
+      } else if (st.isSolved) {
+        stageMovesEl.textContent = isEs
+          ? '12 / 12 caras · 100% resuelto'
+          : '12 / 12 faces · 100% solved';
+      } else {
+        stageMovesEl.textContent = isEs
+          ? `${st.moveIndex} / ${st.totalMoves} giros · ${st.percent}%`
+          : `${st.moveIndex} / ${st.totalMoves} moves · ${st.percent}%`;
+      }
+    }
+
+    // Sync Solve / Pause buttons in dock & hero stage
+    const solveBtns = [document.getElementById('dock-solve'), document.getElementById('stage-solve')];
+    solveBtns.forEach((btn) => {
+      if (!btn) return;
+      btn.textContent = st.isSolving ? dict['cube.pause'] : dict['cube.solve'];
+      btn.classList.toggle('is-running', st.isSolving);
+    });
+
+    // Update drawer progress text if open
+    if (drawerProgressEl) {
+      drawerProgressEl.textContent = isEs
+        ? `${st.solvedCount} / 12 caras resueltas`
+        : `${st.solvedCount} / 12 faces solved`;
+    }
+    if (drawerEl && drawerEl.classList.contains('open')) {
+      buildDrawerList();
+    }
   }
 
   // =========================================================================
-  // 6. Copy Email + Print Resume + Mobile Menu
+  // 4. Language & Theme Switching
   // =========================================================================
+  function applyLanguage(lang) {
+    const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
+    currentLang = lang;
+    document.documentElement.setAttribute('lang', lang);
+    document.title = dict.pageTitle;
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      if (Object.prototype.hasOwnProperty.call(dict, key)) {
+        el.innerHTML = dict[key];
+      }
+    });
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      const active = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+
+    if (dockDotsEl) {
+      dockDotsEl.querySelectorAll('.dock-dot').forEach((btn, idx) => {
+        const meta = FACE_DOMAINS[idx];
+        const lbl = meta[lang] || meta.en;
+        btn.setAttribute('title', lbl);
+        btn.setAttribute('aria-label', lbl);
+      });
+    }
+
+    syncCubeUI(lastCubeState);
+
+    try {
+      localStorage.setItem('quijano_lang', lang);
+    } catch (e) {}
+  }
+
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      const next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      if (engine) engine.setTheme(next);
+      try {
+        localStorage.setItem('quijano_theme', next);
+      } catch (e) {}
+    });
+  }
+
+  document.querySelectorAll('.lang-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const lang = btn.getAttribute('data-lang');
+      if (lang && lang !== currentLang) {
+        applyLanguage(lang);
+      }
+    });
+  });
+
+  // =========================================================================
+  // 5. Wire Controls, Drawer, Copy Email, Print & Keyboard Shortcuts
+  // =========================================================================
+  buildDockDots();
+
+  const dockHomeBtn = document.getElementById('dock-home');
+  if (dockHomeBtn) {
+    dockHomeBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (engine) engine.resetView();
+    });
+  }
+
+  [document.getElementById('dock-scramble'), document.getElementById('stage-scramble')].forEach((b) => {
+    if (b) b.addEventListener('click', () => engine && engine.scramble());
+  });
+  [document.getElementById('dock-solve'), document.getElementById('stage-solve')].forEach((b) => {
+    if (b) b.addEventListener('click', () => engine && engine.solve());
+  });
+  [document.getElementById('dock-step'), document.getElementById('stage-step')].forEach((b) => {
+    if (b) b.addEventListener('click', () => engine && engine.step());
+  });
+
+  const stageJumpBtn = document.getElementById('stage-jump');
+  if (stageJumpBtn) {
+    stageJumpBtn.addEventListener('click', () => {
+      const meta = FACE_DOMAINS[lastCubeState.activeFaceId] || FACE_DOMAINS[0];
+      jumpToTarget(meta.target);
+    });
+  }
+
+  if (dockIndexBtn) dockIndexBtn.addEventListener('click', openDrawer);
+  const drawerCloseBtn = document.getElementById('drawer-close');
+  const drawerBackdrop = document.getElementById('drawer-backdrop');
+  if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeDrawer);
+  if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
+  document.querySelectorAll('.drawer-nav-link').forEach((link) => {
+    link.addEventListener('click', closeDrawer);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawerEl && drawerEl.classList.contains('open')) {
+      closeDrawer();
+    }
+  });
+
   const copyEmailBtn = document.getElementById('copy-email-btn');
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', () => {
@@ -939,19 +826,28 @@
     printBtn.addEventListener('click', () => window.print());
   }
 
-  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-  const siteNav = document.getElementById('site-nav');
-  if (mobileMenuBtn && siteNav) {
-    mobileMenuBtn.addEventListener('click', () => {
-      const isOpen = siteNav.classList.toggle('open');
-      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+  // =========================================================================
+  // 6. Boot Three.js 62-Cubie 3D Megaminx Engine
+  // =========================================================================
+  const canvasEl = document.getElementById('megaminx-canvas');
+  const fallbackEl = document.getElementById('megaminx-fallback');
+
+  if (canvasEl && typeof window.createMegaminxEngine === 'function') {
+    engine = window.createMegaminxEngine({
+      canvas: canvasEl,
+      faces: FACE_DOMAINS,
+      onStateChange: syncCubeUI,
+      onFaceClick: (faceId) => {
+        const meta = FACE_DOMAINS[faceId];
+        if (meta) syncCubeUI(engine ? engine.getState() : lastCubeState);
+      },
+      onFaceHover: () => {}
     });
-    siteNav.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        siteNav.classList.remove('open');
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-      });
-    });
+    window.quijanoMegaminx = engine;
+  }
+
+  if (!engine && fallbackEl) {
+    fallbackEl.classList.add('visible');
   }
 
   applyLanguage(detectInitialLang());
