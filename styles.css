@@ -1,7 +1,7 @@
 /* ==========================================================================
-   quijano.dev — Pure Minimalist Cloudflare Ivory + Sculptural Megaminx
-   Generous warm ivory whitespace (#FAF9F6), whisper-soft borders,
-   IBM Plex Sans + Mono, Cloudflare Orange (#F38020), zero CAD/grid clutter.
+   quijano.dev | Minimalist Warm Ivory + Interactive 3D Megaminx
+   Warm ivory (#FAF9F6), light subtle borders, IBM Plex Sans + Mono,
+   Cloudflare Orange (#F38020), clean editorial layout.
    ========================================================================== */
 
 :root {
@@ -16,7 +16,7 @@
   --ink-2: #44403C;
   --ink-muted: #78716C;
 
-  /* Whisper-soft borders */
+  /* Subtle borders */
   --line: rgba(20, 20, 19, 0.08);
   --line-strong: rgba(20, 20, 19, 0.15);
 
@@ -33,7 +33,7 @@
   --idx-yellow: #D49B00;
   --idx-ink: #18181B;
 
-  /* Sculptural Megaminx Surface Tokens (Light Ivory) */
+  /* 3D Megaminx Surface Tokens (Light Ivory) */
   --poly-face-hi: #FFFFFF;
   --poly-face-mid: #FBF9F5;
   --poly-face-lo: #F3EFE7;
@@ -380,7 +380,7 @@ code {
   color: var(--ink);
 }
 
-/* Hero Section — Pure Generous Warm Ivory (NO background grid lines) */
+/* Hero Section (Warm Ivory) */
 .hero {
   padding: 76px 0 80px;
 }
@@ -445,7 +445,7 @@ code {
   margin-bottom: 36px;
 }
 
-/* Minimal Credential Strip (whisper-soft, no harsh box lines) */
+/* Minimal Credential Strip */
 .spec-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -468,7 +468,7 @@ code {
   line-height: 1.35;
 }
 
-/* Floating Sculptural Interactive 3D Megaminx (NO frame, NO grid, NO telemetry) */
+/* Floating Interactive 3D Megaminx */
 .megaminx-sculpture {
   display: flex;
   flex-direction: column;
@@ -630,7 +630,7 @@ code {
   border-color: var(--ink);
 }
 
-/* Airy Editorial Card Grids (clean surface contrast + whisper-soft borders) */
+/* Airy Editorial Card Grids */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -662,6 +662,12 @@ code {
   height: 100%;
   object-fit: cover;
   object-position: top center;
+}
+
+.card-visual img.fit-contain {
+  object-fit: contain;
+  object-position: center;
+  background: #FAF9F6;
 }
 
 .work-card:hover {

@@ -1,18 +1,18 @@
 # quijano.dev
 
-Personal engineering portfolio of **Juan David Quijano Bustos** — Forward Deployed AI Engineer & Co-founder at **Bentho** (Premio Excelencia Tomasina 2025 & 2026).
+Personal portfolio of **Juan David Quijano Bustos**, Forward Deployed AI Engineer and Co-founder at **Bentho** (Premio Excelencia Tomasina 2025 & 2026).
 
-Minimalist Cloudflare Ivory design (`#FAF9F6`), sculptural interactive 3D **Megaminx** mapped 1-to-1 to 12 visual system cards, instant **EN / ES** toggle (`?lang=en` / `?lang=es`), printable 1-page resume, and a **5-Day AI & WhatsApp Automation Sprint** section.
+Static HTML, CSS, and vanilla JS built for Cloudflare Pages (`#FAF9F6` warm ivory theme, interactive 3D Megaminx mapped to 12 project cards, EN/ES toggle via `?lang=en` or `?lang=es`, 1-page printable resume, and a 5-day WhatsApp/AI automation sprint section).
 
-## 12 Featured Systems & Open-Source Repositories
+## Featured Work & Repositories
 
 - **Production & Research (06)**:
-  1. **[Bentho](https://bentho.ai)** *(Jun 2026 – Present)* — Multi-tenant RAG (`Claris`), WhatsApp Salesbots, Kommo CRM / Tienda Nube, evals, MCP servers, autonomous **RAG-to-Video agentic pipeline** (image, video & voice synthesis) on self-hosted GPUs, custom prompt-cache & agent-loop cost optimization (hybrid local-GPU vs. frontier-API routing), and self-configurable (RSI) interactive interfaces.
-  2. **Hospital San Rafael × Living Labs** *(Apr – Sep 2026)* — AI hardware infrastructure & GPU orchestration (local inference, GGUF/FP16/int8 quantization, fine-tuning).
-  3. **Proyecto Everwood (Living Labs)** *(Apr – Sep 2026)* — Technical Lead of a 16-student team for data cleaning & sales-optimization ML; delivered final Microsoft LightGBM model.
-  4. **Programa Delfín · Tecnológico de Monterrey** *(Jun – Jul 2026)* — 31st Research Summer Fellow (`MindTrack Data Pipeline`): 6-person international research team (Tec de Monterrey, Universidad de Colima, USTA Colombia, and a Data Science PhD candidate from China); co-engineered large-scale TikTok, Instagram, and Facebook extraction pipelines for patient-consented mental-health ML research.
-  5. **Proyecto Tri (SYNTHESIS)** *(2025 – 2026)* — 3D Wi-Fi CSI volumetric sensing (`triceraptor-Usta/tri-captura-csi`, `triceraptor-Usta/tri-localizacion-2d`).
-  6. **SEEDIA Research** *(2025 – 2026)* — Offline quantized Gemma 4 Socratic tutoring mobile app for rural schools.
+  1. **[Bentho](https://bentho.ai)** (`Jun 2026 – Present`): Multi-tenant RAG (`Claris`), WhatsApp/CRM agents (Kommo, Tienda Nube), MCP servers, evals, local-GPU RAG-to-video pipeline, prompt caching, hybrid GPU/API routing, and adaptive (RSI) UIs.
+  2. **Hospital San Rafael × Living Labs** (`Apr – Sep 2026`): Local GPU sync for private LLM inference, quantization (GGUF/FP16/int8), and fine-tuning.
+  3. **Proyecto Everwood (Living Labs)** (`Apr – Sep 2026`): Tech Lead of a 16-student team on data cleaning and sales ML; built and delivered the final Microsoft LightGBM model.
+  4. **Programa Delfín · Tecnológico de Monterrey** (`Jun – Jul 2026`): 6-person international team (`MindTrack Data Pipeline`); co-built TikTok, Instagram, and Facebook extraction pipelines for consented mental-health ML research.
+  5. **Proyecto Tri (SYNTHESIS)** (`2025 – 2026`): 3D Wi-Fi CSI sensing (`triceraptor-Usta/tri-captura-csi`, `triceraptor-Usta/tri-localizacion-2d`).
+  6. **SEEDIA Research** (`2025 – 2026`): Offline quantized Gemma 4 Socratic mobile tutor for rural schools.
 - **Open-Source Tooling (06)**:
   [`headroom-windows-c`](https://github.com/114juan/headroom-windows-c), [`factcheck-lens`](https://github.com/114juan/factcheck-lens), [`cite-lens`](https://github.com/114juan/cite-lens), [`voxcube-stt`](https://github.com/114juan/voxcube-stt), [`Mosasaurus-FaceRec`](https://github.com/114juan/Mosasaurus-FaceRec), [`Bill-Analyst`](https://github.com/114juan/Bill-Analyst).
 
