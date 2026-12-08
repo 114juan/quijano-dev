@@ -216,7 +216,7 @@
       pageTitle: 'Juan David Quijano Bustos | Forward Deployed AI Engineer',
       skip: 'Saltar al contenido principal',
       'nav.systems': 'Sistemas',
-      'nav.architecture': 'Arquitectura',
+      'nav.architecture': 'Stack',
       'nav.resume': 'Hoja de vida',
       'nav.sprint': 'Sprint 5 días',
       'nav.contact': 'Contacto',
@@ -317,7 +317,7 @@
       'p9.desc':
         'Scripts OCR que convierten facturas en PDF y fotos a tablas limpias listas para contabilidad y ETL.',
 
-      'arch.eyebrow': 'Arquitectura',
+      'arch.eyebrow': 'Stack',
       'arch.title': 'Stack en seis frentes',
       'arch.subtitle':
         'Seis frentes en los que trabajo seguido, entre backends en Python, GPUs locales y hardware embebido.',
