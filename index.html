@@ -3,38 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Juan David Quijano Bustos | Forward Deployed AI Engineer</title>
-  <meta name="description" content="Juan David Quijano Bustos (quijano.dev): Forward Deployed AI Engineer and Co-founder at Bentho. Multi-tenant RAG, local GPU inference and quantization, LightGBM ML, Tec de Monterrey MindTrack, 3D Wi-Fi CSI sensing, and open-source AI tools." />
+  <title>Juan David Quijano | Forward Deployed AI Engineer</title>
+  <meta name="description" content="Interactive 62-cubie 3D Megaminx portfolio of Juan David Quijano Bustos. Twelve AI engineering, local GPU, ML, and open-source projects revealed as the puzzle solves." />
   <meta name="author" content="Juan David Quijano Bustos" />
   <meta name="theme-color" content="#FAF9F6" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://quijano.dev/" />
+  <meta property="og:title" content="Juan David Quijano | Forward Deployed AI Engineer" />
+  <meta property="og:description" content="Twelve AI systems, local GPU pipelines, ML projects, and open-source repos revealed face by face as a 62-cubie 3D Megaminx solves." />
+  <meta property="og:image" content="https://quijano.dev/assets/og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Juan David Quijano | Forward Deployed AI Engineer" />
+  <meta name="twitter:description" content="Interactive 62-cubie 3D Megaminx portfolio. Solve the puzzle to explore 12 AI systems and open-source repos." />
+  <meta name="twitter:image" content="https://quijano.dev/assets/og-image.svg" />
 
   <link rel="canonical" href="https://quijano.dev/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
-  <!-- Open Graph / Social Previews -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://quijano.dev/" />
-  <meta property="og:site_name" content="quijano.dev" />
-  <meta property="og:title" content="Juan David Quijano Bustos | Forward Deployed AI Engineer" />
-  <meta property="og:description" content="Co-founder at Bentho. Multi-tenant RAG, local GPU inference and quantization, LightGBM ML, Programa Delfín (Tec de Monterrey), 3D Wi-Fi CSI sensing, and open-source AI tools." />
-  <meta property="og:image" content="https://quijano.dev/assets/og-image.svg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Juan David Quijano Bustos | Forward Deployed AI Engineer" />
-  <meta name="twitter:description" content="Production RAG, local GPU inference, AI agents, evals, Wi-Fi CSI sensing, and open-source tools. Available for FDE / Applied AI roles and 5-day automation sprints." />
-  <meta name="twitter:image" content="https://quijano.dev/assets/og-image.svg" />
-
-  <!-- Typography: IBM Plex Sans + IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 
-  <!-- Early theme restore (defaults to Warm Ivory light mode) -->
   <script>
     (function () {
       try {
@@ -46,29 +38,26 @@
     })();
   </script>
 
-  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Juan David Quijano Bustos",
-    "url": "https://quijano.dev/",
+    "url": "https://quijano.dev",
     "email": "mailto:juandavidquijanobustos@gmail.com",
-    "jobTitle": "Forward Deployed AI Engineer & Co-founder",
+    "jobTitle": "Forward Deployed AI Engineer",
     "worksFor": {
       "@type": "Organization",
-      "name": "Bentho"
+      "name": "Bentho",
+      "url": "https://bentho.ai"
     },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Universidad Santo Tomás, Tunja"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Tunja",
-      "addressCountry": "CO"
-    },
+    "affiliation": [
+      { "@type": "CollegeOrUniversity", "name": "Universidad Santo Tomás Tunja" },
+      { "@type": "CollegeOrUniversity", "name": "Tecnológico de Monterrey" }
+    ],
+    "award": "Premio Excelencia Tomasina (2025 & 2026)",
     "sameAs": [
+      "https://bentho.ai",
       "https://github.com/114juan",
       "https://www.linkedin.com/in/juandavidquijano"
     ]
@@ -76,778 +65,231 @@
   </script>
 </head>
 <body>
-  <div class="top-rule" aria-hidden="true"></div>
-  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <div class="top-accent-line" aria-hidden="true"></div>
 
-  <!-- Floating Interactive Dock (No Static Top Header) -->
-  <nav class="floating-dock" id="floating-dock" aria-label="Interactive controls and navigation">
-    <button type="button" class="dock-brand" id="dock-home" aria-label="quijano.dev top">
-      <svg class="brand-pentagon" viewBox="0 0 24 24" aria-hidden="true">
-        <polygon points="12,2 21.5,8.9 17.9,20.1 6.1,20.1 2.5,8.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-        <polygon points="12,7.2 16.5,10.5 14.8,15.8 9.2,15.8 7.5,10.5" fill="#F38020" stroke="#C94F0C" stroke-width="0.9" stroke-linejoin="round"/>
+  <!-- Full-Viewport 100dvh Interactive Studio Gallery (No static navbar, no landing page) -->
+  <main class="studio-stage" id="studio-stage">
+    <!-- Left Column: Quiet Editorial Panel Driven Step-by-Step by Megaminx Progress -->
+    <section class="editorial-col" aria-live="polite" aria-label="Portfolio project panel">
+      <!-- Stage 0: Intro -->
+      <div class="panel-view is-active" id="view-intro">
+        <div class="eyebrow-row">
+          <span class="idx-dot" style="background:#F38020" aria-hidden="true"></span>
+          <span data-i18n="intro.eyebrow">00 / 12 · SCRAMBLED</span>
+        </div>
+        <h1 class="intro-name">Juan David Quijano</h1>
+        <p class="intro-role" data-i18n="intro.role">Forward Deployed AI Engineer, Bentho</p>
+        <p class="intro-copy" data-i18n="intro.copy">
+          Twelve faces hold twelve builds across AI backends, local GPUs, tabular ML, and open-source tools. Scroll or step through the puzzle to inspect each project as its face resolves.
+        </p>
+
+        <div class="panel-actions">
+          <button type="button" class="btn btn-primary" id="btn-start" data-i18n="intro.start">Start solving →</button>
+          <button type="button" class="btn" id="btn-intro-solve" data-i18n="intro.autoplay">Auto-solve</button>
+        </div>
+
+        <div class="quiet-links">
+          <a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer">bentho.ai ↗</a>
+        </div>
+
+        <p class="intro-hint" data-i18n="intro.hint">Scroll, use ← / → keys, or click any face on the Megaminx.</p>
+      </div>
+
+      <!-- Stages 1..12: Active Project Detail -->
+      <article class="panel-view" id="view-project">
+        <div class="proj-header-row">
+          <span class="proj-step-badge">
+            <span class="idx-dot" id="proj-dot" style="background:#F38020" aria-hidden="true"></span>
+            <span id="proj-step-label">01 / 12</span>
+          </span>
+          <span class="proj-date" id="proj-date">Jun 2026 – Present</span>
+        </div>
+
+        <div class="proj-thumb-box">
+          <img id="proj-thumb" src="assets/cards/bentho-v2.svg" alt="Bentho system diagram" width="420" height="144" />
+        </div>
+
+        <h2 class="proj-title" id="proj-title">Bentho</h2>
+        <p class="proj-sub" id="proj-sub">Co-founder &amp; Forward Deployed AI Engineer</p>
+
+        <div class="proj-tabs" role="tablist" aria-label="Project breakdown">
+          <button type="button" class="proj-tab-btn active" data-tab="problem" role="tab" aria-selected="true" data-i18n="tab.problem">Problem</button>
+          <button type="button" class="proj-tab-btn" data-tab="build" role="tab" aria-selected="false" data-i18n="tab.build">Build</button>
+          <button type="button" class="proj-tab-btn" data-tab="result" role="tab" aria-selected="false" data-i18n="tab.result">Result</button>
+        </div>
+
+        <p class="proj-tab-body" id="proj-tab-body"></p>
+
+        <div class="proj-stack" id="proj-stack"></div>
+
+        <div class="proj-footer">
+          <div class="proj-links" id="proj-links"></div>
+          <button type="button" class="proj-next-btn" id="proj-next-btn" data-i18n="proj.next">Next face →</button>
+        </div>
+      </article>
+
+      <!-- Stage 13: 12 / 12 Solved -->
+      <div class="panel-view" id="view-solved">
+        <div class="solved-dots-row" id="solved-dots-row" aria-hidden="true"></div>
+        <div class="eyebrow-row">
+          <span data-i18n="solved.eyebrow">12 / 12 · SOLVED</span>
+        </div>
+        <h2 class="solved-title" data-i18n="solved.title">12 / 12 solved.</h2>
+        <p class="solved-copy" data-i18n="solved.copy">
+          Two-time Premio Excelencia Tomasina recipient (2025 &amp; 2026), based in Tunja, Boyacá. Always glad to talk shop on Forward Deployed AI engineering, local GPU workflows, or applied ML systems.
+        </p>
+
+        <div class="panel-actions">
+          <button type="button" class="btn btn-primary" id="btn-scramble-again" data-i18n="solved.again">Scramble again</button>
+          <button type="button" class="btn" id="btn-solved-cv" data-i18n="solved.cv">Print CV</button>
+        </div>
+
+        <div class="quiet-links">
+          <a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer">bentho.ai ↗</a>
+          <button type="button" id="btn-copy-email" data-email="juandavidquijanobustos@gmail.com" data-i18n="solved.email">Email</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: 62-Cubie Three.js 3D Megaminx (Zero Face Monograms) -->
+    <aside class="cube-col" aria-label="Interactive 62-cubie 3D Megaminx">
+      <div class="cube-canvas-wrap">
+        <canvas id="megaminx-canvas" aria-label="Interactive 62-cubie 3D Megaminx mapped to 12 projects"></canvas>
+        <div class="megaminx-fallback" id="megaminx-fallback" data-i18n="cube.fallback">
+          Interactive 3D Megaminx requires WebGL. Use the Index drawer below to browse all 12 projects.
+        </div>
+        <div class="cube-hover-pill" id="cube-hover-pill" aria-hidden="true">
+          <span class="idx-dot" id="hover-dot" style="background:#F38020"></span>
+          <span id="hover-label">Bentho</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Single Minimal Bottom Floating Interactive Dock -->
+  <nav class="floating-dock" aria-label="Megaminx gallery controls">
+    <button type="button" class="dock-brand" id="dock-home" title="Reset to Intro">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+        <polygon points="12,1.6 21.8,8.7 18.1,20.2 5.9,20.2 2.2,8.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        <polygon points="12,6.4 17.2,10.2 15.2,16.4 8.8,16.4 6.8,10.2" fill="#F38020"/>
       </svg>
-      <span>quijano<span class="brand-tld">.dev</span></span>
+      <span>quijano<span class="tld">.dev</span></span>
     </button>
 
     <span class="dock-sep dock-sep-dots" aria-hidden="true"></span>
-
-    <div class="dock-dots" id="dock-dots" role="group" aria-label="12 Megaminx face progress"></div>
+    <div class="dock-dots" id="dock-dots" aria-label="12 project faces"></div>
     <span class="dock-pct" id="dock-pct">0%</span>
 
-    <span class="dock-sep dock-sep-actions" aria-hidden="true"></span>
-
-    <div class="dock-actions">
-      <button type="button" class="dock-btn" id="dock-scramble" data-i18n="cube.scramble">Scramble</button>
-      <button type="button" class="dock-btn primary" id="dock-solve" data-i18n="cube.solve">Solve</button>
-      <button type="button" class="dock-btn" id="dock-step" data-i18n="cube.step">Step →</button>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <div class="dock-controls">
+      <button type="button" class="dock-btn" id="dock-prev" aria-label="Previous project" title="Previous (Left Arrow)">←</button>
+      <button type="button" class="dock-btn" id="dock-next" aria-label="Next project" title="Next (Right Arrow)">→</button>
+      <button type="button" class="dock-btn primary" id="dock-solve" data-i18n="dock.solve">Solve</button>
+      <button type="button" class="dock-btn dock-btn-scramble" id="dock-scramble" data-i18n="dock.scramble">Scramble</button>
     </div>
 
     <span class="dock-sep" aria-hidden="true"></span>
-
     <div class="dock-utilities">
-      <div class="lang-toggle" role="group" aria-label="Language switcher">
+      <div class="lang-toggle" role="group" aria-label="Language switch">
         <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
       </div>
 
-      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle ivory / charcoal mode">
-        <svg class="icon-sun" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4"></circle>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light / Dark mode">
+        <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
         </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/>
+          <line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/>
+          <line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
         </svg>
       </button>
 
       <button type="button" class="dock-index-btn" id="dock-index" aria-expanded="false" aria-controls="index-drawer">
         <span data-i18n="dock.index">Index</span>
-        <span class="dock-index-count">(12)</span>
+        <span class="count">(12)</span>
       </button>
     </div>
   </nav>
 
   <!-- Slide-Over Index (12) Drawer -->
-  <div class="index-drawer" id="index-drawer" aria-hidden="true">
+  <div class="index-drawer" id="index-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
     <div class="drawer-backdrop" id="drawer-backdrop"></div>
-    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-panel">
       <div class="drawer-head">
         <div>
-          <p class="mono" data-i18n="drawer.eyebrow">12 FACES · 62 CUBIES</p>
-          <h2 class="drawer-title" id="drawer-title" data-i18n="drawer.title">Project Index</h2>
+          <p class="drawer-eyebrow" data-i18n="drawer.eyebrow">12 FACES · 62 CUBIES</p>
+          <h2 id="drawer-title" data-i18n="drawer.title">Project Index</h2>
         </div>
         <button type="button" class="drawer-close" id="drawer-close" data-i18n="drawer.close">Close (Esc)</button>
       </div>
-
-      <div class="drawer-sections" aria-label="Page sections">
-        <a href="#systems" class="drawer-nav-link" data-i18n="nav.systems">Systems</a>
-        <a href="#architecture" class="drawer-nav-link" data-i18n="nav.architecture">Stack</a>
-        <a href="#resume" class="drawer-nav-link" data-i18n="nav.resume">Resume</a>
-        <a href="#sprint" class="drawer-nav-link" data-i18n="nav.sprint">5-Day Sprint</a>
-        <a href="#contact" class="drawer-nav-link" data-i18n="nav.contact">Contact</a>
-      </div>
-
       <div class="drawer-list" id="drawer-list"></div>
-
       <div class="drawer-foot">
         <span id="drawer-progress">0 / 12 solved</span>
-        <a href="#sprint" class="card-link drawer-nav-link" data-i18n="drawer.sprintLink">5-Day Sprint →</a>
-      </div>
-    </aside>
-  </div>
-
-  <main id="main">
-    <!-- HERO SECTION -->
-    <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="status-line">
-            <span class="status-indicator" aria-hidden="true"></span>
-            <span data-i18n="hero.badge">Open to FDE / Applied AI Roles &amp; Dec Automation Sprints</span>
-          </div>
-
-          <h1 class="hero-title">Juan David Quijano Bustos</h1>
-          <p class="hero-role" data-i18n="hero.role">Forward Deployed AI Engineer &amp; Co-founder at Bentho.</p>
-
-          <p class="hero-lead" data-i18n="hero.lead">
-            Co-founder at <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">Bentho</a> and two-time Premio Excelencia Tomasina winner (2025 &amp; 2026). I build practical AI systems: multi-tenant RAG, local GPU pipelines, WhatsApp/CRM agents, LightGBM models, and Wi-Fi CSI sensing.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#resume" class="btn btn-primary" data-i18n="hero.ctaHiring">Resume &amp; Hiring Info</a>
-            <a href="#sprint" class="btn btn-accent" data-i18n="hero.ctaClient">5-Day Automation Sprint</a>
-            <a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">LinkedIn ↗</a>
-          </div>
-
-          <dl class="spec-strip" aria-label="Verified credentials">
-            <div class="spec-cell">
-              <dt>2025 &amp; 2026</dt>
-              <dd data-i18n="metrics.award">Excelencia Tomasina</dd>
-            </div>
-            <div class="spec-cell">
-              <dt>16-Dev Lead</dt>
-              <dd data-i18n="metrics.lead">Everwood Sales ML</dd>
-            </div>
-            <div class="spec-cell">
-              <dt>Tec MTY '26</dt>
-              <dd data-i18n="metrics.delfin">Delfín Research Fellow</dd>
-            </div>
-            <div class="spec-cell">
-              <dt>Colombia</dt>
-              <dd data-i18n="metrics.tz">Tunja, Boyacá</dd>
-            </div>
-          </dl>
-        </div>
-
-        <!-- Live 62-Cubie Three.js 3D Megaminx (ZERO Face Monograms, Random Congruent Scramble on Reload) -->
-        <aside class="megaminx-stage-wrap" aria-label="Interactive 62-cubie 3D Megaminx">
-          <div class="megaminx-canvas-box">
-            <canvas id="megaminx-canvas" aria-label="Interactive 62-cubie 3D Megaminx mapped to 12 projects"></canvas>
-            <div class="megaminx-fallback" id="megaminx-fallback" data-i18n="cube.fallback">
-              Interactive 3D Megaminx requires WebGL. Browse all 12 projects below.
-            </div>
-          </div>
-
-          <div class="stage-readout">
-            <span class="idx-dot" id="stage-swatch" style="background:#F38020" aria-hidden="true"></span>
-            <span class="stage-label" id="stage-label">Bentho: RAG, Agents &amp; RAG-to-Video</span>
-            <button type="button" class="stage-open" id="stage-jump" data-i18n="cube.open">View →</button>
-          </div>
-
-          <div class="stage-bar">
-            <span id="stage-moves">0 / 20 moves</span>
-            <div class="stage-bar-actions">
-              <button type="button" class="mini-pill-btn" id="stage-scramble" data-i18n="cube.scramble">Scramble</button>
-              <button type="button" class="mini-pill-btn primary" id="stage-solve" data-i18n="cube.solve">Solve</button>
-              <button type="button" class="mini-pill-btn" id="stage-step" data-i18n="cube.step">Step →</button>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- 01 / SYSTEMS, RESEARCH & OPEN-SOURCE INDEX (12 BUILDS) -->
-    <section class="section" id="systems">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="eyebrow" data-i18n="systems.eyebrow">Selected Work</p>
-            <h2 class="section-title" data-i18n="systems.title">12 Systems &amp; Open-Source Repos</h2>
-            <p class="section-subtitle" data-i18n="systems.subtitle">Six production and research builds plus six public repos in AI backends, local GPUs, tabular ML, NLP, and edge sensing.</p>
-          </div>
-
-          <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
-            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">
-              <span class="idx-dot sq-ink"></span><span data-i18n="filter.all">All (12)</span>
-            </button>
-            <button type="button" class="filter-tab" data-filter="rag" role="tab" aria-selected="false">
-              <span class="idx-dot sq-blue"></span><span data-i18n="filter.rag">AI &amp; RAG</span>
-            </button>
-            <button type="button" class="filter-tab" data-filter="infra" role="tab" aria-selected="false">
-              <span class="idx-dot sq-orange"></span><span data-i18n="filter.infra">GPU &amp; Edge</span>
-            </button>
-            <button type="button" class="filter-tab" data-filter="ml" role="tab" aria-selected="false">
-              <span class="idx-dot sq-green"></span><span data-i18n="filter.ml">ML &amp; Research</span>
-            </button>
-            <button type="button" class="filter-tab" data-filter="oss" role="tab" aria-selected="false">
-              <span class="idx-dot sq-red"></span><span data-i18n="filter.oss">Open Source</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Group A: Production & Research (6 cards) -->
-        <div class="group-label" id="group-prod">
-          <span data-i18n="group.prod">Production &amp; Research</span>
-          <span>06</span>
-        </div>
-
-        <div class="card-grid" id="grid-prod">
-          <!-- 1. BENTHO -->
-          <article class="work-card" id="proj-bentho" data-categories="rag infra">
-            <div class="card-visual">
-              <img src="assets/cards/bentho-v2.svg" class="fit-contain" alt="Bentho AI Assistants, CRM Workflows, and Content Studio product preview" loading="lazy" width="420" height="220" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-orange"></span><span data-i18n="p1.tag">Co-founder &amp; FDE</span></span>
-              <span class="card-date" data-i18n="p1.date">Jun 2026 – Present</span>
-            </div>
-            <h3 class="card-title" data-i18n="p1.title">Bentho: RAG, Agents &amp; RAG-to-Video</h3>
-            <p class="card-desc" data-i18n="p1.desc">
-              Multi-tenant RAG (Claris), WhatsApp/CRM bots, local-GPU <strong>RAG-to-Video</strong> synthesis, prompt caching, hybrid GPU/API routing, and adaptive RSI UIs.
-            </p>
-            <div class="client-row" aria-label="Deployment sectors">
-              <span class="client-label" data-i18n="p1.clientsLabel">Sectors:</span>
-              <span data-i18n="p1.sectors">Healthcare · Legal · Fintech · E-commerce · EdTech</span>
-            </div>
-            <div class="tag-row">
-              <span>RAG-to-Video</span><span>Prompt Caching</span><span>Context Eng.</span><span>RSI UI</span><span>Self-Hosted GPU</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer" class="card-link">bentho.ai ↗</a>
-              <a href="#sprint" class="card-link" data-i18n="p1.cta">Scope a 5-day build →</a>
-            </div>
-          </article>
-
-          <!-- 2. HOSPITAL SAN RAFAEL x LIVING LABS -->
-          <article class="work-card" id="proj-hospital" data-categories="infra rag">
-            <div class="card-visual">
-              <img src="assets/cards/gpu-sanrafael.svg" alt="Multi-GPU synchronization, GGUF quantization, and local LLM serving" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-red"></span><span data-i18n="p4.tag">GPU Infra · Living Labs</span></span>
-              <span class="card-date" data-i18n="p4.date">Apr – Sep 2026</span>
-            </div>
-            <h3 class="card-title" data-i18n="p4.title">Hospital San Rafael × Living Labs</h3>
-            <p class="card-desc" data-i18n="p4.desc">
-              Synced local GPUs for private LLM inference, <strong>GGUF / FP16 / int8</strong> quantization, and on-prem fine-tuning jobs.
-            </p>
-            <div class="tag-row">
-              <span>GPU Orchestration</span><span>Quantization</span><span>Fine-Tuning</span><span>Local LLM</span>
-            </div>
-            <div class="card-footer">
-              <span class="card-note" data-i18n="p4.note">Boyacá, Colombia · Healthcare AI</span>
-            </div>
-          </article>
-
-          <!-- 3. PROYECTO EVERWOOD (via Living Labs) -->
-          <article class="work-card" id="proj-everwood" data-categories="ml">
-            <div class="card-visual">
-              <img src="assets/cards/everwood.svg" alt="LightGBM gradient boosting tree and optimal customer messaging peak curve" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-green"></span><span data-i18n="p3.tag">Technical Lead (16 Devs)</span></span>
-              <span class="card-date" data-i18n="p3.date">Apr – Sep 2026</span>
-            </div>
-            <h3 class="card-title" data-i18n="p3.title">Proyecto Everwood: Sales ML</h3>
-            <p class="card-desc" data-i18n="p3.desc">
-              Led a <strong>16-student team</strong> on data cleaning and sales ML via Living Labs, then trained and delivered the final LightGBM messaging-window model.
-            </p>
-            <div class="tag-row">
-              <span>Tech Lead (16)</span><span>LightGBM</span><span>Sales ML</span><span>Living Labs</span>
-            </div>
-            <div class="card-footer">
-              <span class="card-note" data-i18n="p3.note">Private research · Walkthrough in interview</span>
-            </div>
-          </article>
-
-          <!-- 4. PROGRAMA DELFIN | TECNOLOGICO DE MONTERREY (MINDTRACK) -->
-          <article class="work-card" id="proj-delfin" data-categories="ml rag">
-            <div class="card-visual">
-              <img src="assets/cards/mindtrack.svg" alt="MindTrack TikTok, Instagram, and Facebook consent-based extraction pipeline" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-blue"></span><span data-i18n="p12.tag">31st Research Summer Fellow</span></span>
-              <span class="card-date" data-i18n="p12.date">Jun – Jul 2026</span>
-            </div>
-            <h3 class="card-title" data-i18n="p12.title">Tec de Monterrey: MindTrack</h3>
-            <p class="card-desc" data-i18n="p12.desc">
-              6-person international team (Tec de Monterrey, Colima, USTA, China PhD). Co-built <strong>TikTok, Instagram, and Facebook</strong> pipelines for consented mental-health ML.
-            </p>
-            <div class="tag-row">
-              <span>Tec de Monterrey</span><span>TikTok / IG / FB</span><span>Data Pipelines</span><span>NLP</span>
-            </div>
-            <div class="card-footer">
-              <span class="card-note" data-i18n="p12.note">Programa Delfín · Research Fellowship</span>
-            </div>
-          </article>
-
-          <!-- 5. PROYECTO TRI -->
-          <article class="work-card" id="proj-tri" data-categories="infra ml">
-            <div class="card-visual">
-              <img src="assets/cards/proyecto-tri.svg" alt="Proyecto Tri 4x ESP32-S3 Wi-Fi CSI volumetric 3D voxel attention" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-orange"></span><span data-i18n="p2.tag">Research Leader · SYNTHESIS</span></span>
-              <span class="card-date">2025 – 2026</span>
-            </div>
-            <h3 class="card-title" data-i18n="p2.title">Proyecto Tri: 3D Wi-Fi CSI</h3>
-            <p class="card-desc" data-i18n="p2.desc">
-              Camera-free 3D object tracking inside a Faraday cavity using <strong>4× ESP32-S3</strong> boards, a Raspberry Pi hub, and 3D Voxel Cross-Attention.
-            </p>
-            <div class="tag-row">
-              <span>ESP32-S3</span><span>Raspberry Pi</span><span>Wi-Fi CSI</span><span>3D Attention</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/triceraptor-Usta/tri-captura-csi" target="_blank" rel="noopener noreferrer" class="card-link">tri-captura-csi ↗</a>
-              <a href="https://github.com/triceraptor-Usta/tri-localizacion-2d" target="_blank" rel="noopener noreferrer" class="card-link">tri-localizacion-2d ↗</a>
-            </div>
-          </article>
-
-          <!-- 6. SEEDIA RESEARCH -->
-          <article class="work-card" id="proj-seedia" data-categories="infra rag">
-            <div class="card-visual">
-              <img src="assets/cards/seedia.svg" alt="SEEDIA offline quantized Gemma 4 Socratic tutoring mobile app" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-yellow"></span><span data-i18n="p5.tag">Researcher · SEEDIA</span></span>
-              <span class="card-date">2025 – 2026</span>
-            </div>
-            <h3 class="card-title" data-i18n="p5.title">SEEDIA: Offline Gemma 4 Tutor</h3>
-            <p class="card-desc" data-i18n="p5.desc">
-              On-device quantized <strong>Gemma 4</strong> Socratic mobile tutor built for rural high schools with unstable or no internet.
-            </p>
-            <div class="tag-row">
-              <span>Gemma 4</span><span>Quantized LLM</span><span>On-Device AI</span><span>EdTech</span>
-            </div>
-            <div class="card-footer">
-              <span class="card-note" data-i18n="p5.note">University research · Rural STEM</span>
-            </div>
-          </article>
-        </div>
-
-        <!-- Group B: Open-Source Engineering (6 repos) -->
-        <div class="group-label" id="group-oss">
-          <span data-i18n="group.oss">Open-Source Repos &amp; Tools</span>
-          <span>06</span>
-        </div>
-
-        <div class="card-grid" id="grid-oss">
-          <!-- 7. HEADROOM-WINDOWS-C (REAL SCREENSHOT) -->
-          <article class="work-card" id="proj-headroom" data-categories="oss infra">
-            <div class="card-visual">
-              <img src="assets/cards/headroom-paper.png" alt="headroom-windows-c live Paper-theme AI CLI capacity dashboard screenshot" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-ink"></span><span data-i18n="p10.tag">Windows Port &amp; AI CLI</span></span>
-              <span class="card-date">WINDOWS / PY</span>
-            </div>
-            <h3 class="card-title">headroom-windows-c</h3>
-            <p class="card-desc" data-i18n="p10.desc">
-              Windows port of <code>headroom</code> (<code>msvcrt.locking</code>, Keyring, PowerShell) with <strong>Grok &amp; Antigravity</strong> tracking, <code>share-history</code> rotation, and live dashboard.
-            </p>
-            <div class="tag-row">
-              <span>Python</span><span>Windows Port</span><span>PowerShell</span><span>Keyring</span><span>AI CLI</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/114juan/headroom-windows-c" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/headroom-windows-c ↗</a>
-            </div>
-          </article>
-
-          <!-- 8. FACTCHECK-LENS -->
-          <article class="work-card" id="proj-factcheck" data-categories="oss rag">
-            <div class="card-visual">
-              <img src="assets/cards/factcheck-lens.svg" alt="factcheck-lens news claim verification flow" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-red"></span><span data-i18n="p11.tag">News Verification</span></span>
-              <span class="card-date">MIT</span>
-            </div>
-            <h3 class="card-title">factcheck-lens</h3>
-            <p class="card-desc" data-i18n="p11.desc">
-              FastAPI service that checks news claims against live URLs, filters sources by geography and LLM stance, and returns EN/ES verdicts with cited fallacies.
-            </p>
-            <div class="tag-row">
-              <span>Python</span><span>FastAPI</span><span>Fact-Checking</span><span>EN / ES</span><span>Pytest</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/114juan/factcheck-lens" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/factcheck-lens ↗</a>
-            </div>
-          </article>
-
-          <!-- 9. CITE-LENS -->
-          <article class="work-card" id="proj-citelens" data-categories="oss rag">
-            <div class="card-visual">
-              <img src="assets/cards/cite-lens.svg" alt="cite-lens literal quote verification and transcript timestamp snapping" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-blue"></span><span data-i18n="p6.tag">Citation Evals</span></span>
-              <span class="card-date">MIT</span>
-            </div>
-            <h3 class="card-title">cite-lens</h3>
-            <p class="card-desc" data-i18n="p6.desc">
-              Zero-dependency Python library that verifies literal quotes, snaps matches to <code>[start–end s]</code> transcript timestamps, and checks closed JSON schemas.
-            </p>
-            <div class="tag-row">
-              <span>Python</span><span>Citation Evals</span><span>Timestamps</span><span>Pytest</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/114juan/cite-lens" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/cite-lens ↗</a>
-            </div>
-          </article>
-
-          <!-- 10. VOXCUBE-STT -->
-          <article class="work-card" id="proj-voxcube" data-categories="oss infra">
-            <div class="card-visual">
-              <img src="assets/cards/voxcube-stt.svg" alt="voxcube-stt PyTorch-free Silero VAD and ONNX Parakeet STT service" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-orange"></span><span data-i18n="p7.tag">Audio Microservice</span></span>
-              <span class="card-date">MIT</span>
-            </div>
-            <h3 class="card-title">voxcube-stt</h3>
-            <p class="card-desc" data-i18n="p7.desc">
-              CPU FastAPI + Docker STT service running <strong>ONNX Parakeet</strong> and Silero VAD without PyTorch, with ffmpeg pipes and <code>/metrics</code>.
-            </p>
-            <div class="tag-row">
-              <span>ONNX Runtime</span><span>Parakeet</span><span>Silero VAD</span><span>Docker</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/114juan/voxcube-stt" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/voxcube-stt ↗</a>
-            </div>
-          </article>
-
-          <!-- 11. MOSASAURUS-FACEREC -->
-          <article class="work-card" id="proj-mos" data-categories="oss ml infra">
-            <div class="card-visual">
-              <img src="assets/cards/mosasaurus.svg" alt="Mosasaurus-FaceRec hybrid edge-cloud YOLOv8 DeepFace MQTT architecture" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-green"></span><span data-i18n="p8.tag">Edge-Cloud Vision</span></span>
-              <span class="card-date">PUBLIC</span>
-            </div>
-            <h3 class="card-title">Mosasaurus-FaceRec</h3>
-            <p class="card-desc" data-i18n="p8.desc">
-              Real-time face tracking on <strong>YOLOv8 / DeepFace</strong> with Docker workers, Redis state, and low-latency MQTT actuator control.
-            </p>
-            <div class="tag-row">
-              <span>YOLOv8</span><span>DeepFace</span><span>Docker</span><span>Redis</span><span>MQTT</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/114juan/Mosasaurus-FaceRec" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/Mosasaurus-FaceRec ↗</a>
-            </div>
-          </article>
-
-          <!-- 12. BILL-ANALYST -->
-          <article class="work-card" id="proj-bill" data-categories="oss ml">
-            <div class="card-visual">
-              <img src="assets/cards/bill-analyst.svg" alt="Bill-Analyst invoice OCR to normalized table pipeline" loading="lazy" width="380" height="156" />
-            </div>
-            <div class="card-meta">
-              <span class="card-domain"><span class="idx-dot sq-yellow"></span><span data-i18n="p9.tag">Document OCR</span></span>
-              <span class="card-date">PUBLIC</span>
-            </div>
-            <h3 class="card-title">Bill-Analyst</h3>
-            <p class="card-desc" data-i18n="p9.desc">
-              Invoice OCR scripts that parse PDFs and photos into clean tables ready for accounting and ETL jobs.
-            </p>
-            <div class="tag-row">
-              <span>Python</span><span>Invoice OCR</span><span>PDF Parsing</span><span>ETL</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/114juan/Bill-Analyst" target="_blank" rel="noopener noreferrer" class="card-link">github.com/114juan/Bill-Analyst ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 / ARCHITECTURE & 6-DOMAIN STACK -->
-    <section class="section section-subtle" id="architecture">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="eyebrow" data-i18n="arch.eyebrow">Stack</p>
-            <h2 class="section-title" data-i18n="arch.title">Six-Domain Engineering Stack</h2>
-            <p class="section-subtitle" data-i18n="arch.subtitle">Six areas I work in regularly: Python backends, local GPUs, tabular ML, automations, and embedded hardware.</p>
-          </div>
-        </div>
-
-        <div class="arch-grid">
-          <div class="arch-cell">
-            <div class="arch-head">
-              <span class="idx-dot sq-blue"></span>
-              <h3 data-i18n="face.blue.title">AI Agents, RAG &amp; Verification</h3>
-            </div>
-            <p data-i18n="face.blue.desc">Multi-tenant retrieval, prompt/context tuning, custom cache-hit layers, shorter agent loops, source checks, MCP, and pytest evals.</p>
-            <p class="arch-stack">FastAPI · Prompt Caching · Context Eng. · MCP · Evals</p>
-          </div>
-
-          <div class="arch-cell">
-            <div class="arch-head">
-              <span class="idx-dot sq-red"></span>
-              <h3 data-i18n="face.red.title">GPU Orchestration &amp; Local LLMs</h3>
-            </div>
-            <p data-i18n="face.red.desc">Running self-hosted GPUs for local inference, RAG-to-Video synthesis, GGUF/FP16/int8 quantization, fine-tuning, and GPU vs. API routing.</p>
-            <p class="arch-stack">Self-Hosted GPUs · GGUF / int8 · RAG-to-Video · Fine-Tuning</p>
-          </div>
-
-          <div class="arch-cell">
-            <div class="arch-head">
-              <span class="idx-dot sq-green"></span>
-              <h3 data-i18n="face.green.title">Data Engineering &amp; Tabular ML</h3>
-            </div>
-            <p data-i18n="face.green.desc">Social extraction pipelines (TikTok/Instagram/Facebook), 16-dev data cleaning, LightGBM sales models, SQL, and Power BI.</p>
-            <p class="arch-stack">Python · Pandas · LightGBM · SQL / MySQL · Power BI</p>
-          </div>
-
-          <div class="arch-cell">
-            <div class="arch-head">
-              <span class="idx-dot sq-orange"></span>
-              <h3 data-i18n="face.orange.title">Forward Deployed Automation</h3>
-            </div>
-            <p data-i18n="face.orange.desc">WhatsApp/Kommo bots, webhook automations, and adaptive (RSI) dashboards built so teams do not have to fight raw spreadsheets.</p>
-            <p class="arch-stack">WhatsApp Cloud · Kommo CRM · Tienda Nube · Webhooks</p>
-          </div>
-
-          <div class="arch-cell">
-            <div class="arch-head">
-              <span class="idx-dot sq-yellow"></span>
-              <h3 data-i18n="face.yellow.title">Edge AI &amp; Signal Processing</h3>
-            </div>
-            <p data-i18n="face.yellow.desc">ESP32-S3 nodes, RF Wi-Fi CSI capture, CPU ONNX speech services without PyTorch, and MQTT vision loops.</p>
-            <p class="arch-stack">ESP32-S3 · Raspberry Pi · C++ · ONNX Runtime · MQTT</p>
-          </div>
-
-          <div class="arch-cell">
-            <div class="arch-head">
-              <span class="idx-dot sq-ink"></span>
-              <h3 data-i18n="face.slate.title">Systems Porting &amp; Leadership</h3>
-            </div>
-            <p data-i18n="face.slate.desc">Windows/Unix CLI porting, leading 16-student ML work (Everwood), running SYNTHESIS lab builds, and shipping on tight deadlines.</p>
-            <p class="arch-stack">Git · Windows / Linux · PowerShell · EN (B1-High) / ES</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 / HIRING MANAGERS: RESUME SUMMARY -->
-    <section class="section" id="resume">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="eyebrow" data-i18n="resume.eyebrow">For Hiring Managers</p>
-            <h2 class="section-title" data-i18n="resume.title">Resume Summary</h2>
-            <p class="section-subtitle" data-i18n="resume.subtitle">Quick summary for engineering managers and recruiters. Print or save as a 1-page PDF from your browser.</p>
-          </div>
-
-          <div class="resume-actions">
-            <button type="button" class="btn btn-primary" id="print-resume-btn" data-i18n="resume.print">Print / Save PDF</button>
-            <a href="mailto:juandavidquijanobustos@gmail.com?subject=Forward%20Deployed%20AI%20Engineer%20Opportunity" class="btn" data-i18n="resume.emailCta">Email for Interview</a>
-          </div>
-        </div>
-
-        <div class="resume-sheet">
-          <div class="print-only-header">
-            <h1>Juan David Quijano Bustos</h1>
-            <p>Forward Deployed AI Engineer &amp; Co-founder @ Bentho · Tunja, Colombia</p>
-            <p>quijano.dev · juandavidquijanobustos@gmail.com · github.com/114juan · linkedin.com/in/juandavidquijano</p>
-          </div>
-
-          <div class="resume-columns">
-            <div>
-              <h3 class="resume-col-title" data-i18n="resume.expTitle">Experience &amp; Research</h3>
-
-              <div class="timeline-item">
-                <div class="timeline-head">
-                  <h4><a href="https://bentho.ai" target="_blank" rel="noopener noreferrer">Bentho (bentho.ai)</a> | <span data-i18n="resume.exp1Role">Co-founder &amp; Forward Deployed AI Engineer</span></h4>
-                  <span class="card-date" data-i18n="p1.date">Jun 2026 – Present</span>
-                </div>
-                <ul class="resume-list">
-                  <li data-i18n="resume.exp1b1">Built multi-tenant RAG (Claris), WhatsApp/Kommo/Tienda Nube bots, MCP servers, evals, and an autonomous <strong>RAG-to-Video</strong> pipeline on self-hosted GPUs with local quantization.</li>
-                  <li data-i18n="resume.exp1b2">Added custom <strong>cache-hit</strong> layers, shorter context/agent loops, local-GPU vs. API routing, and self-configurable (RSI) UIs for non-technical teams.</li>
-                </ul>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-head">
-                  <h4>Tecnológico de Monterrey (Programa Delfín) | <span data-i18n="resume.expDelfinRole">31st Research Summer Fellow</span></h4>
-                  <span class="card-date" data-i18n="p12.date">Jun – Jul 2026</span>
-                </div>
-                <ul class="resume-list">
-                  <li data-i18n="resume.expDelfinb1">6-person international team (Tec de Monterrey, Colima, USTA, China PhD) on hospital-authorized mental-health research; co-built <strong>TikTok, Instagram, and Facebook</strong> pipelines for MindTrack.</li>
-                </ul>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-head">
-                  <h4>Proyecto Everwood (Living Labs) | <span data-i18n="resume.expEverRole">Technical Lead (16-Student Team)</span></h4>
-                  <span class="card-date" data-i18n="p3.date">Apr – Sep 2026</span>
-                </div>
-                <ul class="resume-list">
-                  <li data-i18n="resume.expEverb1">Led 16 students in data cleaning and sales ML; trained and delivered the final Microsoft LightGBM model for optimal messaging windows.</li>
-                </ul>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-head">
-                  <h4>Hospital San Rafael × Living Labs | <span data-i18n="resume.expGpuRole">AI Hardware &amp; GPU Developer</span></h4>
-                  <span class="card-date" data-i18n="p4.date">Apr – Sep 2026</span>
-                </div>
-                <ul class="resume-list">
-                  <li data-i18n="resume.expGpub1">Synced local GPUs for private LLM inference, model quantization (GGUF/FP16/int8), and fine-tuning in healthcare AI workflows.</li>
-                </ul>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-head">
-                  <h4>SYNTHESIS &amp; SEEDIA Labs | <span data-i18n="resume.exp2Role">Research Leader &amp; ML Researcher</span></h4>
-                  <span class="card-date">2025 – Present</span>
-                </div>
-                <ul class="resume-list">
-                  <li data-i18n="resume.exp2b1">Lead Proyecto Tri 3D Wi-Fi CSI sensing (4× ESP32-S3, Raspberry Pi, 3D Voxel Cross-Attention; <code>triceraptor-Usta</code>) and build SEEDIA's offline quantized Gemma 4 tutor.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div>
-              <h3 class="resume-col-title" data-i18n="resume.eduTitle">Education &amp; Honors</h3>
-
-              <div class="edu-block">
-                <div class="timeline-head">
-                  <h4 data-i18n="resume.edu1Title">B.S. in Data &amp; AI Engineering</h4>
-                  <span class="card-date" data-i18n="resume.edu1Date">Jan 2025 – Nov 2028</span>
-                </div>
-                <p class="edu-inst">Universidad Santo Tomás · Tunja, Colombia</p>
-                <div class="honors-inline">
-                  <span class="honor-tag" data-i18n="resume.honorAward">Premio Excelencia Tomasina (2025 &amp; 2026)</span>
-                </div>
-              </div>
-
-              <div class="edu-block">
-                <div class="timeline-head">
-                  <h4 data-i18n="resume.edu2Title">Systems Technician (Técnico Laboral en Sistemas)</h4>
-                  <span class="card-date" data-i18n="resume.edu2Date">Jul 2023 – Dec 2024</span>
-                </div>
-                <p class="edu-inst" data-i18n="resume.edu2Desc">Instituto Cenis de Colombia · Capstone: built the institution's official website.</p>
-              </div>
-
-              <h3 class="resume-col-title spaced" data-i18n="resume.compTitle">Competitions, Community &amp; Languages</h3>
-              <ul class="awards-list">
-                <li>
-                  <span class="award-code">2ND</span>
-                  <span data-i18n="resume.hack1"><strong>Data Cleaning Hackathon</strong>: dataset repair and quality checks under time pressure.</span>
-                </li>
-                <li>
-                  <span class="award-code">6TH</span>
-                  <span data-i18n="resume.hack2"><strong>Programming Hackathon</strong>: algorithms and runtime speed.</span>
-                </li>
-                <li>
-                  <span class="award-code">TALK</span>
-                  <span data-i18n="resume.comm1"><strong>Community</strong>: PlatziConf Bogotá (Aug 2026), USTA AI Safety talk (Nov 2026), Python tutoring, IEEE WIE.</span>
-                </li>
-                <li>
-                  <span class="award-code">LANG</span>
-                  <span data-i18n="resume.langLine"><strong>Languages</strong>: Spanish (Native) · English (B1-High, clear written and technical collaboration).</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 / AUTOMATION CLIENTS: 5-DAY SPRINT -->
-    <section class="section section-subtle" id="sprint">
-      <div class="container">
-        <div class="sprint-box">
-          <div class="sprint-left">
-            <p class="eyebrow" data-i18n="sprint.eyebrow">For Businesses &amp; Founders</p>
-            <h2 class="sprint-title" data-i18n="sprint.title">5-Day AI &amp; WhatsApp Automation Sprint</h2>
-            <p class="sprint-lead" data-i18n="sprint.lead">
-              Fixed-scope AI and WhatsApp workflows shipped in 5 business days. You get working code, basic docs, and full repo ownership.
-            </p>
-
-            <ul class="sprint-deliverables">
-              <li>
-                <span class="idx-dot sq-blue" aria-hidden="true"></span>
-                <span data-i18n="sprint.d1"><strong>WhatsApp Sales &amp; Support Bots</strong> connected to Kommo CRM, Google Sheets, or Tienda Nube.</span>
-              </li>
-              <li>
-                <span class="idx-dot sq-green" aria-hidden="true"></span>
-                <span data-i18n="sprint.d2"><strong>Cited RAG Assistants</strong> over your PDFs, catalogs, and internal policies.</span>
-              </li>
-              <li>
-                <span class="idx-dot sq-orange" aria-hidden="true"></span>
-                <span data-i18n="sprint.d3"><strong>Invoice &amp; Document OCR</strong> extracting clean fields straight into accounting or CRM tools.</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="sprint-right">
-            <div class="sprint-steps">
-              <div class="sprint-step">
-                <span class="step-code">DAY 01</span>
-                <div>
-                  <h3 data-i18n="sprint.s1Title">Audit &amp; Scope</h3>
-                  <p data-i18n="sprint.s1Desc">Map the bottleneck, agree on outputs, and lock the 5-day spec.</p>
-                </div>
-              </div>
-              <div class="sprint-step">
-                <span class="step-code">D02–04</span>
-                <div>
-                  <h3 data-i18n="sprint.s2Title">Build &amp; Test</h3>
-                  <p data-i18n="sprint.s2Desc">Write the bot or pipeline, connect WhatsApp/CRM webhooks, and test edge cases.</p>
-                </div>
-              </div>
-              <div class="sprint-step">
-                <span class="step-code">DAY 05</span>
-                <div>
-                  <h3 data-i18n="sprint.s3Title">Deploy &amp; Handoff</h3>
-                  <p data-i18n="sprint.s3Desc">Go live with logs, simple docs, and full repo ownership.</p>
-                </div>
-              </div>
-            </div>
-
-            <div>
-              <div class="sprint-ctas">
-                <a href="https://wa.me/573133760219?text=Hola%20Juan%20David%2C%20me%20interesa%20el%20Sprint%20de%205%20d%C3%ADas%20de%20Automatizaci%C3%B3n%20IA%20y%20WhatsApp." target="_blank" rel="noopener noreferrer" class="btn btn-accent" data-i18n="sprint.waCta">
-                  Message on WhatsApp ↗
-                </a>
-                <a href="mailto:juandavidquijanobustos@gmail.com?subject=5-Day%20AI%20%26%20WhatsApp%20Automation%20Sprint" class="btn" data-i18n="sprint.emailCta">
-                  Book via Email
-                </a>
-              </div>
-              <p class="sprint-footnote" data-i18n="sprint.footnote">Direct engineering · EN / ES · December slots open</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05 / DIRECT CONTACT -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="eyebrow" data-i18n="contact.eyebrow">Direct Contact</p>
-            <h2 class="section-title" data-i18n="contact.title">Get in Touch</h2>
-            <p class="section-subtitle" data-i18n="contact.subtitle">Hiring for a Junior FDE / Applied AI role, or need a concrete automation built? Reach out directly.</p>
-          </div>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-cell">
-            <span class="mono" data-i18n="contact.emailLabel">EMAIL</span>
-            <a href="mailto:juandavidquijanobustos@gmail.com" class="contact-val">juandavidquijanobustos@gmail.com</a>
-            <button type="button" class="copy-btn" id="copy-email-btn" data-email="juandavidquijanobustos@gmail.com" data-i18n="contact.copy">Copy address</button>
-          </div>
-
-          <div class="contact-cell">
-            <span class="mono">GITHUB</span>
-            <a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer" class="contact-val">github.com/114juan ↗</a>
-            <span class="contact-hint" data-i18n="contact.ghHint">Open-source repos &amp; lab code</span>
-          </div>
-
-          <div class="contact-cell">
-            <span class="mono">LINKEDIN</span>
-            <a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer" class="contact-val" data-i18n="contact.liValue">linkedin.com/in/juandavidquijano ↗</a>
-            <span class="contact-hint" data-i18n="contact.liHint">Background, honors &amp; DMs</span>
-          </div>
-
-          <div class="contact-cell">
-            <span class="mono">WHATSAPP</span>
-            <a href="https://wa.me/573133760219" target="_blank" rel="noopener noreferrer" class="contact-val">+57 313 376 0219 ↗</a>
-            <span class="contact-hint" data-i18n="contact.waHint">Fastest channel for 5-day sprints</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <span>quijano.dev</span>
-        <span>·</span>
-        <span data-i18n="footer.note">Static HTML, CSS &amp; JS · Cloudflare Pages</span>
-      </div>
-      <div class="footer-right">
-        <a href="https://github.com/114juan/quijano-dev" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">Source on GitHub ↗</a>
-        <span>© 2026 Juan David Quijano Bustos</span>
+        <button type="button" class="drawer-cv-btn" id="drawer-print-cv" data-i18n="drawer.cv">Print CV</button>
       </div>
     </div>
-  </footer>
+  </div>
+
+  <!-- Hidden Print-Only 1-Page CV (@media print only) -->
+  <section class="print-cv" id="print-cv" aria-hidden="true">
+    <h1>Juan David Quijano Bustos</h1>
+    <p class="cv-meta">Tunja, Boyacá, Colombia · juandavidquijanobustos@gmail.com · quijano.dev · github.com/114juan · linkedin.com/in/juandavidquijano</p>
+
+    <h2 data-i18n="cv.expTitle">Experience &amp; Research</h2>
+    <div class="cv-item">
+      <div class="cv-head"><span data-i18n="cv.e1">Bentho · Co-founder &amp; Forward Deployed AI Engineer</span><span>Jun 2026 – Present</span></div>
+      <ul>
+        <li data-i18n="cv.e1b1">Built multi-tenant RAG (Claris), WhatsApp/Kommo/Tienda Nube bots, MCP servers, evals, and a self-hosted GPU RAG-to-Video pipeline with local quantization.</li>
+        <li data-i18n="cv.e1b2">Added prompt cache-hit layers, shorter context/agent loops, hybrid GPU vs. API routing, and self-configurable (RSI) UIs.</li>
+      </ul>
+    </div>
+    <div class="cv-item">
+      <div class="cv-head"><span data-i18n="cv.e2">Tecnológico de Monterrey (Programa Delfín) · 31st Research Summer Fellow</span><span>Jun – Jul 2026</span></div>
+      <ul>
+        <li data-i18n="cv.e2b1">6-person international team (Tec de Monterrey, Colima, USTA, China PhD); co-built TikTok, Instagram, and Facebook data pipelines for MindTrack.</li>
+      </ul>
+    </div>
+    <div class="cv-item">
+      <div class="cv-head"><span data-i18n="cv.e3">Proyecto Everwood (Living Labs) · Technical Lead (16-Student Team)</span><span>Apr – Sep 2026</span></div>
+      <ul>
+        <li data-i18n="cv.e3b1">Led 16 students in sales data cleaning and ML; trained and delivered the final Microsoft LightGBM messaging-window model.</li>
+      </ul>
+    </div>
+    <div class="cv-item">
+      <div class="cv-head"><span data-i18n="cv.e4">Hospital San Rafael × Living Labs · AI Hardware &amp; GPU Developer</span><span>Apr – Sep 2026</span></div>
+      <ul>
+        <li data-i18n="cv.e4b1">Synced local GPUs for private healthcare LLM inference, GGUF/FP16/int8 quantization, and on-prem fine-tuning.</li>
+      </ul>
+    </div>
+    <div class="cv-item">
+      <div class="cv-head"><span data-i18n="cv.e5">SYNTHESIS &amp; SEEDIA · Research Leader &amp; ML Researcher</span><span>2025 – 2026</span></div>
+      <ul>
+        <li data-i18n="cv.e5b1">Lead Proyecto Tri 3D Wi-Fi CSI sensing (4x ESP32-S3, Raspberry Pi, 3D Voxel Cross-Attention) and build SEEDIA offline quantized Gemma 4 mobile tutor.</li>
+      </ul>
+    </div>
+
+    <h2 data-i18n="cv.eduTitle">Education, Honors &amp; Open Source</h2>
+    <div class="cv-item">
+      <div class="cv-head"><span data-i18n="cv.edu1">Universidad Santo Tomás Tunja · B.S. in Data &amp; AI Engineering</span><span>Jan 2025 – Nov 2028</span></div>
+      <ul>
+        <li data-i18n="cv.honor">Premio Excelencia Tomasina (2025 &amp; 2026) · 2nd Place Data Cleaning Hackathon · 6th Place Programming Hackathon.</li>
+        <li data-i18n="cv.edu2">Systems Technician (Instituto Cenis de Colombia, Jul 2023 – Dec 2024) · Languages: Spanish (Native), English (B1-High).</li>
+        <li>Open Source: headroom-windows-c · factcheck-lens · cite-lens · voxcube-stt · Mosasaurus-FaceRec · Bill-Analyst.</li>
+      </ul>
+    </div>
+  </section>
 
   <script src="vendor/three.min.js"></script>
   <script src="megaminx.js"></script>

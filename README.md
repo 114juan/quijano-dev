@@ -1,28 +1,23 @@
 # quijano.dev
 
-Personal portfolio of **Juan David Quijano Bustos**, Forward Deployed AI Engineer and Co-founder at **Bentho** (Premio Excelencia Tomasina 2025 & 2026).
+Personal portfolio of **Juan David Quijano Bustos**, Forward Deployed AI Engineer and Co-founder at [Bentho](https://bentho.ai), recipient of **Premio Excelencia Tomasina (2025 & 2026)**.
 
-Static HTML, CSS, and vanilla JS built for Cloudflare Pages (`#FAF9F6` warm ivory theme, floating interactive dock with no static header, interactive 62-cubie Three.js 3D Megaminx with random congruent scrambles on every reload and sequential mechanical solve turns, EN/ES toggle via `?lang=en` or `?lang=es`, 12 visual project cards, 1-page printable resume, and a 5-day WhatsApp/AI automation sprint section).
+Built as a full-viewport (`100dvh`) interactive 62-cubie Three.js 3D Megaminx studio gallery with Cloudflare Ivory editorial branding (`#FAF9F6`, `#141413`, `#F38020`, `IBM Plex Sans`, `IBM Plex Mono`), instant **EN / ES** switching, light/dark modes, and a minimal bottom floating dock.
 
-## Featured Work & Repositories
+## Structure
 
-- **Production & Research (06)**:
-  1. **[Bentho](https://bentho.ai)** (`Jun 2026 – Present`): Multi-tenant RAG (`Claris`), WhatsApp/CRM agents (Kommo, Tienda Nube), MCP servers, evals, local-GPU RAG-to-video pipeline, prompt caching, hybrid GPU/API routing, and adaptive (RSI) UIs.
-  2. **Hospital San Rafael × Living Labs** (`Apr – Sep 2026`): Local GPU sync for private LLM inference, quantization (GGUF/FP16/int8), and fine-tuning.
-  3. **Proyecto Everwood (Living Labs)** (`Apr – Sep 2026`): Tech Lead of a 16-student team on data cleaning and sales ML; built and delivered the final Microsoft LightGBM model.
-  4. **Programa Delfín · Tecnológico de Monterrey** (`Jun – Jul 2026`): 6-person international team (`MindTrack Data Pipeline`); co-built TikTok, Instagram, and Facebook extraction pipelines for consented mental-health ML research.
-  5. **Proyecto Tri (SYNTHESIS)** (`2025 – 2026`): 3D Wi-Fi CSI sensing (`triceraptor-Usta/tri-captura-csi`, `triceraptor-Usta/tri-localizacion-2d`).
-  6. **SEEDIA Research** (`2025 – 2026`): Offline quantized Gemma 4 Socratic mobile tutor for rural schools.
-- **Open-Source Tooling (06)**:
-  [`headroom-windows-c`](https://github.com/114juan/headroom-windows-c), [`factcheck-lens`](https://github.com/114juan/factcheck-lens), [`cite-lens`](https://github.com/114juan/cite-lens), [`voxcube-stt`](https://github.com/114juan/voxcube-stt), [`Mosasaurus-FaceRec`](https://github.com/114juan/Mosasaurus-FaceRec), [`Bill-Analyst`](https://github.com/114juan/Bill-Analyst).
+- `index.html`: Full-viewport split studio stage, bottom floating dock, `Index (12)` slide-over drawer, and print-only 1-page CV sheet.
+- `styles.css`: Cloudflare Ivory design tokens, `100dvh` responsive layout, floating dock, slide-over drawer, and `@media print` resume styles.
+- `megaminx.js`: 62-cubie Three.js dodecahedron engine (zero face monograms, `crypto.getRandomValues` congruent 26-move scramble on every reload, pure mechanical ±72° / ±144° turns across 14 stages).
+- `app.js`: EN / ES translations, 12 verified project records (`Problem` / `Build` / `Result` tabs + thumbnails), wheel/keyboard/dock/drawer navigation.
+- `vendor/three.min.js`: Vendored Three.js r128 build for zero third-party CDN runtime dependency.
+- `assets/`: `favicon.svg`, `og-image.svg`, and 12 project visual thumbnails in `assets/cards/`.
+- `DEPLOY-CLOUDFLARE.md`: Cloudflare Registrar and Cloudflare Pages deployment steps.
 
-## Run Locally
+## Local Preview
 
 ```bash
-python -m http.server 8000
-# Open http://localhost:8000 (EN) or http://localhost:8000/?lang=es (ES)
+python -m http.server 8765
 ```
 
-## Deploy to Cloudflare Pages ($0/month)
-
-See [DEPLOY-CLOUDFLARE.md](./DEPLOY-CLOUDFLARE.md) for the 3-minute setup for `quijano.dev`.
+Open `http://127.0.0.1:8765/`.
