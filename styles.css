@@ -652,6 +652,23 @@ code {
   white-space: nowrap;
 }
 
+.dock-axis {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  color: var(--ink-muted);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+  white-space: nowrap;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.dock-axis.is-horizontal {
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+
 .dock-controls {
   display: inline-flex;
   align-items: center;
@@ -967,6 +984,12 @@ code {
 /* ==========================================================================
    Responsive Breakpoints (Zero Horizontal Overflow at 390x844)
    ========================================================================== */
+@media (max-width: 1180px) {
+  .dock-axis {
+    display: none;
+  }
+}
+
 @media (max-width: 1080px) {
   .dock-dots,
   .dock-sep-dots,

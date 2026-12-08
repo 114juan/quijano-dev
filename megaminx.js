@@ -2,12 +2,13 @@
 
 (function (global) {
   // =========================================================================
-  // 62-Cubie Three.js 3D Megaminx Engine (Stage-Driven Studio Gallery)
-  // - Exact regular dodecahedron: 12 centers, 30 edges, 20 corners
-  // - ZERO face monograms or letters stamped on tiles
-  // - Cryptographically random, 100% congruent 26-move scramble on every reload
-  // - 14 stages: 0 (Intro/Scrambled) -> 1..12 (12 Projects) -> 13 (100% Solved)
-  // - Pure mechanical +-72 deg / +-144 deg slice rotations (zero drift)
+  // Traditional 62-Cubie Three.js 3D Megaminx Engine
+  // - Exact upright speedcube dodecahedron (kInner=0.46, tSplit=0.27, 4-sided
+  //   trapezoid edges & kite corners, beveled graphite base + ceramic caps)
+  // - ZERO face monograms or text stamped on tiles
+  // - 12 fixed center pieces permanently mapped 1-to-1 to 12 portfolio items
+  // - Cryptographically random congruent 24-move scramble on every reload
+  // - Continuous dual-axis scrub (0..13) with pure mechanical slice turns
   // =========================================================================
 
   function randomInt(max) {
@@ -29,7 +30,7 @@
 
   function createMegaminxEngine(options) {
     const canvas = options.canvas;
-    const facesMeta = options.faces; // 12 items with { id, color }
+    const facesMeta = options.faces; // 12 items { id, color }
     const onStateChange = options.onStateChange || function () {};
     const onFaceClick = options.onFaceClick || function () {};
     const onFaceHover = options.onFaceHover || function () {};
@@ -44,9 +45,8 @@
     const STEP_ANGLE = (2 * Math.PI) / 5; // 72 deg
     const DOT_ADJ = 0.4;
     const DOT_SLICE = 0.68;
-    const MAX_STAGE = 13;        // 0 = intro, 1..12 = faces 0..11, 13 = solved
-    const MOVES_PER_STAGE = 2;
-    const TOTAL_MOVES = MAX_STAGE * MOVES_PER_STAGE; // 26 congruent turns
+    const MAX_PROGRESS = 13;     // 0 = intro, 1..12 = 12 face centers, 13 = 100% solved
+    const TOTAL_MOVES = 24;      // 24 non-canceling congruent moves (2 per face step)
 
     const prefersReduced =
       global.matchMedia && global.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -59,80 +59,95 @@
     let hitMeshes = [];
     let homeSliceIds = [];
 
-    // Scramble & stage state
-    let moves = [];        // 26 forward solve moves { faceId, angle }
-    let snapshots = [];    // 27 exact congruent 62-cubie states [0..26]
-    let currentMove = 0;   // current completed move index [0..26]
-    let targetMove = 0;    // move index we are animating toward [0..26]
-    let stage = 0;         // current logical stage [0..13]
-    let activeFaceId = 0;  // face highlighted / framed
+    // Scramble & continuous progress state
+    let moves = [];            // 24 forward solve moves { faceId, mult, angle }
+    let snapshots = [];        // 25 exact congruent 62-cubie states [0..24]
+    let currentProgress = 0;   // smoothly damped [0..13]
+    let targetProgress = 0;    // target [0..13] driven by vertical/horizontal scroll & autoplay
+    let activeFaceId = 0;
     let scrambleId = 0;
 
-    // Mechanical turn animation state
-    let anim = null;       // { mode: 'move'|'scramble', fromSnap, toSnap, move, nextMoveIdx, duration, elapsed, pauseAfter, pauseElapsed }
+    // Autoplay & brisk visual scramble state
     let isAutoSolving = false;
     let isScramblingAnim = false;
-    let pendingScrambleQueue = [];
+    let scrambleQueue = [];
     let pendingTargetMoves = null;
     let pendingTargetSnapshots = null;
     let solveAfterScramble = false;
+    let scrambleAnim = null;
 
     // Camera orbit & manual drag state
     const CAM_DIST = 5.35;
-    let camPos = new THREE.Vector3(1.15, 1.35, 4.3).normalize().multiplyScalar(CAM_DIST);
+    let camPos = new THREE.Vector3(0.4, 1.35, 5.1).normalize().multiplyScalar(CAM_DIST);
     let targetCamDir = camPos.clone().normalize();
-    let userHasManualOrbit = false;
+    let inspectYaw = 0;
+    let inspectPitch = 0;
     let isDragging = false;
     let dragMoved = false;
     let dragStartX = 0;
     let dragStartY = 0;
-    let dragVelX = 0;
-    let dragVelY = 0;
     let idleTime = 0;
     let hoveredFace = -1;
     let lastTime = performance.now();
+    let lastUiEmitKey = '';
     let rafId = null;
 
     // -----------------------------------------------------------------------
-    // 1. Exact Dodecahedron Geometry (12 faces, 20 vertices, 30 edges)
+    // 1. Exact Traditional Upright Megaminx Dodecahedron Geometry
     // -----------------------------------------------------------------------
     function computeDodecahedronGeometry() {
-      const rawNormals = [
+      const raw = [
         [0, 1, PHI], [0, -1, PHI], [0, 1, -PHI], [0, -1, -PHI],
         [1, PHI, 0], [-1, PHI, 0], [1, -PHI, 0], [-1, -PHI, 0],
         [PHI, 0, 1], [-PHI, 0, 1], [PHI, 0, -1], [-PHI, 0, -1]
       ].map((v) => new THREE.Vector3(v[0], v[1], v[2]).normalize());
 
-      // Align Face 0 (Cloudflare Orange = Bentho) toward front-upper studio angle
-      const desiredF0 = new THREE.Vector3(0.08, 0.34, 0.94).normalize();
-      const qAlign = new THREE.Quaternion().setFromUnitVectors(rawNormals[0], desiredF0);
-      faceNormals = rawNormals.map((n) => n.clone().applyQuaternion(qAlign).normalize());
+      // Align upright: flat North crown (0, 1, 0), flat South base (0, -1, 0)
+      const tilt = -Math.atan2(PHI, 1);
+      const qAlign = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), tilt);
+      const aligned = raw.map((v) => v.clone().applyQuaternion(qAlign).normalize());
+
+      const south = aligned.filter((v) => v.y < -0.9);
+      const lower = aligned.filter((v) => v.y < -0.1 && v.y >= -0.9);
+      const upper = aligned.filter((v) => v.y > 0.1 && v.y <= 0.9);
+      const north = aligned.filter((v) => v.y > 0.9);
+
+      const sortAz = (arr) =>
+        arr.sort((a, b) => {
+          const angA = (Math.atan2(a.x, a.z) + Math.PI * 2) % (Math.PI * 2);
+          const angB = (Math.atan2(b.x, b.z) + Math.PI * 2) % (Math.PI * 2);
+          return angA - angB;
+        });
+
+      // Order faces so Face 0 (Bentho, Cloudflare Orange) is the primary front-upper face
+      // followed smoothly around the upper ring (0..4), crown (5), lower ring (6..10), base (11)
+      faceNormals = [...sortAz(upper), ...north, ...sortAz(lower), ...south];
 
       faceFrames = faceNormals.map((n) => {
-        const ref = Math.abs(n.y) < 0.85 ? new THREE.Vector3(0, 1, 0) : new THREE.Vector3(1, 0, 0);
-        const u = new THREE.Vector3().crossVectors(ref, n).normalize();
+        const refUp = Math.abs(n.y) > 0.9
+          ? new THREE.Vector3(0, 0, n.y > 0 ? -1 : 1)
+          : new THREE.Vector3(0, 1, 0);
+        const u = new THREE.Vector3().crossVectors(refUp, n).normalize();
         const v = new THREE.Vector3().crossVectors(n, u).normalize();
-        return { u, v, n };
+        return { u, v, n: n.clone() };
       });
 
+      // 20 exact corner vertices
       const vertices = [];
-      for (let i = 0; i < 12; i++) {
-        for (let j = i + 1; j < 12; j++) {
-          if (faceNormals[i].dot(faceNormals[j]) < DOT_ADJ) continue;
-          for (let k = j + 1; k < 12; k++) {
-            if (faceNormals[i].dot(faceNormals[k]) < DOT_ADJ) continue;
-            if (faceNormals[j].dot(faceNormals[k]) < DOT_ADJ) continue;
-            const m = new THREE.Matrix3().set(
-              faceNormals[i].x, faceNormals[i].y, faceNormals[i].z,
-              faceNormals[j].x, faceNormals[j].y, faceNormals[j].z,
-              faceNormals[k].x, faceNormals[k].y, faceNormals[k].z
-            );
-            const pos = new THREE.Vector3(R_IN, R_IN, R_IN).applyMatrix3(m.clone().invert());
-            vertices.push({ id: vertices.length, faces: [i, j, k], pos });
+      for (let a = 0; a < 12; a++) {
+        for (let b = a + 1; b < 12; b++) {
+          if (faceNormals[a].dot(faceNormals[b]) < DOT_ADJ) continue;
+          for (let c = b + 1; c < 12; c++) {
+            if (faceNormals[a].dot(faceNormals[c]) > DOT_ADJ && faceNormals[b].dot(faceNormals[c]) > DOT_ADJ) {
+              const s = new THREE.Vector3().add(faceNormals[a]).add(faceNormals[b]).add(faceNormals[c]);
+              const pos = s.clone().multiplyScalar(R_IN / s.dot(faceNormals[a]));
+              vertices.push({ id: vertices.length, pos, faces: [a, b, c] });
+            }
           }
         }
       }
 
+      // 30 exact edges
       const edges = [];
       for (let a = 0; a < 12; a++) {
         for (let b = a + 1; b < 12; b++) {
@@ -173,8 +188,8 @@
       return area < 0 ? pts.slice().reverse() : pts;
     }
 
-    // Builds one solid beveled tile (matte graphite base + ceramic cap, zero text/letters)
-    function createTile(pts2D, faceId, baseMat, capColorHex) {
+    // Exact traditional speedcube sculpted tile: beveled graphite base (0.15) + raised beveled cap (0.032)
+    function createSculptedTile(pts2D, faceId, baseMat, capColorHex) {
       const tileGroup = new THREE.Group();
       const { u, v, n } = faceFrames[faceId];
       const basis = new THREE.Matrix4().makeBasis(u, v, n);
@@ -198,7 +213,7 @@
       const capColor = new THREE.Color(capColorHex).convertSRGBToLinear();
       const capMat = new THREE.MeshStandardMaterial({
         color: capColor,
-        roughness: 0.42,
+        roughness: 0.38,
         metalness: 0.05,
         emissive: capColor.clone(),
         emissiveIntensity: 0
@@ -222,7 +237,7 @@
       return { tileGroup, capMesh };
     }
 
-    function buildCubies(qAlign, vertices, edges) {
+    function buildMegaminxCubies(qAlign, vertices, edges) {
       megaminxGroup = new THREE.Group();
       scene.add(megaminxGroup);
 
@@ -246,6 +261,7 @@
       cubies = [];
       hitMeshes = [];
 
+      // 12 Fixed Centers (each permanently owns 1 portfolio project 0..11)
       const centerCubies = [];
       for (let f = 0; f < 12; f++) {
         const g = new THREE.Group();
@@ -253,105 +269,112 @@
         const c = {
           id: cubies.length,
           type: 'center',
-          homeAnchor: faceNormals[f].clone(),
+          homeFace: f,
           group: g,
+          homeAnchor: faceNormals[f].clone(),
           capMeshes: []
         };
         cubies.push(c);
         centerCubies.push(c);
       }
 
-      const edgeCubieMap = new Map();
-      for (const e of edges) {
+      // 30 Edges
+      const edgeMap = new Map();
+      edges.forEach((e) => {
+        const key = e.faces[0] + '-' + e.faces[1];
         const g = new THREE.Group();
         megaminxGroup.add(g);
-        const anchor = faceNormals[e.faces[0]].clone().add(faceNormals[e.faces[1]]).normalize();
+        const anchor = new THREE.Vector3()
+          .add(faceNormals[e.faces[0]])
+          .add(faceNormals[e.faces[1]])
+          .normalize();
         const c = {
           id: cubies.length,
           type: 'edge',
-          homeAnchor: anchor,
           group: g,
+          homeAnchor: anchor,
           capMeshes: []
         };
         cubies.push(c);
-        edgeCubieMap.set(e.faces[0] + '-' + e.faces[1], c);
-      }
+        edgeMap.set(key, c);
+      });
 
-      const cornerCubieMap = new Map();
-      for (const v of vertices) {
+      // 20 Corners
+      const cornerMap = new Map();
+      vertices.forEach((v) => {
+        const key = v.faces.join('-');
         const g = new THREE.Group();
         megaminxGroup.add(g);
         const anchor = v.pos.clone().normalize();
         const c = {
           id: cubies.length,
           type: 'corner',
-          homeAnchor: anchor,
           group: g,
+          homeAnchor: anchor,
           capMeshes: []
         };
         cubies.push(c);
-        cornerCubieMap.set(v.faces.join('-'), c);
-      }
+        cornerMap.set(key, c);
+      });
 
-      const T_RING = 0.56;
-      const T_EDGE = 0.34;
+      // Exact traditional Megaminx proportions: kInner = 0.46, tSplit = 0.27
+      const kInner = 0.46;
+      const tSplit = 0.27;
 
       for (let f = 0; f < 12; f++) {
         const { u, v, n } = faceFrames[f];
         const colorHex = (facesMeta[f] && facesMeta[f].color) || '#F38020';
 
-        const fVerts = vertices.filter((vt) => vt.faces.includes(f));
-        const proj = fVerts.map((vt) => {
-          const d = vt.pos.clone().sub(n.clone().multiplyScalar(R_IN));
-          const x = d.dot(u);
-          const y = d.dot(v);
-          return { vt, pt: new THREE.Vector2(x, y), angle: Math.atan2(y, x) };
-        });
-        proj.sort((a, b) => a.angle - b.angle);
+        const faceVerts = vertices
+          .filter((vtx) => vtx.faces.includes(f))
+          .map((vtx) => {
+            const rel = vtx.pos.clone().sub(n.clone().multiplyScalar(R_IN));
+            const px = rel.dot(u);
+            const py = rel.dot(v);
+            return { vtx, p2: new THREE.Vector2(px, py), ang: Math.atan2(py, px) };
+          })
+          .sort((a, b) => a.ang - b.ang);
 
-        const V = proj.map((p) => p.pt);
-        const I = V.map((p) => p.clone().multiplyScalar(T_RING));
+        const P = faceVerts.map((item) => item.p2);
+        const Q = P.map((p) => p.clone().multiplyScalar(kInner));
 
-        // 1 Center pentagon tile
-        const centerTile = createTile(I, f, graphiteMat, colorHex);
-        centerCubies[f].group.add(centerTile.tileGroup);
-        centerCubies[f].capMeshes.push(centerTile.capMesh);
-        hitMeshes.push(centerTile.capMesh);
+        // 1) Center pentagon tile (ZERO monogram/text)
+        const { tileGroup: centerTile, capMesh: centerCap } = createSculptedTile(Q, f, graphiteMat, colorHex);
+        centerCap.userData.cubieId = centerCubies[f].id;
+        centerCubies[f].group.add(centerTile);
+        centerCubies[f].capMeshes.push(centerCap);
+        hitMeshes.push(centerCap);
 
-        // 5 Corners + 5 Edges
+        // 2) 5 Trapezoid Edges + 3) 5 Kite Corners
         for (let i = 0; i < 5; i++) {
-          const prev = (i + 4) % 5;
           const next = (i + 1) % 5;
-          const Vi = V[i];
-          const Vprev = V[prev];
-          const Vnext = V[next];
-          const Ii = I[i];
-          const Iprev = I[prev];
-          const Inext = I[next];
+          const prev = (i + 4) % 5;
 
-          const P_prev = Vi.clone().lerp(Vprev, T_EDGE);
-          const P_next = Vi.clone().lerp(Vnext, T_EDGE);
-          const Q_prev = Ii.clone().lerp(Iprev, T_EDGE);
-          const Q_next = Ii.clone().lerp(Inext, T_EDGE);
+          const sharedFaces = faceVerts[i].vtx.faces.filter((fid) => faceVerts[next].vtx.faces.includes(fid));
+          const otherFace = sharedFaces.find((fid) => fid !== f);
+          const eKey = f < otherFace ? f + '-' + otherFace : otherFace + '-' + f;
+          const edgeCubie = edgeMap.get(eKey);
 
-          const cornerKey = proj[i].vt.faces.join('-');
-          const cornerCubie = cornerCubieMap.get(cornerKey);
-          const cornerTile = createTile([Vi, P_next, Q_next, Ii, Q_prev, P_prev], f, graphiteMat, colorHex);
-          cornerCubie.group.add(cornerTile.tileGroup);
-          cornerCubie.capMeshes.push(cornerTile.capMesh);
-          hitMeshes.push(cornerTile.capMesh);
+          const eA = P[i].clone().lerp(P[next], tSplit);
+          const eB = P[i].clone().lerp(P[next], 1 - tSplit);
+          const edgePoly = [Q[i], eA, eB, Q[next]];
+          const { tileGroup: edgeTile, capMesh: edgeCap } = createSculptedTile(edgePoly, f, graphiteMat, colorHex);
+          edgeCap.userData.cubieId = edgeCubie.id;
+          edgeCubie.group.add(edgeTile);
+          edgeCubie.capMeshes.push(edgeCap);
+          hitMeshes.push(edgeCap);
 
-          const shared = proj[i].vt.faces.filter((x) => x !== f && proj[next].vt.faces.includes(x));
-          const adjFace = shared[0];
-          const edgeKey = Math.min(f, adjFace) + '-' + Math.max(f, adjFace);
-          const edgeCubie = edgeCubieMap.get(edgeKey);
+          const cKey = faceVerts[i].vtx.faces.join('-');
+          const cornerCubie = cornerMap.get(cKey);
 
-          const P_n_prev = Vnext.clone().lerp(Vi, T_EDGE);
-          const Q_n_prev = Inext.clone().lerp(Ii, T_EDGE);
-          const edgeTile = createTile([P_next, P_n_prev, Q_n_prev, Q_next], f, graphiteMat, colorHex);
-          edgeCubie.group.add(edgeTile.tileGroup);
-          edgeCubie.capMeshes.push(edgeTile.capMesh);
-          hitMeshes.push(edgeTile.capMesh);
+          const cPrev = P[prev].clone().lerp(P[i], 1 - tSplit);
+          const cNext = P[i].clone().lerp(P[next], tSplit);
+          const cornerPoly = [Q[i], cPrev, P[i], cNext];
+          const { tileGroup: cornerTile, capMesh: cornerCap } = createSculptedTile(cornerPoly, f, graphiteMat, colorHex);
+          cornerCap.userData.cubieId = cornerCubie.id;
+          cornerCubie.group.add(cornerTile);
+          cornerCubie.capMeshes.push(cornerCap);
+          hitMeshes.push(cornerCap);
         }
       }
 
@@ -365,20 +388,20 @@
     }
 
     function createContactShadow() {
-      const size = 256;
       const c = document.createElement('canvas');
-      c.width = size;
-      c.height = size;
+      c.width = 256;
+      c.height = 256;
       const ctx = c.getContext('2d');
-      const g = ctx.createRadialGradient(size / 2, size / 2, 10, size / 2, size / 2, size / 2);
-      g.addColorStop(0, 'rgba(20, 20, 19, 0.16)');
-      g.addColorStop(0.55, 'rgba(20, 20, 19, 0.06)');
-      g.addColorStop(1, 'rgba(20, 20, 19, 0)');
+      const g = ctx.createRadialGradient(128, 128, 14, 128, 128, 120);
+      g.addColorStop(0, 'rgba(21, 21, 19, 0.16)');
+      g.addColorStop(0.55, 'rgba(21, 21, 19, 0.06)');
+      g.addColorStop(1, 'rgba(21, 21, 19, 0)');
       ctx.fillStyle = g;
-      ctx.fillRect(0, 0, size, size);
+      ctx.fillRect(0, 0, 256, 256);
+
       const tex = new THREE.CanvasTexture(c);
       const plane = new THREE.Mesh(
-        new THREE.PlaneGeometry(3.3, 3.3),
+        new THREE.PlaneGeometry(3.2, 3.2),
         new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false })
       );
       plane.rotation.x = -Math.PI / 2;
@@ -387,30 +410,20 @@
     }
 
     // -----------------------------------------------------------------------
-    // 2. Cryptographically Random Congruent 26-Move Scramble (13 Stages x 2)
+    // 2. Cryptographically Random Congruent 24-Move Scramble (2 Turns / Face)
     // -----------------------------------------------------------------------
     function buildCongruentScramble() {
       const multChoices = [-2, -1, 1, 2];
       const moveList = new Array(TOTAL_MOVES);
-
-      // Walk backward from exact solved state so every snapshot [0..26] is 100% congruent
-      // Stage 13 (moves 24, 25): 2 random non-canceling final locking moves
-      // Stage s=12..1 (project face f = s - 1): move 2*s-1 turns face f, move 2*s-2 turns a random non-canceling face
       let nextFace = -1;
 
       for (let i = TOTAL_MOVES - 1; i >= 0; i--) {
-        const stageNum = Math.floor(i / MOVES_PER_STAGE) + 1; // 1..13
-        const isStageEndMove = i % MOVES_PER_STAGE === 1;
+        const faceSlot = Math.floor(i / 2); // 0..11
+        const isSecondInPair = i % 2 === 1;
         let fid;
 
-        if (stageNum <= 12 && isStageEndMove) {
-          const preferred = stageNum - 1;
-          if (preferred !== nextFace) {
-            fid = preferred;
-          } else {
-            fid = randomInt(12);
-            while (fid === nextFace) fid = randomInt(12);
-          }
+        if (isSecondInPair && faceSlot !== nextFace) {
+          fid = faceSlot;
         } else {
           fid = randomInt(12);
           while (fid === nextFace) fid = randomInt(12);
@@ -438,27 +451,11 @@
               anchor: item.anchor.clone().applyQuaternion(qInv).normalize()
             };
           }
-          return {
-            quat: item.quat.clone(),
-            anchor: item.anchor.clone()
-          };
+          return { quat: item.quat.clone(), anchor: item.anchor.clone() };
         });
       }
 
       return { moveList, snaps };
-    }
-
-    function applySnapshot(snap, highlightAxis, highlightAmount) {
-      for (let i = 0; i < cubies.length; i++) {
-        const c = cubies[i];
-        const st = snap[i];
-        c.group.position.set(0, 0, 0);
-        c.group.quaternion.copy(st.quat);
-        const hl = highlightAxis && st.anchor.dot(highlightAxis) > DOT_SLICE ? highlightAmount : 0;
-        for (let m = 0; m < c.capMeshes.length; m++) {
-          c.capMeshes[m].material.emissiveIntensity = hl;
-        }
-      }
     }
 
     function applyMoveInterpolation(fromSnap, axis, currentAngle, highlightAmount) {
@@ -479,6 +476,40 @@
           }
         }
       }
+    }
+
+    function applySnapshot(snap) {
+      for (let i = 0; i < cubies.length; i++) {
+        const c = cubies[i];
+        const st = snap[i];
+        c.group.position.set(0, 0, 0);
+        c.group.quaternion.copy(st.quat);
+        for (let m = 0; m < c.capMeshes.length; m++) {
+          c.capMeshes[m].material.emissiveIntensity = 0;
+        }
+      }
+    }
+
+    // Applies continuous progress [0..13] purely as congruent mechanical slice rotations
+    function applyContinuousProgress(prog) {
+      if (!snapshots.length) return;
+      const p = clamp(prog, 0, MAX_PROGRESS);
+      if (p >= MAX_PROGRESS - 0.001) {
+        applySnapshot(snapshots[TOTAL_MOVES]);
+        return;
+      }
+      if (p <= 0.001) {
+        applySnapshot(snapshots[0]);
+        return;
+      }
+
+      const moveFloat = (p / MAX_PROGRESS) * TOTAL_MOVES;
+      const idx = clamp(Math.floor(moveFloat), 0, TOTAL_MOVES - 1);
+      const frac = clamp(moveFloat - idx, 0, 1);
+      const mv = moves[idx];
+      const eased = easeInOutCubic(frac);
+      const hl = 0.14 * Math.sin(frac * Math.PI);
+      applyMoveInterpolation(snapshots[idx], faceNormals[mv.faceId], mv.angle * eased, hl);
     }
 
     function computePhysicalSolvedFaces(snap) {
@@ -507,212 +538,207 @@
       return { flags, count };
     }
 
-    function getStateSnapshot() {
-      const snap = snapshots[currentMove] || snapshots[0];
-      const physical = snap ? computePhysicalSolvedFaces(snap) : { flags: new Array(12).fill(false), count: 0 };
-      // Revealed faces tracks logical gallery progress (1..12); physicalSolved tracks exact 3D face alignment
-      const revealedFaces = new Array(12).fill(false);
-      for (let f = 0; f < 12; f++) {
-        revealedFaces[f] = stage >= 13 || (stage >= 1 && f < stage) || physical.flags[f];
+    function deriveLogicalState(prog) {
+      const p = clamp(prog, 0, MAX_PROGRESS);
+      let stage = 0;
+      let phase = 0; // 0 = Problem, 1 = Build, 2 = Result
+
+      if (p < 0.45) {
+        stage = 0;
+        phase = 0;
+      } else if (p >= 12.55) {
+        stage = 13;
+        phase = 2;
+      } else {
+        // Maps [0.45 .. 12.55) cleanly across 12 face centers:
+        // Face k (stage k+1) spans [k + 0.5, k + 1.5), centered at k + 1.0
+        const idx = clamp(Math.floor(p - 0.5), 0, 11);
+        stage = idx + 1;
+        const local = clamp(p - (idx + 0.5), 0, 0.9999);
+        phase = local < 0.34 ? 0 : local < 0.67 ? 1 : 2;
       }
-      const isSolved = currentMove >= TOTAL_MOVES && stage >= MAX_STAGE && !isScramblingAnim;
-      const percent = isSolved ? 100 : Math.round((currentMove / TOTAL_MOVES) * 100);
+      return { stage, phase };
+    }
+
+    function getStateSnapshot() {
+      const moveFloat = (clamp(currentProgress, 0, MAX_PROGRESS) / MAX_PROGRESS) * TOTAL_MOVES;
+      const snapIdx = currentProgress >= MAX_PROGRESS - 0.005 ? TOTAL_MOVES : clamp(Math.round(moveFloat), 0, TOTAL_MOVES);
+      const snap = snapshots[snapIdx] || snapshots[0];
+      const physical = snap ? computePhysicalSolvedFaces(snap) : { flags: new Array(12).fill(false), count: 0 };
+
+      const { stage, phase } = deriveLogicalState(currentProgress);
+      const targetDerived = deriveLogicalState(targetProgress);
+      const isSolved = currentProgress >= MAX_PROGRESS - 0.02 && !isScramblingAnim;
+      const percent = isSolved ? 100 : Math.round((clamp(currentProgress, 0, MAX_PROGRESS) / MAX_PROGRESS) * 100);
+
+      const solvedFaces = new Array(12).fill(false);
+      for (let f = 0; f < 12; f++) {
+        solvedFaces[f] = isSolved || (stage >= 1 && f < stage) || physical.flags[f];
+      }
 
       return {
         cubieCount: cubies.length,
+        progress: Number(currentProgress.toFixed(3)),
+        targetProgress: Number(targetProgress.toFixed(3)),
         stage,
-        maxStage: MAX_STAGE,
-        moveIndex: currentMove,
+        targetStage: targetDerived.stage,
+        phase,
+        maxStage: MAX_PROGRESS,
+        moveIndex: snapIdx,
         totalMoves: TOTAL_MOVES,
-        solvedFaces: revealedFaces,
+        solvedFaces,
         physicalSolvedCount: physical.count,
         solvedCount: isSolved ? 12 : Math.min(12, Math.max(0, stage)),
         percent,
         isSolved,
         isSolving: isAutoSolving,
         isScrambling: isScramblingAnim,
-        activeFaceId,
+        activeFaceId: stage >= 1 && stage <= 12 ? stage - 1 : 0,
         scrambleId,
         scrambleSignature: moves.map((m) => m.faceId + ':' + m.mult).join(',')
       };
     }
 
-    function notifyState() {
-      onStateChange(getStateSnapshot());
+    function emitStateIfChanged(force) {
+      const st = getStateSnapshot();
+      const key = [
+        st.stage,
+        st.phase,
+        st.percent,
+        st.isSolved ? 1 : 0,
+        st.isSolving ? 1 : 0,
+        st.isScrambling ? 1 : 0,
+        st.scrambleId
+      ].join('|');
+      if (force || key !== lastUiEmitKey) {
+        lastUiEmitKey = key;
+        onStateChange(st);
+      }
     }
 
     // -----------------------------------------------------------------------
-    // 3. Camera Framing, Stage Transitions & Studio Lighting
+    // 3. Camera Framing Directly Onto Each Project's Fixed Center Piece
     // -----------------------------------------------------------------------
     function getFaceCameraDir(faceId) {
       const n = faceNormals[faceId];
       const { u, v } = faceFrames[faceId];
       return n
         .clone()
-        .addScaledVector(u, Math.tan(THREE.MathUtils.degToRad(16)))
-        .addScaledVector(v, Math.tan(THREE.MathUtils.degToRad(12)))
+        .addScaledVector(u, Math.tan(THREE.MathUtils.degToRad(14)))
+        .addScaledVector(v, Math.tan(THREE.MathUtils.degToRad(11)))
         .normalize();
     }
 
-    function frameStageCamera(targetStage) {
-      if (targetStage >= 1 && targetStage <= 12) {
-        activeFaceId = targetStage - 1;
-      } else {
-        activeFaceId = 0;
+    function updateCameraDirection(prog) {
+      const { stage } = deriveLogicalState(prog);
+      activeFaceId = stage >= 1 && stage <= 12 ? stage - 1 : 0;
+
+      const baseDir = getFaceCameraDir(activeFaceId);
+      if (Math.abs(inspectYaw) > 0.0001 || Math.abs(inspectPitch) > 0.0001) {
+        baseDir.applyAxisAngle(new THREE.Vector3(0, 1, 0), inspectYaw);
+        const right = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), baseDir);
+        if (right.lengthSq() > 0.0001) {
+          right.normalize();
+          const pitched = baseDir.clone().applyAxisAngle(right, inspectPitch).normalize();
+          if (Math.abs(pitched.y) < 0.94) baseDir.copy(pitched);
+        }
       }
-      if (!isDragging && !userHasManualOrbit) {
-        targetCamDir.copy(getFaceCameraDir(activeFaceId));
-      }
+      targetCamDir.copy(baseDir);
     }
 
-    function queueNextMoveTowardTarget() {
-      if (currentMove === targetMove) {
-        anim = null;
-        applySnapshot(snapshots[currentMove], null, 0);
-        if (isAutoSolving && stage < MAX_STAGE) {
-          stage = Math.min(MAX_STAGE, stage + 1);
-          targetMove = stage * MOVES_PER_STAGE;
-          frameStageCamera(stage);
-          notifyState();
-          queueNextMoveTowardTarget();
-          return;
-        }
-        if (stage >= MAX_STAGE) {
-          isAutoSolving = false;
-        }
-        notifyState();
-        return;
-      }
-
-      const dir = targetMove > currentMove ? 1 : -1;
-      const mvIdx = dir === 1 ? currentMove : currentMove - 1;
-      const baseMv = moves[mvIdx];
-      const angle = dir === 1 ? baseMv.angle : -baseMv.angle;
-      const distance = Math.abs(targetMove - currentMove);
-      const isJump = distance > MOVES_PER_STAGE;
-      const isDouble = Math.abs(angle) > STEP_ANGLE * 1.4;
-
-      let dur = prefersReduced ? 0.04 : isJump ? 0.11 : isDouble ? 0.34 : 0.26;
-      if (isAutoSolving && !isJump) {
-        dur = prefersReduced ? 0.04 : isDouble ? 0.30 : 0.24;
-      }
-
-      anim = {
-        mode: 'move',
-        fromSnap: snapshots[currentMove],
-        nextMoveIdx: currentMove + dir,
-        move: { faceId: baseMv.faceId, angle },
-        duration: dur,
-        elapsed: 0,
-        pauseAfter:
-          isAutoSolving &&
-          currentMove + dir < TOTAL_MOVES &&
-          (currentMove + dir) % MOVES_PER_STAGE === 0 &&
-          !isJump &&
-          !prefersReduced
-            ? 0.55
-            : 0,
-        pauseElapsed: 0
-      };
-    }
-
-    function goToStage(nextStage, opts) {
-      const optionsObj = opts || {};
+    // -----------------------------------------------------------------------
+    // 4. Public Navigation & Scramble API
+    // -----------------------------------------------------------------------
+    function setProgress(nextProg, opts) {
+      const o = opts || {};
       if (isScramblingAnim) return;
-      const clamped = clamp(Math.round(nextStage), 0, MAX_STAGE);
-
-      if (!optionsObj.keepAuto) {
-        isAutoSolving = false;
+      if (!o.keepAuto) isAutoSolving = false;
+      targetProgress = clamp(nextProg, 0, MAX_PROGRESS);
+      if (o.resetInspect !== false) {
+        inspectYaw = 0;
+        inspectPitch = 0;
       }
-      userHasManualOrbit = false;
+      if (prefersReduced || o.immediate) {
+        currentProgress = targetProgress;
+        applyContinuousProgress(currentProgress);
+      }
+      emitStateIfChanged(true);
+    }
 
-      // If jumping more than 4 moves away, snap cleanly near destination then play final 2 mechanical turns
-      const desiredMove = clamped * MOVES_PER_STAGE;
-      stage = clamped;
-      targetMove = desiredMove;
-      frameStageCamera(clamped);
-
+    function scrubProgress(delta) {
+      if (isScramblingAnim) return;
+      isAutoSolving = false;
+      targetProgress = clamp(targetProgress + delta, 0, MAX_PROGRESS);
       if (prefersReduced) {
-        anim = null;
-        currentMove = desiredMove;
-        applySnapshot(snapshots[currentMove], null, 0);
-        notifyState();
-        return;
+        currentProgress = targetProgress;
+        applyContinuousProgress(currentProgress);
       }
-
-      const diff = desiredMove - currentMove;
-      if (Math.abs(diff) > 4) {
-        const jumpStart = diff > 0 ? Math.max(0, desiredMove - 2) : Math.min(TOTAL_MOVES, desiredMove + 2);
-        currentMove = jumpStart;
-        applySnapshot(snapshots[currentMove], null, 0);
-        anim = null;
-      }
-
-      notifyState();
-      if (!anim && currentMove !== targetMove) {
-        queueNextMoveTowardTarget();
-      }
+      emitStateIfChanged(false);
     }
 
-    function nextStage() {
-      if (isScramblingAnim) return;
-      if (stage >= MAX_STAGE) return;
-      goToStage(stage + 1);
+    function goToStage(nextStage) {
+      const s = clamp(Math.round(nextStage), 0, MAX_PROGRESS);
+      // Stage 0 -> 0.0, Stages 1..12 -> face center entry (s - 0.35 so Phase I shows cleanly!), Stage 13 -> 13.0
+      const p = s === 0 ? 0 : s >= 13 ? MAX_PROGRESS : s - 0.36;
+      setProgress(p, { resetInspect: true });
     }
 
-    function prevStage() {
+    function goToPhase(phaseIdx) {
+      const { stage } = deriveLogicalState(targetProgress);
+      if (stage < 1 || stage > 12) return;
+      const offsets = [-0.36, -0.02, 0.32];
+      const off = offsets[clamp(phaseIdx, 0, 2)];
+      setProgress(stage + off, { resetInspect: false });
+    }
+
+    function jumpRelativeFace(dir) {
       if (isScramblingAnim) return;
-      if (stage <= 0) return;
-      goToStage(stage - 1);
+      const { stage } = deriveLogicalState(targetProgress);
+      const next = clamp(stage + (dir > 0 ? 1 : -1), 0, MAX_PROGRESS);
+      goToStage(next);
     }
 
     function toggleSolve() {
       if (isScramblingAnim) {
         solveAfterScramble = true;
-        notifyState();
+        emitStateIfChanged(true);
         return;
       }
       if (isAutoSolving) {
         isAutoSolving = false;
-        notifyState();
+        targetProgress = currentProgress;
+        emitStateIfChanged(true);
         return;
       }
-      if (stage >= MAX_STAGE && currentMove >= TOTAL_MOVES) {
+      if (currentProgress >= MAX_PROGRESS - 0.02) {
         solveAfterScramble = true;
         triggerScramble(true);
         return;
       }
-      userHasManualOrbit = false;
+      inspectYaw = 0;
+      inspectPitch = 0;
       isAutoSolving = true;
-      if (stage < MAX_STAGE && currentMove === targetMove) {
-        stage = Math.min(MAX_STAGE, stage + 1);
-        targetMove = stage * MOVES_PER_STAGE;
-        frameStageCamera(stage);
-      }
-      notifyState();
-      if (!anim) {
-        queueNextMoveTowardTarget();
-      }
+      emitStateIfChanged(true);
     }
 
     function triggerScramble(animated) {
       isAutoSolving = false;
-      anim = null;
+      scrambleAnim = null;
       const fresh = buildCongruentScramble();
       scrambleId++;
 
       if (!animated || prefersReduced) {
         moves = fresh.moveList;
         snapshots = fresh.snaps;
-        currentMove = 0;
-        targetMove = 0;
-        stage = 0;
-        isScramblingAnim = false;
+        currentProgress = 0;
+        targetProgress = 0;
         activeFaceId = 0;
-        userHasManualOrbit = false;
-        applySnapshot(snapshots[0], null, 0);
+        inspectYaw = 0;
+        inspectPitch = 0;
+        isScramblingAnim = false;
+        applySnapshot(snapshots[0]);
         targetCamDir.copy(getFaceCameraDir(0));
-        notifyState();
+        emitStateIfChanged(true);
         if (solveAfterScramble) {
           solveAfterScramble = false;
           toggleSolve();
@@ -720,14 +746,13 @@
         return;
       }
 
-      // Play 6 brisk mechanical visual twists, then land cleanly on fresh congruent snapshots[0]
       isScramblingAnim = true;
       pendingTargetMoves = fresh.moveList;
       pendingTargetSnapshots = fresh.snaps;
 
-      const startSnap = snapshots[currentMove] || fresh.snaps[TOTAL_MOVES];
-      const visualTwists = [];
-      let curSnap = startSnap;
+      const curIdx = clamp(Math.round((currentProgress / MAX_PROGRESS) * TOTAL_MOVES), 0, TOTAL_MOVES);
+      let curSnap = snapshots[curIdx] || fresh.snaps[TOTAL_MOVES];
+      const twists = [];
       let prevF = -1;
       for (let i = 0; i < 6; i++) {
         let fid = randomInt(12);
@@ -745,131 +770,101 @@
           }
           return { quat: item.quat.clone(), anchor: item.anchor.clone() };
         });
-        visualTwists.push({ fromSnap: curSnap, move: { faceId: fid, angle: ang } });
+        twists.push({ fromSnap: curSnap, move: { faceId: fid, angle: ang } });
         curSnap = nextSnap;
       }
 
-      pendingScrambleQueue = visualTwists;
-      const first = pendingScrambleQueue.shift();
-      anim = {
-        mode: 'scramble',
-        fromSnap: first.fromSnap,
-        move: first.move,
-        duration: 0.08,
-        elapsed: 0,
-        pauseAfter: 0,
-        pauseElapsed: 0
-      };
-      notifyState();
+      scrambleQueue = twists;
+      const first = scrambleQueue.shift();
+      scrambleAnim = { fromSnap: first.fromSnap, move: first.move, duration: 0.08, elapsed: 0 };
+      emitStateIfChanged(true);
     }
 
     // -----------------------------------------------------------------------
-    // 4. Main Animation Loop
+    // 5. Animation Loop (Pure Mechanical Rotation + Smooth Studio Camera)
     // -----------------------------------------------------------------------
     function animate(now) {
       rafId = global.requestAnimationFrame(animate);
-      const dt = Math.min(Math.max(0, (now - lastTime) / 1000), 0.25);
+      const dt = Math.min(Math.max(0, (now - lastTime) / 1000), 0.2);
       lastTime = now;
       idleTime += dt;
 
-      if (anim) {
-        if (anim.elapsed < anim.duration) {
-          anim.elapsed = Math.min(anim.duration, anim.elapsed + dt);
-          const rawT = anim.elapsed / anim.duration;
-          const eased = easeInOutCubic(rawT);
-          const axis = faceNormals[anim.move.faceId];
-          const hl = anim.mode === 'scramble' ? 0.08 : 0.16 * Math.sin(rawT * Math.PI);
-          applyMoveInterpolation(anim.fromSnap, axis, anim.move.angle * eased, hl);
-        }
-        if (anim && anim.elapsed >= anim.duration) {
-          if (anim.pauseElapsed < anim.pauseAfter) {
-            if (anim.pauseElapsed === 0 && anim.mode === 'move') {
-              currentMove = anim.nextMoveIdx;
-              applySnapshot(snapshots[currentMove], null, 0);
-              notifyState();
-            }
-            anim.pauseElapsed += dt;
+      if (isScramblingAnim && scrambleAnim) {
+        scrambleAnim.elapsed = Math.min(scrambleAnim.duration, scrambleAnim.elapsed + dt);
+        const rawT = scrambleAnim.elapsed / scrambleAnim.duration;
+        const axis = faceNormals[scrambleAnim.move.faceId];
+        applyMoveInterpolation(scrambleAnim.fromSnap, axis, scrambleAnim.move.angle * easeInOutCubic(rawT), 0.08);
+
+        if (scrambleAnim.elapsed >= scrambleAnim.duration) {
+          if (scrambleQueue.length > 0) {
+            const nxt = scrambleQueue.shift();
+            scrambleAnim = { fromSnap: nxt.fromSnap, move: nxt.move, duration: 0.08, elapsed: 0 };
           } else {
-            if (anim.mode === 'scramble') {
-              if (pendingScrambleQueue.length > 0) {
-                const nxt = pendingScrambleQueue.shift();
-                anim = {
-                  mode: 'scramble',
-                  fromSnap: nxt.fromSnap,
-                  move: nxt.move,
-                  duration: 0.08,
-                  elapsed: 0,
-                  pauseAfter: 0,
-                  pauseElapsed: 0
-                };
-              } else {
-                moves = pendingTargetMoves;
-                snapshots = pendingTargetSnapshots;
-                currentMove = 0;
-                targetMove = 0;
-                stage = 0;
-                isScramblingAnim = false;
-                anim = null;
-                activeFaceId = 0;
-                userHasManualOrbit = false;
-                applySnapshot(snapshots[0], null, 0);
-                targetCamDir.copy(getFaceCameraDir(0));
-                notifyState();
-                if (solveAfterScramble) {
-                  solveAfterScramble = false;
-                  toggleSolve();
-                }
-              }
-            } else {
-              currentMove = anim.nextMoveIdx;
-              applySnapshot(snapshots[currentMove], null, 0);
-              anim = null;
-              queueNextMoveTowardTarget();
+            moves = pendingTargetMoves;
+            snapshots = pendingTargetSnapshots;
+            currentProgress = 0;
+            targetProgress = 0;
+            activeFaceId = 0;
+            inspectYaw = 0;
+            inspectPitch = 0;
+            isScramblingAnim = false;
+            scrambleAnim = null;
+            applySnapshot(snapshots[0]);
+            targetCamDir.copy(getFaceCameraDir(0));
+            emitStateIfChanged(true);
+            if (solveAfterScramble) {
+              solveAfterScramble = false;
+              toggleSolve();
             }
           }
         }
-      }
-
-      // Gentle float
-      if (megaminxGroup && !prefersReduced) {
-        megaminxGroup.position.y = Math.sin(idleTime * 1.1) * 0.025;
-      }
-
-      // Camera inertia or smooth studio tracking
-      if (!isDragging) {
-        if (Math.abs(dragVelX) > 0.0001 || Math.abs(dragVelY) > 0.0001) {
-          orbitCameraBy(dragVelX, dragVelY);
-          dragVelX *= 0.90;
-          dragVelY *= 0.90;
-        } else if (!userHasManualOrbit) {
-          const desired = targetCamDir.clone().multiplyScalar(CAM_DIST);
-          camPos.lerp(desired, 1 - Math.exp(-5.4 * dt));
-          camPos.normalize().multiplyScalar(CAM_DIST);
+      } else {
+        if (isAutoSolving) {
+          // Smooth, legible autoplay through remaining faces
+          targetProgress = clamp(targetProgress + dt * 1.35, 0, MAX_PROGRESS);
+          if (targetProgress >= MAX_PROGRESS && currentProgress >= MAX_PROGRESS - 0.025) {
+            targetProgress = MAX_PROGRESS;
+            currentProgress = MAX_PROGRESS;
+            isAutoSolving = false;
+            applyContinuousProgress(currentProgress);
+            emitStateIfChanged(true);
+          }
         }
+
+        const diff = targetProgress - currentProgress;
+        if (Math.abs(diff) > 0.0005) {
+          const factor = 1 - Math.exp(-8.5 * dt);
+          currentProgress += diff * factor;
+          if (Math.abs(targetProgress - currentProgress) < 0.002) {
+            currentProgress = targetProgress;
+          }
+          applyContinuousProgress(currentProgress);
+          emitStateIfChanged(false);
+        } else if (isAutoSolving && currentProgress >= MAX_PROGRESS - 0.01) {
+          currentProgress = MAX_PROGRESS;
+          isAutoSolving = false;
+          applyContinuousProgress(currentProgress);
+          emitStateIfChanged(true);
+        }
+
+        updateCameraDirection(currentProgress);
       }
+
+      if (megaminxGroup && !prefersReduced) {
+        megaminxGroup.position.y = Math.sin(idleTime * 1.1) * 0.024;
+      }
+
+      const desired = targetCamDir.clone().multiplyScalar(CAM_DIST);
+      camPos.lerp(desired, 1 - Math.exp(-6.2 * dt));
+      camPos.normalize().multiplyScalar(CAM_DIST);
 
       camera.position.copy(camPos);
       camera.lookAt(0, 0, 0);
       renderer.render(scene, camera);
     }
 
-    function orbitCameraBy(deltaYaw, deltaPitch) {
-      const dir = camPos.clone().normalize();
-      dir.applyAxisAngle(new THREE.Vector3(0, 1, 0), deltaYaw);
-      const right = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), dir);
-      if (right.lengthSq() > 0.0001) {
-        right.normalize();
-        const nextDir = dir.clone().applyAxisAngle(right, deltaPitch).normalize();
-        if (Math.abs(nextDir.y) < 0.94) {
-          dir.copy(nextDir);
-        }
-      }
-      camPos.copy(dir).multiplyScalar(CAM_DIST);
-      targetCamDir.copy(dir);
-    }
-
     // -----------------------------------------------------------------------
-    // 5. Resize, Theme Lighting & Pointer Raycasting
+    // 6. Raycasting Physical Face Centers + Drag-to-Orbit + Resize + Theme
     // -----------------------------------------------------------------------
     function handleResize() {
       const box = canvas.parentElement;
@@ -898,17 +893,27 @@
       }
     }
 
-    function pickFaceAt(clientX, clientY) {
+    // Identifies the exact physical face whose FIXED CENTER sits under pointer (even when scrambled)
+    function pickPhysicalFaceCenterAt(clientX, clientY) {
       const rect = canvas.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0) return -1;
       const x = ((clientX - rect.left) / rect.width) * 2 - 1;
       const y = -((clientY - rect.top) / rect.height) * 2 + 1;
       raycaster.setFromCamera({ x, y }, camera);
       const hits = raycaster.intersectObjects(hitMeshes, false);
-      if (hits.length > 0 && typeof hits[0].object.userData.homeFaceId === 'number') {
-        return hits[0].object.userData.homeFaceId;
+      if (!hits.length) return -1;
+
+      const localPt = megaminxGroup.worldToLocal(hits[0].point.clone()).normalize();
+      let bestFace = -1;
+      let bestDot = -2;
+      for (let f = 0; f < 12; f++) {
+        const d = localPt.dot(faceNormals[f]);
+        if (d > bestDot) {
+          bestDot = d;
+          bestFace = f;
+        }
       }
-      return -1;
+      return bestFace;
     }
 
     function bindPointerEvents() {
@@ -917,8 +922,6 @@
         dragMoved = false;
         dragStartX = e.clientX;
         dragStartY = e.clientY;
-        dragVelX = 0;
-        dragVelY = 0;
         if (canvas.setPointerCapture) {
           try {
             canvas.setPointerCapture(e.pointerId);
@@ -930,21 +933,15 @@
         if (isDragging) {
           const dx = e.clientX - dragStartX;
           const dy = e.clientY - dragStartY;
-          if (Math.abs(dx) > 3 || Math.abs(dy) > 3) {
-            dragMoved = true;
-            userHasManualOrbit = true;
-          }
+          if (Math.hypot(dx, dy) > 4) dragMoved = true;
+          inspectYaw -= dx * 0.007;
+          inspectPitch = clamp(inspectPitch + dy * 0.007, -0.85, 0.85);
           dragStartX = e.clientX;
           dragStartY = e.clientY;
-          const yaw = -dx * 0.0085;
-          const pitch = dy * 0.0085;
-          orbitCameraBy(yaw, pitch);
-          dragVelX = yaw * 0.55;
-          dragVelY = pitch * 0.55;
           return;
         }
 
-        const face = pickFaceAt(e.clientX, e.clientY);
+        const face = pickPhysicalFaceCenterAt(e.clientX, e.clientY);
         if (face !== hoveredFace) {
           hoveredFace = face;
           canvas.style.cursor = face !== -1 ? 'pointer' : 'grab';
@@ -954,7 +951,7 @@
 
       const endDrag = (e) => {
         if (isDragging && !dragMoved && e.type === 'pointerup') {
-          const clickedFace = pickFaceAt(e.clientX, e.clientY);
+          const clickedFace = pickPhysicalFaceCenterAt(e.clientX, e.clientY);
           if (clickedFace !== -1) {
             goToStage(clickedFace + 1);
             onFaceClick(clickedFace);
@@ -975,7 +972,7 @@
     }
 
     // -----------------------------------------------------------------------
-    // 6. Initialize WebGL Scene + Fresh Random Congruent Scramble
+    // 7. Boot WebGL Scene
     // -----------------------------------------------------------------------
     try {
       scene = new THREE.Scene();
@@ -1018,7 +1015,7 @@
       scene.add(shadowPlane);
 
       const { qAlign, vertices, edges } = computeDodecahedronGeometry();
-      buildCubies(qAlign, vertices, edges);
+      buildMegaminxCubies(qAlign, vertices, edges);
 
       triggerScramble(false);
       targetCamDir.copy(getFaceCameraDir(0));
@@ -1027,7 +1024,7 @@
       handleResize();
       bindPointerEvents();
       setTheme(document.documentElement.getAttribute('data-theme') || 'light');
-      notifyState();
+      emitStateIfChanged(true);
       rafId = global.requestAnimationFrame(animate);
     } catch (err) {
       if (console && console.warn) {
@@ -1038,9 +1035,13 @@
 
     return {
       getState: getStateSnapshot,
+      setProgress,
+      scrubProgress,
       goToStage,
-      next: nextStage,
-      prev: prevStage,
+      goToPhase,
+      jumpRelativeFace,
+      next: () => jumpRelativeFace(1),
+      prev: () => jumpRelativeFace(-1),
       solve: toggleSolve,
       scramble: () => triggerScramble(true),
       resetView: () => goToStage(0),
