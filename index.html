@@ -4,19 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Juan David Quijano | Forward Deployed AI Engineer</title>
-  <meta name="description" content="Interactive 62-cubie 3D Megaminx portfolio of Juan David Quijano Bustos. Twelve AI engineering, local GPU, ML, and open-source projects revealed as the puzzle solves." />
+  <meta name="description" content="Portfolio of Juan David Quijano Bustos, Forward Deployed AI Engineer at Bentho. AI systems, local GPU pipelines, ML and open-source work, shown on an interactive Megaminx." />
   <meta name="author" content="Juan David Quijano Bustos" />
   <meta name="theme-color" content="#FAF9F6" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://quijano.dev/" />
   <meta property="og:title" content="Juan David Quijano | Forward Deployed AI Engineer" />
-  <meta property="og:description" content="Twelve AI systems, local GPU pipelines, ML projects, and open-source repos revealed face by face as a 62-cubie 3D Megaminx solves." />
-  <meta property="og:image" content="https://quijano.dev/assets/og-image.svg" />
+  <meta property="og:description" content="Forward Deployed AI Engineer at Bentho. AI systems, local GPU pipelines, ML and open-source work, shown on an interactive Megaminx." />
+  <meta property="og:image" content="https://quijano.dev/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Juan David Quijano Bustos, Forward Deployed AI Engineer, quijano.dev" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Juan David Quijano | Forward Deployed AI Engineer" />
-  <meta name="twitter:description" content="Interactive 62-cubie 3D Megaminx portfolio. Solve the puzzle to explore 12 AI systems and open-source repos." />
-  <meta name="twitter:image" content="https://quijano.dev/assets/og-image.svg" />
+  <meta name="twitter:description" content="Forward Deployed AI Engineer at Bentho. AI systems, local GPU pipelines, ML and open-source work, shown on an interactive Megaminx." />
+  <meta name="twitter:image" content="https://quijano.dev/assets/og-image.png" />
 
   <link rel="canonical" href="https://quijano.dev/" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -67,233 +70,291 @@
 <body>
   <div class="top-accent-line" aria-hidden="true"></div>
 
-  <!-- Full-Viewport 100dvh Interactive Studio Gallery (No static navbar, no landing page) -->
-  <main class="studio-stage" id="studio-stage">
-    <!-- Left Column: Quiet Editorial Panel Driven Step-by-Step by Megaminx Progress -->
-    <section class="editorial-col" aria-live="polite" aria-label="Portfolio project panel">
-      <!-- Stage 0: Intro -->
-      <div class="panel-view is-active" id="view-intro">
-        <div class="eyebrow-row">
-          <span class="idx-dot" style="background:#F38020" aria-hidden="true"></span>
-          <span data-i18n="intro.eyebrow">00 / 12 · SCRAMBLED</span>
-        </div>
-        <h1 class="intro-name">Juan David Quijano</h1>
-        <p class="intro-role" data-i18n="intro.role">Forward Deployed AI Engineer, Bentho</p>
-        <p class="intro-copy" data-i18n="intro.copy">
-          Twelve faces hold twelve builds across AI backends, local GPUs, tabular ML, and open-source tools. Scroll or step through the puzzle to inspect each project as its face resolves.
-        </p>
-
-        <div class="panel-actions">
-          <button type="button" class="btn btn-primary" id="btn-start" data-i18n="intro.start">Start solving →</button>
-          <button type="button" class="btn" id="btn-intro-solve" data-i18n="intro.autoplay">Auto-solve</button>
-        </div>
-
-        <div class="quiet-links">
-          <a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer">bentho.ai ↗</a>
-        </div>
-
-        <p class="intro-hint" data-i18n="intro.hint">Vertical scroll deepens phases · Horizontal / Shift+Scroll jumps projects · Click any center.</p>
-      </div>
-
-      <!-- Stages 1..12: Active Project Detail -->
-      <article class="panel-view" id="view-project">
-        <div class="proj-header-row">
-          <span class="proj-step-badge">
-            <span class="idx-dot" id="proj-dot" style="background:#F38020" aria-hidden="true"></span>
-            <span id="proj-step-label">01 / 12</span>
-          </span>
-          <span class="proj-date" id="proj-date">Jun 2026 – Present</span>
-        </div>
-
-        <div class="proj-thumb-box">
-          <img id="proj-thumb" src="assets/cards/bentho-v2.svg" alt="Bentho system diagram" width="420" height="144" />
-        </div>
-
-        <h2 class="proj-title" id="proj-title">Bentho</h2>
-        <p class="proj-sub" id="proj-sub">Co-founder &amp; Forward Deployed AI Engineer</p>
-
-        <div class="proj-tabs" role="tablist" aria-label="Project breakdown">
-          <button type="button" class="proj-tab-btn active" data-tab="problem" role="tab" aria-selected="true" data-i18n="tab.problem">Problem</button>
-          <button type="button" class="proj-tab-btn" data-tab="build" role="tab" aria-selected="false" data-i18n="tab.build">Build</button>
-          <button type="button" class="proj-tab-btn" data-tab="result" role="tab" aria-selected="false" data-i18n="tab.result">Result</button>
-        </div>
-
-        <p class="proj-tab-body" id="proj-tab-body"></p>
-
-        <div class="proj-stack" id="proj-stack"></div>
-
-        <div class="proj-footer">
-          <div class="proj-links" id="proj-links"></div>
-          <button type="button" class="proj-next-btn" id="proj-next-btn" data-i18n="proj.next">Next face →</button>
-        </div>
-      </article>
-
-      <!-- Stage 13: 12 / 12 Solved -->
-      <div class="panel-view" id="view-solved">
-        <div class="solved-dots-row" id="solved-dots-row" aria-hidden="true"></div>
-        <div class="eyebrow-row">
-          <span data-i18n="solved.eyebrow">12 / 12 · SOLVED</span>
-        </div>
-        <h2 class="solved-title" data-i18n="solved.title">12 / 12 solved.</h2>
-        <p class="solved-copy" data-i18n="solved.copy">
-          Two-time Premio Excelencia Tomasina recipient (2025 &amp; 2026), based in Tunja, Boyacá. Always glad to talk shop on Forward Deployed AI engineering, local GPU workflows, or applied ML systems.
-        </p>
-
-        <div class="panel-actions">
-          <button type="button" class="btn btn-primary" id="btn-scramble-again" data-i18n="solved.again">Scramble again</button>
-          <button type="button" class="btn" id="btn-solved-cv" data-i18n="solved.cv">Print CV</button>
-        </div>
-
-        <div class="quiet-links">
-          <a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="https://bentho.ai" target="_blank" rel="noopener noreferrer">bentho.ai ↗</a>
-          <button type="button" id="btn-copy-email" data-email="juandavidquijanobustos@gmail.com" data-i18n="solved.email">Email</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Right Column: 62-Cubie Three.js 3D Megaminx (Zero Face Monograms) -->
-    <aside class="cube-col" aria-label="Interactive 62-cubie 3D Megaminx">
-      <div class="cube-canvas-wrap">
-        <canvas id="megaminx-canvas" aria-label="Interactive 62-cubie 3D Megaminx mapped to 12 projects"></canvas>
-        <div class="megaminx-fallback" id="megaminx-fallback" data-i18n="cube.fallback">
-          Interactive 3D Megaminx requires WebGL. Use the Index drawer below to browse all 12 projects.
-        </div>
-        <div class="cube-hover-pill" id="cube-hover-pill" aria-hidden="true">
-          <span class="idx-dot" id="hover-dot" style="background:#F38020"></span>
-          <span id="hover-label">Bentho</span>
-        </div>
-      </div>
-    </aside>
+  <!-- Full-Screen 100vw x 100dvh Centered Megaminx Stage (Zero persistent sidebar) -->
+  <main class="full-stage" id="full-stage">
+    <canvas id="megaminx-canvas" aria-label="Interactive Megaminx, each face is a project"></canvas>
+    <div class="megaminx-fallback" id="megaminx-fallback" data-i18n="cube.fallback">
+      Interactive 3D Megaminx requires WebGL. Use the Index below to browse the projects.
+    </div>
   </main>
 
-  <!-- Single Minimal Bottom Floating Interactive Dock -->
-  <nav class="floating-dock" aria-label="Megaminx gallery controls">
-    <button type="button" class="dock-brand" id="dock-home" title="Reset to Intro">
+  <!-- Whisper-Quiet Fading Intro Caption (Stage 0 ONLY, vanishes once scrolling starts) -->
+  <div class="intro-caption" id="intro-caption">
+    <h1 class="intro-caption-title">Juan David Quijano</h1>
+    <p class="intro-caption-sub" data-i18n="intro.sub">Forward Deployed AI Engineer, Bentho</p>
+    <div class="intro-caption-row">
+      <button type="button" class="intro-start-btn" id="btn-start" data-i18n="intro.start">Start →</button>
+      <button type="button" class="intro-start-btn intro-summary-btn" id="btn-summary" data-i18n="intro.summary">See summary →</button>
+      <span data-i18n="intro.hint">Scroll to close, turn, and inspect each face</span>
+    </div>
+  </div>
+
+  <!-- Hover face label -->
+  <div class="cube-hover-pill" id="cube-hover-pill" aria-hidden="true">
+    <span class="sq" id="hover-dot" style="background:#F29A52"></span>
+    <span id="hover-label">Bentho</span>
+  </div>
+
+  <!-- Project text, placed on the center piece of the open face (no card) -->
+  <article class="face-text" id="face-text" aria-live="polite" aria-hidden="true">
+    <p class="ft-meta"><span class="sq ft-sq" aria-hidden="true"></span><span id="ft-date"></span></p>
+    <h2 class="ft-title" id="ft-title"></h2>
+    <p class="ft-sub" id="ft-sub"></p>
+    <p class="ft-body" id="ft-body"></p>
+    <p class="ft-stack" id="ft-stack"></p>
+    <p class="ft-links" id="ft-links"></p>
+    <button type="button" class="ft-more" id="ft-more"><span data-i18n="more.read">Read more</span> <span aria-hidden="true">→</span></button>
+  </article>
+
+  <!-- Finale summary, written on the page background next to the solved cube -->
+  <section class="finale" id="finale" aria-hidden="true" aria-labelledby="finale-name">
+    <div class="finale-inner" id="finale-inner">
+      <p class="finale-eyebrow" data-i18n="fin.eyebrow">Megaminx solved</p>
+      <h2 class="finale-name" id="finale-name">Juan David Quijano Bustos</h2>
+      <p class="finale-bio" data-i18n="fin.bio">I build AI systems that healthcare, legal, fintech and e-commerce teams use every day: RAG, agents, and pipelines on our own GPUs.</p>
+
+      <p class="finale-label" data-i18n="fin.faces">Projects</p>
+      <ol class="finale-list" id="finale-list"></ol>
+
+      <p class="finale-label finale-edu-label" data-i18n="fin.eduTitle">Education &amp; honors</p>
+      <p class="finale-edu" data-i18n="fin.edu">B.S. Data &amp; AI Engineering, Universidad Santo Tomás Tunja (2028) · Premio Excelencia Tomasina 2025 &amp; 2026 · Systems Technician, Instituto Cenis</p>
+
+    </div>
+  </section>
+
+  <!-- Professional footer, shown only in the finale -->
+  <footer class="site-footer" id="site-footer" aria-hidden="true">
+    <div class="sf-row">
+      <div class="sf-id">
+        <img class="sf-photo" src="assets/avatar.jpg" width="56" height="56" alt="Juan David Quijano Bustos" loading="lazy" />
+        <div>
+          <p class="sf-name">Juan David Quijano Bustos</p>
+          <p class="sf-role" data-i18n="fin.role">Forward Deployed AI Engineer at Bentho · Tunja, Colombia</p>
+        </div>
+      </div>
+      <ul class="sf-contacts">
+        <li>
+          <span class="sf-k">Email</span>
+          <a href="mailto:juandavidquijanobustos@gmail.com">juandavidquijanobustos@gmail.com</a>
+          <button type="button" class="sf-copy" id="btn-copy-email" data-email="juandavidquijanobustos@gmail.com" data-i18n="sf.copy">Copy</button>
+        </li>
+        <li><span class="sf-k">LinkedIn</span><a href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer">in/juandavidquijano</a></li>
+        <li><span class="sf-k">GitHub</span><a href="https://github.com/114juan" target="_blank" rel="noopener noreferrer">114juan</a></li>
+        <li><span class="sf-k">Bentho</span><a href="https://bentho.ai" target="_blank" rel="noopener noreferrer">bentho.ai</a></li>
+        <li><span class="sf-k">CV</span><a class="cv-link" href="assets/cv-juan-david-quijano-en.pdf" download>PDF</a></li>
+      </ul>
+    </div>
+    <div class="sf-legal">
+      <span>© 2026 Juan David Quijano Bustos · quijano.dev</span>
+      <span class="sf-legal-right">
+        <span data-i18n="sf.open">Open to Forward Deployed and AI engineering roles</span>
+        <button type="button" class="sf-again" id="btn-scramble-again" data-i18n="solved.again">Scramble again</button>
+      </span>
+    </div>
+  </footer>
+
+  <!-- Menu: compact bar at the bottom while solving, header at the top in the finale -->
+  <nav class="site-nav" id="site-nav" aria-label="Site">
+    <button type="button" class="nav-brand" id="dock-home" title="quijano.dev">
       <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
-        <polygon points="12,1.6 21.8,8.7 18.1,20.2 5.9,20.2 2.2,8.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
-        <polygon points="12,6.4 17.2,10.2 15.2,16.4 8.8,16.4 6.8,10.2" fill="#F38020"/>
+        <polygon points="12,2 21.5,8.9 17.9,20 6.1,20 2.5,8.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter"/>
+        <polygon points="12,7 16.8,10.5 15,16.2 9,16.2 7.2,10.5" fill="#F38020"/>
       </svg>
-      <span>quijano<span class="tld">.dev</span></span>
+      <span class="nav-brand-text">quijano<span class="tld">.dev</span></span>
     </button>
 
-    <span class="dock-sep dock-sep-dots" aria-hidden="true"></span>
-    <div class="dock-dots" id="dock-dots" aria-label="12 project faces"></div>
-    <span class="dock-pct" id="dock-pct">0%</span>
-    <span class="dock-axis" id="dock-axis" data-i18n="dock.axisVert">Vertical · Deepen</span>
-
-    <span class="dock-sep" aria-hidden="true"></span>
-    <div class="dock-controls">
-      <button type="button" class="dock-btn" id="dock-prev" aria-label="Previous project" title="Previous (Left Arrow)">←</button>
-      <button type="button" class="dock-btn" id="dock-next" aria-label="Next project" title="Next (Right Arrow)">→</button>
-      <button type="button" class="dock-btn primary" id="dock-solve" data-i18n="dock.solve">Solve</button>
-      <button type="button" class="dock-btn dock-btn-scramble" id="dock-scramble" data-i18n="dock.scramble">Scramble</button>
+    <div class="nav-seg nav-progress">
+      <div class="nav-ticks" id="dock-dots" aria-label="Progress"></div>
     </div>
 
-    <span class="dock-sep" aria-hidden="true"></span>
-    <div class="dock-utilities">
-      <div class="lang-toggle" role="group" aria-label="Language switch">
+    <div class="nav-seg nav-play">
+      <button type="button" class="nav-btn nav-icon" id="dock-prev" aria-label="Previous face" title="←">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <button type="button" class="nav-btn nav-icon" id="dock-next" aria-label="Next face" title="→">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <button type="button" class="nav-btn nav-solve" id="dock-solve">
+        <svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 3v10l8-5z" fill="currentColor"/></svg>
+        <svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 3h2.5v10H4.5zM9 3h2.5v10H9z" fill="currentColor"/></svg>
+        <span id="dock-solve-label" data-i18n="dock.solve">Solve</span>
+      </button>
+      <button type="button" class="nav-btn nav-scramble" id="dock-scramble" data-i18n="dock.scramble">Scramble</button>
+    </div>
+
+    <div class="nav-seg nav-cta">
+      <a class="nav-btn cv-link" href="assets/cv-juan-david-quijano-en.pdf" download data-i18n="nav.cv">CV</a>
+      <a class="nav-btn" href="mailto:juandavidquijanobustos@gmail.com" data-i18n="nav.contact">Contact</a>
+    </div>
+
+    <div class="nav-seg nav-links">
+      <a class="nav-btn" href="https://github.com/114juan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="nav-btn" href="https://www.linkedin.com/in/juandavidquijano" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+
+    <div class="nav-seg nav-utils">
+      <div class="lang-toggle" role="group" aria-label="Language">
         <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
         <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
       </div>
-
-      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light / Dark mode">
-        <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-        <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="5"/>
-          <line x1="12" y1="1" x2="12" y2="3"/>
-          <line x1="12" y1="21" x2="12" y2="23"/>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-          <line x1="1" y1="12" x2="3" y2="12"/>
-          <line x1="21" y1="12" x2="23" y2="12"/>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-        </svg>
+      <button type="button" class="nav-btn nav-icon theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+        <svg class="icon-moon" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5a5.8 5.8 0 1 0 7.1 7.1z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        <svg class="icon-sun" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M3 13l1.4-1.4M11.6 4.4 13 3" stroke="currentColor" stroke-width="1.4"/></svg>
       </button>
-
-      <button type="button" class="dock-index-btn" id="dock-index" aria-expanded="false" aria-controls="index-drawer">
+      <button type="button" class="nav-btn nav-index" id="dock-index" aria-expanded="false" aria-controls="index-drawer">
         <span data-i18n="dock.index">Index</span>
-        <span class="count">(12)</span>
       </button>
     </div>
   </nav>
 
-  <!-- Slide-Over Index (12) Drawer -->
+  <!-- Project detail: extended context for one project -->
+  <div class="detail-sheet" id="detail-sheet" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="drawer-backdrop" id="detail-backdrop"></div>
+    <article class="detail-panel">
+      <header class="detail-head">
+        <p class="detail-meta"><span class="sq" id="detail-sq" aria-hidden="true"></span><span id="detail-date"></span></p>
+        <button type="button" class="drawer-close" id="detail-close" data-i18n="drawer.close">Close (Esc)</button>
+      </header>
+      <div class="detail-body" id="detail-body">
+        <h2 class="detail-title" id="detail-title"></h2>
+        <p class="detail-sub" id="detail-sub"></p>
+
+        <p class="detail-label" data-i18n="more.context">Context</p>
+        <p class="detail-text" id="detail-context"></p>
+        <p class="detail-label" data-i18n="more.role">My part</p>
+        <p class="detail-text" id="detail-role"></p>
+        <p class="detail-label" data-i18n="more.built">What I built</p>
+        <p class="detail-text" id="detail-built"></p>
+        <p class="detail-label" data-i18n="more.outcome">What came out of it</p>
+        <p class="detail-text" id="detail-outcome"></p>
+
+        <dl class="detail-facts">
+          <dt data-i18n="more.team">Team</dt><dd id="detail-team"></dd>
+          <dt>Stack</dt><dd id="detail-stack"></dd>
+        </dl>
+        <p class="detail-links" id="detail-links"></p>
+      </div>
+      <footer class="detail-foot">
+        <button type="button" class="drawer-cv-btn" id="detail-prev">←</button>
+        <button type="button" class="detail-view" id="detail-view" data-i18n="more.view">See it on the cube</button>
+        <button type="button" class="drawer-cv-btn" id="detail-next">→</button>
+      </footer>
+    </article>
+  </div>
+
+  <!-- Slide-over project index -->
   <div class="index-drawer" id="index-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
     <div class="drawer-backdrop" id="drawer-backdrop"></div>
     <div class="drawer-panel">
       <div class="drawer-head">
         <div>
-          <p class="drawer-eyebrow" data-i18n="drawer.eyebrow">12 FACES · 62 CUBIES</p>
+          <p class="drawer-eyebrow" data-i18n="drawer.eyebrow">PORTFOLIO</p>
           <h2 id="drawer-title" data-i18n="drawer.title">Project Index</h2>
         </div>
         <button type="button" class="drawer-close" id="drawer-close" data-i18n="drawer.close">Close (Esc)</button>
       </div>
       <div class="drawer-list" id="drawer-list"></div>
       <div class="drawer-foot">
-        <span id="drawer-progress">0 / 12 solved</span>
-        <button type="button" class="drawer-cv-btn" id="drawer-print-cv" data-i18n="drawer.cv">Print CV</button>
+        <span id="drawer-progress">Pick a project to jump to its face</span>
+        <div class="drawer-foot-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+          <button type="button" class="drawer-cv-btn theme-toggle" aria-label="Toggle color theme">◐</button>
+          <a class="drawer-cv-btn cv-link" href="assets/cv-juan-david-quijano-en.pdf" download data-i18n="drawer.cv">Download CV</a>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- Hidden Print-Only 1-Page CV (@media print only) -->
   <section class="print-cv" id="print-cv" aria-hidden="true">
-    <h1>Juan David Quijano Bustos</h1>
-    <p class="cv-meta">Tunja, Boyacá, Colombia · juandavidquijanobustos@gmail.com · quijano.dev · github.com/114juan · linkedin.com/in/juandavidquijano</p>
+    <header class="cv-top">
+      <div>
+        <h1>Juan David Quijano Bustos</h1>
+        <p class="cv-role" data-i18n="cv.role">Forward Deployed AI Engineer · Co-founder at Bentho</p>
+      </div>
+      <p class="cv-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21.5,8.9 17.9,20 6.1,20 2.5,8.9" fill="none" stroke="#141413" stroke-width="1.6"/><polygon points="12,7 16.8,10.5 15,16.2 9,16.2 7.2,10.5" fill="#F38020"/></svg>
+        <span>quijano<b>.dev</b></span>
+      </p>
+    </header>
+    <p class="cv-meta">Tunja, Boyacá, Colombia <i>·</i> juandavidquijanobustos@gmail.com <i>·</i> linkedin.com/in/juandavidquijano <i>·</i> github.com/114juan <i>·</i> quijano.dev</p>
 
-    <h2 data-i18n="cv.expTitle">Experience &amp; Research</h2>
-    <div class="cv-item">
-      <div class="cv-head"><span data-i18n="cv.e1">Bentho · Co-founder &amp; Forward Deployed AI Engineer</span><span>Jun 2026 – Present</span></div>
-      <ul>
-        <li data-i18n="cv.e1b1">Built multi-tenant RAG (Claris), WhatsApp/Kommo/Tienda Nube bots, MCP servers, evals, and a self-hosted GPU RAG-to-Video pipeline with local quantization.</li>
-        <li data-i18n="cv.e1b2">Added prompt cache-hit layers, shorter context/agent loops, hybrid GPU vs. API routing, and self-configurable (RSI) UIs.</li>
-      </ul>
-    </div>
-    <div class="cv-item">
-      <div class="cv-head"><span data-i18n="cv.e2">Tecnológico de Monterrey (Programa Delfín) · 31st Research Summer Fellow</span><span>Jun – Jul 2026</span></div>
-      <ul>
-        <li data-i18n="cv.e2b1">6-person international team (Tec de Monterrey, Colima, USTA, China PhD); co-built TikTok, Instagram, and Facebook data pipelines for MindTrack.</li>
-      </ul>
-    </div>
-    <div class="cv-item">
-      <div class="cv-head"><span data-i18n="cv.e3">Proyecto Everwood (Living Labs) · Technical Lead (16-Student Team)</span><span>Apr – Sep 2026</span></div>
-      <ul>
-        <li data-i18n="cv.e3b1">Led 16 students in sales data cleaning and ML; trained and delivered the final Microsoft LightGBM messaging-window model.</li>
-      </ul>
-    </div>
-    <div class="cv-item">
-      <div class="cv-head"><span data-i18n="cv.e4">Hospital San Rafael × Living Labs · AI Hardware &amp; GPU Developer</span><span>Apr – Sep 2026</span></div>
-      <ul>
-        <li data-i18n="cv.e4b1">Synced local GPUs for private healthcare LLM inference, GGUF/FP16/int8 quantization, and on-prem fine-tuning.</li>
-      </ul>
-    </div>
-    <div class="cv-item">
-      <div class="cv-head"><span data-i18n="cv.e5">SYNTHESIS &amp; SEEDIA · Research Leader &amp; ML Researcher</span><span>2025 – 2026</span></div>
-      <ul>
-        <li data-i18n="cv.e5b1">Lead Proyecto Tri 3D Wi-Fi CSI sensing (4x ESP32-S3, Raspberry Pi, 3D Voxel Cross-Attention) and build SEEDIA offline quantized Gemma 4 mobile tutor.</li>
-      </ul>
-    </div>
+    <div class="cv-grid">
+      <div class="cv-main">
+        <h2 data-i18n="cv.expTitle">Experience &amp; Research</h2>
+        <div class="cv-item">
+          <div class="cv-head"><span data-i18n="cv.e1">Bentho · Co-founder &amp; Forward Deployed AI Engineer</span><span class="cv-date" data-i18n="cv.d1">Jun 2026 – Present</span></div>
+          <ul>
+            <li data-i18n="cv.e1b1">Build Bentho’s modules (agents such as Claris, databases, and external connectors like WhatsApp, Kommo, and Tienda Nube), plus MCP servers, evals, and a RAG-to-Video pipeline on self-hosted GPUs with local quantization.</li>
+            <li data-i18n="cv.e1b2">Added prompt cache-hit layers, shorter context/agent loops, hybrid GPU vs. API routing, and self-configurable (RSI) UIs.</li>
+          </ul>
+        </div>
+        <div class="cv-item">
+          <div class="cv-head"><span data-i18n="cv.e2">Tecnológico de Monterrey (Programa Delfín) · 31st Research Summer Fellow</span><span class="cv-date">Jun – Jul 2026</span></div>
+          <ul>
+            <li data-i18n="cv.e2b1">6-person international team (Tec de Monterrey, Colima, USTA, China PhD); co-built TikTok, Instagram, and Facebook data pipelines for MindTrack.</li>
+          </ul>
+        </div>
+        <div class="cv-item">
+          <div class="cv-head"><span data-i18n="cv.e3">Proyecto Everwood (Living Labs) · Technical Lead (16-Student Team)</span><span class="cv-date" data-i18n="cv.d3">Apr – Sep 2026</span></div>
+          <ul>
+            <li data-i18n="cv.e3b1">Led 16 students in sales data cleaning and ML; trained and delivered the final Microsoft LightGBM messaging-window model.</li>
+          </ul>
+        </div>
+        <div class="cv-item">
+          <div class="cv-head"><span data-i18n="cv.e4">Hospital San Rafael × Living Labs · AI Hardware &amp; GPU Developer</span><span class="cv-date" data-i18n="cv.d3">Apr – Sep 2026</span></div>
+          <ul>
+            <li data-i18n="cv.e4b1">Synced local GPUs for private healthcare LLM inference, GGUF/FP16/int8 quantization, and on-prem fine-tuning.</li>
+          </ul>
+        </div>
+        <div class="cv-item">
+          <div class="cv-head"><span data-i18n="cv.e5">SYNTHESIS &amp; SEEDIA · Research Leader &amp; ML Researcher</span><span class="cv-date">2025 – 2026</span></div>
+          <ul>
+            <li data-i18n="cv.e5b1">Lead Proyecto Tri 3D Wi-Fi CSI sensing (4x ESP32-S3, Raspberry Pi, 3D Voxel Cross-Attention) and build SEEDIA offline quantized Gemma 4 mobile tutor.</li>
+          </ul>
+        </div>
+      </div>
 
-    <h2 data-i18n="cv.eduTitle">Education, Honors &amp; Open Source</h2>
-    <div class="cv-item">
-      <div class="cv-head"><span data-i18n="cv.edu1">Universidad Santo Tomás Tunja · B.S. in Data &amp; AI Engineering</span><span>Jan 2025 – Nov 2028</span></div>
-      <ul>
-        <li data-i18n="cv.honor">Premio Excelencia Tomasina (2025 &amp; 2026) · 2nd Place Data Cleaning Hackathon · 6th Place Programming Hackathon.</li>
-        <li data-i18n="cv.edu2">Systems Technician (Instituto Cenis de Colombia, Jul 2023 – Dec 2024) · Languages: Spanish (Native), English (B1-High).</li>
-        <li>Open Source: headroom-windows-c · factcheck-lens · cite-lens · voxcube-stt · Mosasaurus-FaceRec · Bill-Analyst.</li>
-      </ul>
+      <aside class="cv-side">
+        <h2 data-i18n="cv.eduTitle">Education</h2>
+        <div class="cv-block">
+          <p class="cv-strong" data-i18n="cv.edu1">Universidad Santo Tomás Tunja · B.S. in Data &amp; AI Engineering</p>
+          <p class="cv-date" data-i18n="cv.dEdu">Jan 2025 – Nov 2028</p>
+        </div>
+        <div class="cv-block">
+          <p class="cv-strong" data-i18n="cv.tech">Systems Technician · Instituto Cenis de Colombia</p>
+          <p class="cv-date" data-i18n="cv.dTech">Jul 2023 – Dec 2024</p>
+        </div>
+
+        <h2 data-i18n="cv.honorsTitle">Honors</h2>
+        <ul class="cv-plain">
+          <li data-i18n="cv.h1">Premio Excelencia Tomasina 2025 &amp; 2026</li>
+          <li data-i18n="cv.h2">2nd place, Data Cleaning Hackathon</li>
+          <li data-i18n="cv.h3">6th place, Programming Hackathon</li>
+        </ul>
+
+        <h2 data-i18n="cv.skillsTitle">Skills</h2>
+        <div class="cv-block"><p class="cv-k" data-i18n="cv.sk1t">AI systems</p><p>RAG, agents, MCP, evals, prompt caching, context engineering</p></div>
+        <div class="cv-block"><p class="cv-k" data-i18n="cv.sk2t">Models &amp; GPUs</p><p data-i18n="cv.sk2">Local inference, GGUF / FP16 / int8 quantization, fine-tuning, multi-GPU, ONNX</p></div>
+        <div class="cv-block"><p class="cv-k" data-i18n="cv.sk3t">Data &amp; ML</p><p data-i18n="cv.sk3">Python, social and web data extraction, tabular ML, computer vision</p></div>
+        <div class="cv-block"><p class="cv-k" data-i18n="cv.sk4t">Engineering</p><p>FastAPI, Docker, Redis, MQTT, ESP32-S3, Raspberry Pi</p></div>
+
+        <h2>Open source</h2>
+        <p class="cv-os">headroom-windows-c · factcheck-lens · cite-lens · voxcube-stt · Mosasaurus-FaceRec · Bill-Analyst</p>
+
+        <h2 data-i18n="cv.langTitle">Languages</h2>
+        <p data-i18n="cv.langs">Spanish (native) · English (B1-High)</p>
+      </aside>
     </div>
+    <p class="cv-foot"><span>quijano.dev</span><span data-i18n="cv.updated">Updated December 2026</span></p>
   </section>
 
   <script src="vendor/three.min.js"></script>
   <script src="megaminx.js"></script>
+  <script src="more.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
