@@ -47,16 +47,35 @@ firebase deploy --only hosting
 
 Queda en `https://quijano-dev.web.app`.
 
-## 4. Conectar `quijano.dev` (DNS en Cloudflare)
+## 4. Conectar `quijano.dev`
 
-1. Firebase Console → Hosting → **Add custom domain** → `quijano.dev`.
-2. Firebase muestra registros **TXT** (verificación) y **A** (dos IPs).
-3. En Cloudflare → DNS de `quijano.dev`, crea esos registros con el **proxy en gris
-   ("DNS only")**. Con la nube naranja Firebase no puede emitir el certificado.
-4. Espera a que el estado pase a *Connected* (de minutos a unas horas).
-5. Repite con `www.quijano.dev` y elige redirigir a `quijano.dev`.
+Estado al 2026-12-08: el dominio **todavía no está comprado** (el registro de `.dev`
+responde "not found"). En Firebase ya están creados los dos dominios personalizados
+(`quijano.dev` y `www.quijano.dev` → redirige a `quijano.dev`), esperando DNS.
 
-`.dev` exige HTTPS siempre; Firebase emite el certificado solo.
+1. Compra `quijano.dev` (Cloudflare Registrar cobra a precio de costo, ~USD 12/año).
+2. En el DNS del dominio crea exactamente estos registros. En Cloudflare, con el
+   **proxy en gris ("DNS only")**; con la nube naranja Firebase no puede emitir el certificado.
+
+   | Tipo  | Nombre | Valor                    |
+   |-------|--------|--------------------------|
+   | A     | `@`    | `199.36.158.100`         |
+   | TXT   | `@`    | `hosting-site=quijano-dev` |
+   | CNAME | `www`  | `quijano-dev.web.app`    |
+
+   Si el registrador crea registros A/AAAA por defecto en `@` o `www`, bórralos.
+3. Espera a que Firebase Console → Hosting muestre ambos como *Connected*
+   (de minutos a unas horas). `.dev` exige HTTPS; Firebase emite el certificado solo.
+
+Para ver el estado desde la terminal:
+
+```bash
+TOK=$(gcloud auth print-access-token)
+curl -s -H "Authorization: Bearer $TOK" -H "x-goog-user-project: agile-producer-402504" \
+  https://firebasehosting.googleapis.com/v1beta1/projects/agile-producer-402504/sites/quijano-dev/customDomains/quijano.dev
+```
+
+`hostState: HOST_ACTIVE` y `certState: CERT_ACTIVE` significan que ya quedó.
 
 ## 5. Después del deploy
 
