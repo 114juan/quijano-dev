@@ -21,7 +21,7 @@
       'fin.faces': 'Projects',
       'fin.eduTitle': 'Education & honors',
       'fin.edu':
-        'B.S. Data & AI Engineering, Universidad Santo Tomás Tunja (2028) · Premio Excelencia Tomasina 2025 & 2026 · Systems Technician, Instituto Cenis · Spanish (native), English (B1-High)',
+        'B.S. Data & AI Engineering, Universidad Santo Tomás Tunja (2028) · Premio Excelencia Tomasina 2025 & 2026 · Systems Technician, Instituto Cenis · Spanish (native), English (B2)',
 
 
       'solved.again': 'Scramble again',
@@ -57,7 +57,7 @@
       'cv.expTitle': 'Experience & Research',
       'cv.e1': 'Bentho · Co-founder & Forward Deployed AI Engineer',
       'cv.e1b1':
-        'Build Bentho’s modules (agents such as Claris, databases, and external connectors like WhatsApp, Kommo, and Tienda Nube), plus MCP servers, evals, and a RAG-to-Video pipeline on self-hosted GPUs with local quantization.',
+        'Build Bentho’s modules (agents, databases, and external connectors like WhatsApp, Kommo, and Tienda Nube), including agents on LangGraph and Deep Agents, plus MCP servers, evals, and a RAG-to-Video pipeline on self-hosted GPUs with local quantization.',
       'cv.e1b2':
         'Added prompt cache-hit layers, shorter context/agent loops, hybrid GPU vs. API routing, and self-configurable (RSI) UIs.',
       'cv.e2': 'Tecnológico de Monterrey (Programa Delfín) · 31st Research Summer Fellow',
@@ -81,19 +81,20 @@
       'cv.h3': '6th place, Programming Hackathon',
       'cv.skillsTitle': 'Skills',
       'cv.sk1t': 'AI systems',
+      'cv.sk1': 'LangGraph, LangChain, Deep Agents, RAG, MCP, AI tracing, evals, prompt caching, context engineering',
       'cv.sk2t': 'Models & GPUs',
       'cv.sk2': 'Local inference, GGUF / FP16 / int8 quantization, fine-tuning, multi-GPU, ONNX',
       'cv.sk3t': 'Data & ML',
       'cv.sk3': 'Python, social and web data extraction, tabular ML, computer vision',
       'cv.sk4t': 'Engineering',
       'cv.langTitle': 'Languages',
-      'cv.langs': 'Spanish (native) · English (B1-High)',
+      'cv.langs': 'Spanish (native) · English (B2)',
       'cv.updated': 'Updated December 2026',
       'cv.edu1': 'Universidad Santo Tomás Tunja · B.S. in Data & AI Engineering',
       'cv.honor':
         'Premio Excelencia Tomasina (2025 & 2026) · 2nd Place Data Cleaning Hackathon · 6th Place Programming Hackathon.',
       'cv.edu2':
-        'Systems Technician (Instituto Cenis de Colombia, Jul 2023 – Dec 2024) · Languages: Spanish (Native), English (B1-High).'
+        'Systems Technician (Instituto Cenis de Colombia, Jul 2023 – Dec 2024) · Languages: Spanish (Native), English (B2).'
     },
 
     es: {
@@ -112,7 +113,7 @@
       'fin.faces': 'Proyectos',
       'fin.eduTitle': 'Formación y distinciones',
       'fin.edu':
-        'Ingeniería de Datos e IA, Universidad Santo Tomás Tunja (2028) · Premio Excelencia Tomasina 2025 y 2026 · Técnico en Sistemas, Instituto Cenis · Español (nativo), inglés (B1-alto)',
+        'Ingeniería de Datos e IA, Universidad Santo Tomás Tunja (2028) · Premio Excelencia Tomasina 2025 y 2026 · Técnico en Sistemas, Instituto Cenis · Español (nativo), inglés (B2)',
 
 
       'solved.again': 'Mezclar de nuevo',
@@ -148,7 +149,7 @@
       'cv.expTitle': 'Experiencia e investigación',
       'cv.e1': 'Bentho · Cofundador y Forward Deployed AI Engineer',
       'cv.e1b1':
-        'Construyo los módulos de Bentho (agentes como Claris, bases de datos y conectores externos como WhatsApp, Kommo y Tienda Nube), además de servidores MCP, evals y un pipeline RAG-to-Video en GPUs propias con cuantización local.',
+        'Construyo los módulos de Bentho (agentes, bases de datos y conectores externos como WhatsApp, Kommo y Tienda Nube), con agentes en LangGraph y Deep Agents, además de servidores MCP, evals y un pipeline RAG-to-Video en GPUs propias con cuantización local.',
       'cv.e1b2':
         'Agregué capas de cache-hit, ajuste de contexto y loops, ruteo híbrido GPU local vs. API e interfaces adaptativas (RSI).',
       'cv.e2': 'Tecnológico de Monterrey (Programa Delfín) · XXXI Verano de Investigación',
@@ -172,19 +173,20 @@
       'cv.h3': '6.º puesto, Hackathon de Programación',
       'cv.skillsTitle': 'Habilidades',
       'cv.sk1t': 'Sistemas de IA',
+      'cv.sk1': 'LangGraph, LangChain, Deep Agents, RAG, MCP, trazabilidad de IA, evals, prompt caching, context engineering',
       'cv.sk2t': 'Modelos y GPUs',
       'cv.sk2': 'Inferencia local, cuantización GGUF / FP16 / int8, fine-tuning, multi-GPU, ONNX',
       'cv.sk3t': 'Datos y ML',
       'cv.sk3': 'Python, extracción de datos de redes y web, ML tabular, visión por computador',
       'cv.sk4t': 'Ingeniería',
       'cv.langTitle': 'Idiomas',
-      'cv.langs': 'Español (nativo) · Inglés (B1-alto)',
+      'cv.langs': 'Español (nativo) · Inglés (B2)',
       'cv.updated': 'Actualizado diciembre 2026',
       'cv.edu1': 'Universidad Santo Tomás Tunja · Ingeniería de Datos e IA',
       'cv.honor':
         'Premio Excelencia Tomasina (2025 y 2026) · 2.º Hackathon de Limpieza de Datos · 6.º Hackathon de Programación.',
       'cv.edu2':
-        'Técnico Laboral en Sistemas (Instituto Cenis de Colombia, jul 2023 – dic 2024) · Idiomas: Español (nativo), Inglés (B1-alto).'
+        'Técnico Laboral en Sistemas (Instituto Cenis de Colombia, jul 2023 – dic 2024) · Idiomas: Español (nativo), Inglés (B2).'
     }
   };
 
